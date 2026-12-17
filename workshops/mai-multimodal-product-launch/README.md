@@ -87,7 +87,7 @@ Your pictures, audio and site files are saved under `output/`, which Git ignores
 
 | Note | What it means for you |
 | --- | --- |
-| **Release status varies** | MAI-Image-2.7 and Flash are in public preview in Foundry; 2.6 and 2.6-Flash are generally available if you need GA. MAI Voice 2.1 and Flash are in preview, and the MAI-Code Flash model in Copilot may be too. Check the model cards before production promises |
+| **Release status varies** | MAI-Image-2.7 and Flash are in public preview in Foundry. MAI Voice 2.1 and Flash are in preview, and the MAI-Code Flash model in Copilot may be too. Check the model cards before production promises |
 | **Every run is different** | Your pictures and audio won't match ours. Judge them with each section's checklist, not by matching ours |
 | **Text and speech are English-first** | Have a native speaker check other languages |
 | **You pay per use** | Per picture, per character spoken and per hour transcribed. See [MAI pricing](https://aka.ms/MAIModelPricing) and [Speech pricing](https://aka.ms/SpeechPricing) |
