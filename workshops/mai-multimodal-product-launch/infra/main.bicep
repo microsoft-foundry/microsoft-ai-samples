@@ -24,8 +24,8 @@ param deployImageModels bool = true
 
 @description('Image model deployments. Capacity is requests per minute for these models.')
 param imageModels array = [
-  { name: 'MAI-Image-2.6', version: '2026-07-31', capacity: 5 }
-  { name: 'MAI-Image-2.6-Flash', version: '2026-07-31', capacity: 5 }
+  { name: 'MAI-Image-2.7', version: '2026-11-02', capacity: 5 }
+  { name: 'MAI-Image-2.7-Flash', version: '2026-11-02', capacity: 5 }
 ]
 
 var suffix = uniqueString(resourceGroup().id, namePrefix)

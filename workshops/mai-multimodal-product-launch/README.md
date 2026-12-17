@@ -17,7 +17,7 @@ Each notebook gives one job to one MAI model family, and answers the questions a
 | # | Notebook | The question | Models |
 | --- | --- | --- | --- |
 | 00 | [Set the stage](./00-set-the-stage.ipynb) | What can MAI models do for a real product launch? | None. The story, the launch kit, and how to use this workshop |
-| 01 | [Build the launch kit](./01-build-launch-kit.ipynb) | How can MAI-Image-2.6 models support a real product launch? | MAI-Image-2.6, MAI-Image-2.6-Flash |
+| 01 | [Build the launch kit](./01-build-launch-kit.ipynb) | How can MAI-Image-2.7 models support a real product launch? | MAI-Image-2.7, MAI-Image-2.7-Flash |
 | 02 | [Give it a voice](./02-give-it-a-voice.ipynb) | How can MAI Voice 2.1 models give a launch its voice? | MAI Voice 2.1, MAI Voice 2.1 Flash |
 | 03 | [Hear your customers](./03-hear-your-customers.ipynb) | How can MAI Transcribe 2 turn launch audio into answers? | MAI Transcribe 2 |
 | 04 | [Refresh the storefront](./04-refresh-the-storefront.ipynb) | Can a coding model turn our napkin sketch into a website? | The latest MAI-Code-X.Y-Flash in GitHub Copilot (may be in preview) |
@@ -59,7 +59,7 @@ python3 -m venv .venv
    - Run `bash infra/setup.sh`. It:
       - checks that your region offers the MAI image models, and skips them with a warning if not,
       - creates a resource group with a Microsoft Foundry resource and project,
-      - deploys **MAI-Image-2.6** and **MAI-Image-2.6-Flash**, and gives you the **Foundry User** role,
+      - deploys **MAI-Image-2.7** and **MAI-Image-2.7-Flash**, and gives you the **Foundry User** role,
       - writes this folder's `.env` with the endpoint and deployment names.
 
    Voice and transcription come with the Foundry resource, so there's nothing to deploy for 02 and 03.
@@ -71,6 +71,9 @@ python3 -m venv .venv
 | --- | --- | --- |
 | Region | `eastus` | `AZURE_LOCATION=<region> bash infra/setup.sh` |
 | Resource group | `rg-mai-multimodal-product-launch` | `AZURE_RESOURCE_GROUP=<name> bash infra/setup.sh` |
+| Use an existing Foundry resource, create nothing | Off | `AZURE_RESOURCE_GROUP=<group> FOUNDRY_ACCOUNT_NAME=<resource> bash infra/setup.sh` |
+
+> ♻️ **Already have a Foundry resource?** With `FOUNDRY_ACCOUNT_NAME` set, `setup.sh` creates nothing. It checks that the `MAI-Image-2.7` and `MAI-Image-2.7-Flash` deployments exist (set `MODEL_IMAGE_HERO` and `MODEL_IMAGE_BULK` if yours have other names) and writes `.env`. Don't run `teardown.sh` on a shared resource group: it deletes the whole group.
 
 > 🌎 **Region:** `eastus` offers every MAI model this workshop uses: image, voice and transcription. Other regions may lack some of them. For example, `westus` has no MAI voices, and `westus3` has no MAI image models. See [Speech regions](https://learn.microsoft.com/azure/ai-services/speech-service/regions) and the Foundry model catalog.
 
@@ -84,7 +87,7 @@ Your pictures, audio and site files are saved under `output/`, which Git ignores
 
 | Note | What it means for you |
 | --- | --- |
-| **Release status varies** | MAI-Image-2.6 and Flash are generally available in Foundry. MAI Voice 2.1 and Flash are in preview, and the MAI-Code Flash model in Copilot may be too. Check the model cards before production promises |
+| **Release status varies** | MAI-Image-2.7 and Flash are in public preview in Foundry; 2.6 and 2.6-Flash are generally available if you need GA. MAI Voice 2.1 and Flash are in preview, and the MAI-Code Flash model in Copilot may be too. Check the model cards before production promises |
 | **Every run is different** | Your pictures and audio won't match ours. Judge them with each section's checklist, not by matching ours |
 | **Text and speech are English-first** | Have a native speaker check other languages |
 | **You pay per use** | Per picture, per character spoken and per hour transcribed. See [MAI pricing](https://aka.ms/MAIModelPricing) and [Speech pricing](https://aka.ms/SpeechPricing) |
