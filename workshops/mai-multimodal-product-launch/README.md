@@ -19,9 +19,9 @@ Each notebook gives one job to one MAI model family, and answers the questions a
 | 00 | [Set the stage](./00-set-the-stage.ipynb) | What can MAI models do for a real product launch? | None. The story, the launch kit, and how to use this workshop |
 | 01 | [Build the launch kit](./01-build-launch-kit.ipynb) | How can MAI-Image-2.7 models support a real product launch? | MAI-Image-2.7, MAI-Image-2.7-Flash |
 | 02 | [Give it a voice](./02-give-it-a-voice.ipynb) | How can MAI Voice 2.1 models give a launch its voice? | MAI Voice 2.1, MAI Voice 2.1 Flash |
-| 03 | [Hear your customers](./03-hear-your-customers.ipynb) | How can MAI Transcribe 2 turn launch audio into answers? | MAI Transcribe 2 |
-| 04 | [Refresh the storefront](./04-refresh-the-storefront.ipynb) | Can a coding model turn our napkin sketch into a website? | The latest MAI-Code-X.Y-Flash in GitHub Copilot (may be in preview) |
-| 99 | [Learner guide](./99-learner-guide.ipynb) | How do you build with MAI models, step by step? | All six MAI models: a reference manual with request templates and a debugging playbook. Runs without Azure |
+| 03 | [Hear your customers](./03-hear-your-customers.ipynb) | How can MAI Transcribe 2.5 turn launch audio into answers? | MAI Transcribe 2.5 |
+| 04 | [Refresh the storefront](./04-refresh-the-storefront.ipynb) | Can a coding model turn our napkin sketch into a website? | The latest MAI Code Flash model in GitHub Copilot (MAI Code 2 Flash in December 2026) |
+| 99 | [Learner guide](./99-learner-guide.ipynb) | How do you build with MAI models, step by step? | Every MAI model family: a reference manual with request templates and a debugging playbook. Runs without Azure |
 
 Each one stands alone, but they tell one story in order: the pictures from 01 become the radio ad in 02, the ad is checked in 03, and 04 puts it all on the new launch page. Keep 99 open beside them as your manual.
 
@@ -80,6 +80,8 @@ python3 -m venv .venv
 Notebook 04 builds a website, so running it live also needs **Node.js** and npm, plus GitHub Copilot in VS Code. The readiness check in notebook 00 tells you what's missing.
 
 Your pictures, audio and site files are saved under `output/`, which Git ignores. Replay mode shows yours first, then ours from `examples/`.
+
+**Refreshing the replay examples** (for maintainers): run a notebook live, then `python infra/promote_examples.py 01` copies `output/01/` into `examples/01/`, with pictures as WebP and transparency kept. Re-run the notebook in replay mode, with `.env` moved aside so no resource names are saved, and commit `examples/` and the notebook together.
 
 <br/>
 

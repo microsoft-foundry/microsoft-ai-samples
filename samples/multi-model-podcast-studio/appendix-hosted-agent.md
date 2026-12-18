@@ -8,7 +8,7 @@ Agent2Agent (A2A) protocol. It ends with a recommendation for which to start wit
 
 ## What we checked, and what we didn't
 
-The hosting facts below come from the Microsoft Learn pages listed in the references, read on 2026-10-12.
+The hosting facts below come from the Microsoft Learn pages listed in the references. Check them again before you build, because the service changes.
 The designs themselves are proposals, and nobody has run them.
 
 | Verified in the docs | Still to confirm before building |
@@ -17,8 +17,9 @@ The designs themselves are proposals, and nobody has run them.
 | Python and C# are supported | Which of our model and speech calls work with the agent's identity by default, and which need extra roles |
 | Each session runs in its own VM-isolated sandbox with a persistent `$HOME` and `/files`, 0.5 to 2 vCPU and 1 to 4 GiB of memory | How long a single video build can run inside a session, and how that interacts with the idle timeout |
 | Protocols: Responses, Invocations, Invocations over WebSocket, and A2A v1.0 (GA) and v0.3 (preview). The Responses protocol supports `background: true` with polling | The exact way an A2A tool is attached to a prompt agent. We found the A2A endpoint and A2A tools in the docs, and no step-by-step page |
-| Every hosted agent gets its own Microsoft Entra identity. For our own Azure Storage we assign roles to that identity | Whether Microsoft-Decision-1's endpoint can be called with the agent identity |
+| Every hosted agent gets its own Microsoft Entra identity. For our own Azure Storage we assign roles to that identity | Whether the agent identity can call every model endpoint with the Foundry User role alone |
 | Sweden Central is in the hosted agents region list | Pricing for hosted runtime, which is billed on CPU and memory during active sessions |
+| The notebooks call every model with a Microsoft Entra token from a user sign-in, with no API keys | Which roles the agent's own identity needs on the Foundry resource to make the same calls |
 
 ## The target experience
 
@@ -49,9 +50,9 @@ flowchart TB
     EP["Hosted agent endpoint<br/>Responses protocol<br/>background mode"]:::plat
     subgraph agent["Hosted agent container, Agent Framework workflow"]
         W1["Pick posts<br/>one per family"]:::code
-        W2["Screen and score paragraphs<br/>Microsoft-Decision-1"]:::ms
+        W2["Screen and score paragraphs<br/>Microsoft-Decision-1.1"]:::ms
         W3["Draft slides<br/>GPT-6 Sol"]:::oai
-        W4["Check against sources<br/>Microsoft-Decision-1"]:::ms
+        W4["Check against sources<br/>Microsoft-Decision-1.1"]:::ms
         W5["Images, voice, captions<br/>MAI models"]:::mai
         W6["Assemble the video<br/>ffmpeg"]:::code
     end
@@ -85,10 +86,10 @@ flowchart TB
 |---|---|---|
 | `list_announcements(count)` | The announcements list, newest per family | Rows with date, family, model, link |
 | `fetch_post(url)` | The post fetch and paragraph numbering | Numbered paragraphs |
-| `score_paragraphs(paragraphs)` | Microsoft-Decision-1 | A score and a slide type for each paragraph |
+| `score_paragraphs(paragraphs)` | Microsoft-Decision-1.1 | A score and a slide type for each paragraph |
 | `draft_deck(paragraphs)` | GPT-6 Sol | Slides with bullets, narration, and cited paragraph numbers |
-| `check_deck(deck, paragraphs)` | Microsoft-Decision-1 plus plain checks | Supported, contradicted, or cannot tell for each slide |
-| `make_media(deck)` | MAI-Image-2.6 and Flash, MAI Voice 2.1, MAI Transcribe 2 | Image files, audio files, word timestamps |
+| `check_deck(deck, paragraphs)` | Microsoft-Decision-1.1 plus plain checks | Supported, contradicted, or cannot tell for each slide |
+| `make_media(deck)` | MAI-Image-2.7 and MAI-Image-2.7-Flash, MAI-Voice-2.1, MAI-Transcribe-2.5 | Image files, audio files, word timestamps |
 | `assemble_video(deck, media)` | `ffmpeg` | An MP4 and a caption file |
 | `store_episode(episode)` | Azure Blob Storage | Blob paths |
 
@@ -121,15 +122,15 @@ ffmpeg -f concat -safe 0 -i slides.txt -i narration.wav -i captions.vtt \
 ```
 
 `slides.txt` lists each image with a `duration`, and the durations come from the word timestamps that
-MAI Transcribe 2 returns. Package `ffmpeg` in a container image, and size the sandbox for the largest episode we
+MAI-Transcribe-2.5 returns when the request sets `"timestamps": "word"`. Package `ffmpeg` in a container image, and size the sandbox for the largest episode we
 expect. A 2 vCPU, 4 GiB sandbox is the largest size listed, so start there and measure.
 
 ### Identity and security
 
 - **One identity per agent.** The agent's identity needs the storage role above and access to the model
-  deployments. Keep secrets out of the image and out of environment variables, and use connections.
+  deployments. Sign in with the agent identity rather than API keys, keep any remaining secrets out of the image and out of environment variables, and use connections.
 - **Treat fetched text as untrusted.** An announcement is outside text that goes into prompts. Ask
-  Microsoft-Decision-1 whether a paragraph contains instructions aimed at an AI agent, which is one of the
+  Microsoft-Decision-1.1 whether a paragraph contains instructions aimed at an AI agent, which is one of the
   uses its documentation lists, and drop those paragraphs. Escape all text that goes into HTML.
 - **Keep a person in the loop.** Nothing moves to `published/` without an approval. The approval can be a
   reply in the same conversation, and a Responses agent can also be published to Teams.
@@ -145,7 +146,7 @@ expect. A 2 vCPU, 4 GiB sandbox is the largest size listed, so start there and m
   back. Pin model and template versions in `run.json`.
 - **Cost.** Per-episode costs are in the scenario README. Hosted runtime adds a charge for CPU and memory
   while a session is active. Cap `count`, set a token budget per episode, and retry `429` responses with
-  backoff. The cover art deployment has a capacity of 1, so covers run one at a time.
+  backoff. If the cover art deployment has a small capacity, run covers one at a time.
 - **Evaluation.** Keep a labeled set of slides and claims. Track grounding accuracy, how often a person edits a
   slide, cost per episode, and time to a draft, and rerun it whenever a model or prompt changes.
 
@@ -167,7 +168,7 @@ flowchart LR
     U["You"]:::human
     ORCH["Producer agent<br/>hosted, Agent Framework<br/>plans the run and keeps state"]:::code
     WR["Writer agent<br/>prompt agent<br/>GPT-6 Sol"]:::oai
-    CK["Checker agent<br/>hosted<br/>wraps Microsoft-Decision-1"]:::ms
+    CK["Checker agent<br/>hosted<br/>wraps Microsoft-Decision-1.1"]:::ms
     MD["Media agent<br/>hosted<br/>Voice, Image, Transcribe, ffmpeg"]:::mai
     ST[("Blob Storage<br/>only the media agent<br/>can write")]:::out
 
@@ -192,7 +193,7 @@ Yes, as a mix of agent types. Pure prompt agents can't do all of it.
 | Role | Can it be a prompt agent? | Why |
 |---|---|---|
 | Writer | Yes | It needs instructions, a model, and maybe a tool. Prompt agents are configured, not coded |
-| Checker | Not directly | Microsoft-Decision-1 is called through its own decision endpoint, not as a chat model, so a prompt agent can't use it as its model. Wrap it in a hosted agent or expose it as a tool |
+| Checker | Not directly | Microsoft-Decision-1.1 is called through its own decision endpoint, not as a chat model, so a prompt agent can't use it as its model. Wrap it in a hosted agent or expose it as a tool |
 | Media | No | It calls Speech and image APIs, handles files, and runs `ffmpeg`, so it needs code in a hosted agent |
 | Producer | Hosted | It plans the run, calls the others, and tracks state, which is code |
 

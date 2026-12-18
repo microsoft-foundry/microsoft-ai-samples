@@ -4,6 +4,20 @@ New models on Microsoft Foundry, newest first. Select a date to read the announc
 
 Want to run a model? Open its notebooks in [CAPSULES](https://github.com/microsoft-foundry/model-releases/blob/e2d0f011d2f735ae018cfbd61a43393e0b992380/docs/CAPSULES.md). New to a capability tag? Start with the [primers](https://github.com/microsoft-foundry/model-releases/blob/e2d0f011d2f735ae018cfbd61a43393e0b992380/docs/README.md#learn-about-model-capabilities).
 
+## December 2026
+
+| Date | Publisher | Model | Capabilities |
+|---|---|---|---|
+| [2026-12-03](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746/) · [Microsoft AI blog](https://microsoft.ai/news/mai-transcribe-2-5/) | [Microsoft AI](https://ai.azure.com/catalog/models?publisher=microsoft) | MAI Transcribe 2.5 | Audio / Speech |
+
+## November 2026
+
+| Date | Publisher | Model | Capabilities |
+|---|---|---|---|
+| [2026-11-17](https://microsoft.ai/news/microsoft-ignite-2026/) · [Microsoft AI blog](https://microsoft.ai/news/introducing-mai-image-2-7/) | [Microsoft AI](https://ai.azure.com/catalog/models?publisher=microsoft) | [MAI-Image-2.7](https://ai.azure.com/catalog/models/MAI-Image-2.7) | Image Generation · Image Editing |
+| [2026-11-17](https://microsoft.ai/news/microsoft-ignite-2026/) · [Microsoft AI blog](https://microsoft.ai/news/introducing-mai-image-2-7/) | [Microsoft AI](https://ai.azure.com/catalog/models?publisher=microsoft) | [MAI-Image-2.7-Flash](https://ai.azure.com/catalog/models/MAI-Image-2.7-Flash) | Image Generation · Image Editing |
+| [2026-11-17](https://microsoft.ai/news/microsoft-ignite-2026/) | [Microsoft AI](https://ai.azure.com/catalog/models?publisher=microsoft) | [Microsoft-Decision-1.1](https://ai.azure.com/catalog/models/Microsoft-Decision-1.1) | Decision Models |
+
 ## October 2026
 
 | Date | Publisher | Model | Capabilities |

@@ -1,90 +1,39 @@
----
-kind: capsule
-publisher: microsoft-ai
-model: mai-image-2.5-flash
-summary: "Generate images faster and at lower cost"
-release_date: "2026-06-02"
-last_updated: "2026-08-04"
-capabilities: [image-generation]
-model_card: https://ai.azure.com/catalog/models/MAI-Image-2.5-Flash
-announcement: https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript/
-pricing:
-  url: https://microsoft.ai/models/mai-image-2-5/
-  notes: "lower than MAI-Image-2.5 base — see model page for current rate"
-dependencies: [requests]
-domains: [e-commerce, product-photography, high-volume-content]
-notebooks:
-  - path: mai-image-2.5-flash.ipynb
-    title: "Production-scale image generation with MAI-Image-2.5-Flash"
-    concepts:
-      - compare Flash with MAI-Image-2.5 on the same prompts for quality, latency, and cost
-      - batch generation, throughput measurement, and cost estimation
-      - concurrent requests for high-volume workflows
----
+# Images at volume
 
-# MAI-Image-2.5-Flash — Release Capsule
+Make pictures in bulk with MAI-Image-2.7-Flash: run a batch one at a time and in parallel, estimate the cost, and compare Flash with MAI-Image-2.7 on the same prompts.
 
-> Originally created by [Nitya Narasimhan](https://github.com/nitya) in [microsoft-foundry/model-releases](https://github.com/microsoft-foundry/model-releases/tree/e2d0f011d2f735ae018cfbd61a43393e0b992380/models/microsoft-ai/mai-image-2.5-flash). Setup steps that mention `scripts/` or the quickstart use [that repo's setup scripts](https://github.com/microsoft-foundry/model-releases/tree/e2d0f011d2f735ae018cfbd61a43393e0b992380/scripts); you can also create the Foundry deployments in the portal and fill in `.env` from `.env.example`.
-
-**Released:** 2026-06-02 · **Publisher:** [Microsoft AI](https://github.com/microsoft-foundry/model-releases/blob/e2d0f011d2f735ae018cfbd61a43393e0b992380/models/microsoft-ai/README.md) · **Capability:** Image Generation
-
-> **Legacy model version.** MAI-Image-2.5-Flash version 2026-06-02 retires on 2026-11-14 at 7:00 PM local time. After that, inferencing returns error responses and all deployments of this version stop being supported. Edit the deployment to move to a supported version if a new one is available.
-
-## Before You Begin
-
-| Detail | Value |
-|---|---|
-| Model card | [MAI-Image-2.5-Flash — Foundry catalog](https://ai.azure.com/catalog/models/MAI-Image-2.5-Flash) |
-| Announcement | [Build 2026 MAI keynote](https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript/) |
-| Pricing | Lower than base MAI-Image-2.5 — see [model page](https://microsoft.ai/models/mai-image-2-5/) |
-| Release date | 2026-06-02 |
-| Retirement date | 2026-11-14, 7:00 PM local time (version 2026-06-02) |
-| Deployment regions | West Central US · East US · West US · West Europe · Sweden Central · South India · UAE North |
-
-See [models/quickstart/](https://github.com/microsoft-foundry/model-releases/blob/e2d0f011d2f735ae018cfbd61a43393e0b992380/models/quickstart/README.md) for first-time Foundry project setup.
-
-**Required env variables:**
-
-```
-MICROSOFT_FOUNDRY_ENDPOINT            # e.g. https://<resource>.services.ai.azure.com/api/projects/<project>
-MICROSOFT_FOUNDRY_API_KEY             # AIServices API key
-AZURE_MAI_IMAGE_25_FLASH_DEPLOYMENT   # your MAI-Image-2.5-Flash deployment name
-```
-
-Optional, for the side-by-side comparison with the base model:
-
-```
-AZURE_MAI_IMAGE_25_DEPLOYMENT         # your MAI-Image-2.5 deployment name
-```
+> Originally created by [Nitya Narasimhan](https://github.com/nitya) in [microsoft-foundry/model-releases](https://github.com/microsoft-foundry/model-releases/tree/e2d0f011d2f735ae018cfbd61a43393e0b992380/models/microsoft-ai/mai-image-2.5-flash).
 
 ## Notebook
 
-| Notebook | Concepts |
-|---|---|
-| [mai-image-2.5-flash.ipynb](mai-image-2.5-flash.ipynb) | Compare with MAI-Image-2.5 · Batch generation and throughput · Concurrent requests |
+| Notebook | What you'll learn |
+| --- | --- |
+| [images-at-volume.ipynb](images-at-volume.ipynb) | Batches and parallel requests · Time and cost estimates · Flash vs MAI-Image-2.7 · Listing backgrounds and mood boards |
 
-**MAI-Image-2.5-Flash** is the production-efficiency variant of the MAI-Image-2.5 family. It delivers the
-same text-to-image generation and image-to-image editing capabilities as the base model, optimised for
-lower latency and cost per image at scale. Choose Flash when throughput and cost efficiency matter more
-than maximum fidelity.
+## Before you begin
 
-- [MAI-Image-2.5 capsule](../mai-image-generate-and-edit/) — base model; start here if new to the family
-- [MAI-Image-2.5-Pro capsule](../mai-image-pro-portraits-and-text/) — Pro variant with portrait quality and text rendering
+The notebook signs in **without a key**, using your Azure sign-in through `DefaultAzureCredential`.
 
-The notebook also puts Flash next to the base model on the same prompts, showing each pair of images with its latency and estimated cost. Its "Before You Begin" section compares the 2.5 models with the newer MAI-Image-2.6-Flash.
+1. Create a [Microsoft Foundry](https://ai.azure.com) project and deploy **MAI-Image-2.7-Flash** (and, for the side-by-side comparison, **MAI-Image-2.7**).
+2. Ask for the **Foundry User** role on the project, then sign in: `az login`.
+3. Copy `.env.example` to `.env` in this folder and fill in your project endpoint and deployment names.
+4. Install the packages once, in the repo's `.venv`: `pip install -r requirements.txt`.
 
-## API endpoints
+Pictures you make are saved in `output/` next to the notebook, which git ignores.
 
-| API | URL pattern | Body |
-|---|---|---|
-| Image generations | `https://<resource>.services.ai.azure.com/mai/v1/images/generations` | JSON |
-| Image edits | `https://<resource>.services.ai.azure.com/mai/v1/images/edits` | multipart/form-data |
+## Models used
 
-Constraints: `width` and `height` both ≥ 768; `width × height` ≤ 1,048,576. Output is always PNG.
+| Model | Status | Used for |
+| --- | --- | --- |
+| [MAI-Image-2.7-Flash](https://ai.azure.com/catalog/models/MAI-Image-2.7-Flash) | Public preview | Every section |
+| [MAI-Image-2.7](https://ai.azure.com/catalog/models/MAI-Image-2.7) | Public preview | The side-by-side comparison (optional) |
+
+Both APIs share one pixel budget: each side at least 768 px, and width × height at most 4,194,304 (2048 × 2048).
 
 ## References
 
-- [Deploy and use MAI image models in Microsoft Foundry](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image?tabs=python) — official how-to covering the generations and edits APIs, authentication, and rate limits.
-- [Build 2026 MAI keynote transcript](https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript/) — keynote introducing the full MAI model family including Flash.
-- [MAI-Image-2.5 model page](https://microsoft.ai/models/mai-image-2-5/) — model overview, capability comparison, and arena benchmarks.
-- [MAI-Image-2.6 and MAI-Image-2.6-Flash](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-image-2-6-and-mai-image-2-6-flash-quality-and-speed-at-production-scale/4550970) — the newer generation: features, pricing, and when to choose each.
+- [Deploy and use MAI image models in Microsoft Foundry](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image?tabs=python): the generations and edits APIs, sign-in, and rate limits.
+- [MAI model pricing](https://aka.ms/MAIModelPricing): today's price per picture.
+- [`DefaultAzureCredential`](https://learn.microsoft.com/python/api/azure-identity/azure.identity.defaultazurecredential): how keyless sign-in finds your `az login`.
+- [`concurrent.futures`](https://docs.python.org/3/library/concurrent.futures.html): the thread pool used for parallel requests.
+- [Compare the model family](../mai-image-compare-model-family/): both models side by side across several jobs.
