@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="./assets/banners/00-set-the-stage.svg" alt="MAI Models · Multimodal Product Launch — One tent, one launch: What can MAI models do for a real product launch? Microsoft AI Samples" width="900" />
-</p>
+<img src="./assets/banners/00-set-the-stage.svg" alt="MAI Models · Multimodal Product Launch — One tent, one launch: What can MAI models do for a real product launch? Microsoft AI Samples" width="100%" />
+
+---
 
 # Multimodal Product Launch with MAI Models
 

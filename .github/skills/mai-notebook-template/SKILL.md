@@ -39,7 +39,7 @@ Both scripts run with the repo's `.venv` (they need Pillow, plus `ffmpeg` on the
 | # | Cell | What goes in it |
 | --- | --- | --- |
 | 0 | License | `Copyright (c) Microsoft Corporation.` / `Licensed under the MIT License.` |
-| 1 | Banner and title | The centered banner, `# Title` matching the banner, `> **The question this notebook answers?**`, a short intro, and the saved-outputs note |
+| 1 | Banner and title | The full-width banner strip and a `---` separator, `# Title` matching the banner, `> **The question this notebook answers?**`, a short intro, and the saved-outputs note |
 | 2 | `## 1. Before you begin` | A table of what you need (Foundry project, deployments, the **Foundry User** role, `az login`), roughly how long it takes, and what it costs |
 | 3 | `## 2. Set up` | One code cell: load `.env`, create `DefaultAzureCredential()`, read settings with a `setting()` helper that says how to fix a missing value |
 | … | `## 3.` onward | One idea per section: a short intro, the code, then what to look for |
@@ -49,9 +49,9 @@ Both scripts run with the repo's `.venv` (they need Pillow, plus `ffmpeg` on the
 The banner cell, exactly:
 
 ```markdown
-<p align="center">
-  <img src="./images/<name>.svg" alt="<Eyebrow> — <Title>: <Subtitle> Microsoft AI Samples" width="900" />
-</p>
+<img src="./images/<name>.svg" alt="<Title>: <Subtitle> Microsoft AI Samples" width="100%" />
+
+---
 
 # <Title>
 
