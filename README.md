@@ -69,19 +69,63 @@ Content is organized into these top-level folders:
 
 ## Getting started
 
-The repository is instrumented with a `.devcontainer/` that sets up Python, Node.js, Azure CLI and Azure Developer CLI tooling - and installs workshop requirements into a shared `.venv`. This is the recommended path for quickstarts. 
+The repository includes a [dev container](.devcontainer/) with everything the samples need: Python 3.12, Node.js, the Azure CLI, the Azure Developer CLI, FFmpeg, and the Jupyter, Python and GitHub Copilot extensions. It installs every sample's and workshop's packages into one shared `.venv`. This is the recommended way to start.
 
-1. **Launch the devcontainer using GitHub Codespaces (cloud) or Docker Desktop (device)r** to get every tool preinstalled.
-2. **Choose a notebook in [`samples/`](samples/) or a workshop in [`workshops/`](workshops/)** that matches what you want to build.
-3. **Follow its README** to install prerequisites and dependencies.
-4. **Configure model access** using your own credentials and the environment variables documented by that sample.
-5. **Run, explore, and adapt** the code for your own project.
+### 1. Open the repository in a dev container
 
-Requirements, supported models, endpoint configuration, and environment variable names will be documented per sample. Access to a model deployment is required; any usage charges depend on your endpoint provider and account.
+**In the cloud, with GitHub Codespaces (recommended):**
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/microsoft-foundry/microsoft-ai-samples)
+
+1. Select the badge above, or on the repository page select **Code** → **Codespaces** → **Create codespace on main**.
+2. Wait for setup to finish. The first start takes a few minutes while it installs the tools and packages; you'll see `==> Versions` in the terminal when it's done.
+
+**On your own machine:** install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and the VS Code [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension. Clone this repository, open it in VS Code, and select **Reopen in Container** when prompted.
+
+### 2. Sign in to Azure
+
+The samples are **keyless**: they sign in with your Azure account, not API keys. In the terminal:
+
+```bash
+az login --use-device-code
+az account show --query name -o tsv      # check you're on the right subscription
+az account set --subscription "<name>"   # switch, if you need to
+```
+
+You'll need the **Foundry User** role on the Microsoft Foundry resource you use. Sign-in lasts for the session: if a cell later fails with a sign-in error, run `az login` again.
+
+### 3. Pick a starting point
+
+| If you want to… | Start here |
+| --- | --- |
+| Learn the MAI models end to end, with a story | The [Multimodal Product Launch](workshops/mai-multimodal-product-launch/) workshop. Its notebooks also run in **replay mode**, showing saved results without Azure |
+| Try one model or feature | A sample in [`samples/`](samples/) |
+| Code with MAI | GitHub Copilot in VS Code: choose MAI Code 2 or MAI Code 2 Flash in the model picker (see [Accessing MAI models](#accessing-mai-models)) |
+
+### 4. Set up the models it uses
+
+Each sample's README lists the model deployments it needs.
+
+- **For the workshop:** run `bash infra/setup.sh` from its folder. It creates the Foundry resource and deployments, and writes `.env` for you. Already have a Foundry resource? Point the script at it and nothing is created; see the workshop's README.
+- **For a sample:** deploy the models in the [Foundry portal](https://ai.azure.com), then copy `.env.example` to `.env` in the sample's folder and fill in your project endpoint and deployment names.
+
+`.env` holds only endpoints and deployment names, never keys, and Git ignores it.
+
+### 5. Run a notebook
+
+1. Open the notebook and select the **`.venv`** kernel (Python 3.12) if VS Code asks for one.
+2. Read the **Before you begin** section, then run the cells in order with **Shift + Enter**.
+3. Each notebook starts with a question, shows a run, and tells you what to look for. Change the prompts and try your own data.
+
+### 6. Clean up
+
+Model calls are billed to your Azure subscription. When you're done, delete the resources you created (the workshop has `bash infra/teardown.sh`), and **stop your codespace** from [github.com/codespaces](https://github.com/codespaces) so it doesn't use your Codespaces hours.
+
+Requirements, supported models, endpoint configuration, and environment variable names are documented per sample.
 
 ## Model access and credentials
 
-Samples connect to MAI model deployments through publicly available endpoints. You supply your own credentials through environment variables.
+Samples connect to MAI model deployments through publicly available endpoints, and sign in with Microsoft Entra ID through your `az login` session (`DefaultAzureCredential`). `.env` files hold only endpoints and deployment names.
 
 - Never put credentials directly in source code or notebooks.
 - Never commit secrets, local credential files, or notebook outputs containing sensitive information.
