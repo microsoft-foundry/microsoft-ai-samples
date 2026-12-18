@@ -48,6 +48,13 @@
       "alt": "MAI Models · Multimodal Product Launch — Make the launch film: Can our pictures, a voice and captions become a launch film? Microsoft AI Samples"
     },
     {
+      "out": "workshops/mai-multimodal-product-launch/assets/banners/06-ready-for-launch.svg",
+      "art": "checklist",
+      "title": "Ready for launch?",
+      "subtitle": "Can a fast decision model check everything we made?",
+      "alt": "MAI Models · Multimodal Product Launch — Ready for launch?: Can a fast decision model check everything we made? Microsoft AI Samples"
+    },
+    {
       "out": "workshops/mai-multimodal-product-launch/assets/banners/99-learner-guide.svg",
       "art": "open-book",
       "title": "Learner guide",

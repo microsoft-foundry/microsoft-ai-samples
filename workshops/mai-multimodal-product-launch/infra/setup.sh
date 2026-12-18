@@ -149,6 +149,22 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
   else
     echo "    ℹ️  No Fal-LTX-2.5-Fast deployment, so 05 (the launch film) can only replay. Deploy it in the Foundry portal to run it live."
   fi
+  DECISION="$(az cognitiveservices account deployment list --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" \
+    --query "[?properties.model.name=='Microsoft-Decision-1.1'].name | [0]" -o tsv)"
+  if [[ -n "$DECISION" ]]; then
+    set_env MODEL_DECISION "$DECISION"
+    echo "    ✅ The launch check (06) will use $DECISION"
+  else
+    echo "    ℹ️  No Microsoft-Decision-1.1 deployment, so 06 (ready for launch?) can only replay. Deploy it in the Foundry portal to run it live."
+  fi
+  CHAT="$(az cognitiveservices account deployment list --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" \
+    --query "[?name=='${MODEL_CHAT:-gpt-6.2-sol}'].name | [0]" -o tsv)"
+  if [[ -n "$CHAT" ]]; then
+    set_env MODEL_CHAT "$CHAT"
+    echo "    ✅ The latency comparison in 06 will use $CHAT"
+  else
+    echo "    ℹ️  No ${MODEL_CHAT:-gpt-6.2-sol} deployment, so 06 skips its latency comparison. Set MODEL_CHAT to another chat deployment to add it."
+  fi
   echo
   echo "✅ Done. .env points at $ACCOUNT ($LOCATION), project $PROJECT. Nothing was created."
   echo "   Don't run infra/teardown.sh on a shared resource group: it deletes the whole group."
@@ -222,5 +238,6 @@ echo
 echo "✅ Done. Resources are in $RESOURCE_GROUP ($LOCATION)."
 echo "   New role assignments can take a few minutes to apply. If the first live call returns 401 or 403, wait and retry."
 echo "   For 05 (the launch film), deploy Fal-LTX-2.5-Fast in the Foundry portal, then run this script again to add it to .env."
+echo "   For 06 (ready for launch?), deploy Microsoft-Decision-1.1 (name it, for example, Decision-1.1) the same way."
 echo "   Switch a notebook to live with DEMO_MODE=\"live\" in its mode cell, or DEMO_MODE=live in .env."
 echo "   When you're finished: bash infra/teardown.sh"
