@@ -56,11 +56,13 @@ python3 -m venv .venv
 1. **Sign in.** `az login --use-device-code`
 2. **Deploy.** 
    - Ensure you are in the `workshops/mai-multimodal-product-launch` folder
-   - Run `bash infra/setup.sh`. It:
-      - checks that your region offers the MAI image models, and skips them with a warning if not,
-      - creates a resource group with a Microsoft Foundry resource and project,
-      - deploys **MAI-Image-2.7** and **MAI-Image-2.7-Flash**, and gives you the **Foundry User** role,
-      - writes this folder's `.env` with the endpoint and deployment names.
+   - Run `bash infra/setup.sh`. It **reuses a Foundry resource first**, and only creates one after you confirm:
+      - if this folder's `.env` already names one (`FOUNDRY_ACCOUNT_NAME` and `AZURE_RESOURCE_GROUP`), it uses that and creates nothing,
+      - otherwise it lists the Foundry resources in your subscription, so you can pick one,
+      - if you pick none, it shows what it will create (a resource group with a Foundry resource and project, **MAI-Image-2.7** and **MAI-Image-2.7-Flash** deployments, and the **Foundry User** role for you) and asks before it starts,
+      - either way, it writes this folder's `.env` with the endpoint and deployment names.
+
+   Add `--yes` to skip the questions, for example in automation.
 
    Voice and transcription come with the Foundry resource, so there's nothing to deploy for 02 and 03.
 3. **Switch to live.** In each notebook's "Before you start" section, set `DEMO_MODE = "live"` in the mode cell. To switch every notebook at once, add `DEMO_MODE=live` to `.env` instead. The mode cell wins over `.env`.
@@ -71,9 +73,9 @@ python3 -m venv .venv
 | --- | --- | --- |
 | Region | `eastus` | `AZURE_LOCATION=<region> bash infra/setup.sh` |
 | Resource group | `rg-mai-multimodal-product-launch` | `AZURE_RESOURCE_GROUP=<name> bash infra/setup.sh` |
-| Use an existing Foundry resource, create nothing | Off | `AZURE_RESOURCE_GROUP=<group> FOUNDRY_ACCOUNT_NAME=<resource> bash infra/setup.sh` |
+| Use an existing Foundry resource, create nothing | Asks | Pick it from the list, or set `FOUNDRY_ACCOUNT_NAME` and `AZURE_RESOURCE_GROUP` in `.env` or your shell |
 
-> ♻️ **Already have a Foundry resource?** With `FOUNDRY_ACCOUNT_NAME` set, `setup.sh` creates nothing. It checks that the `MAI-Image-2.7` and `MAI-Image-2.7-Flash` deployments exist (set `MODEL_IMAGE_HERO` and `MODEL_IMAGE_BULK` if yours have other names) and writes `.env`. Don't run `teardown.sh` on a shared resource group: it deletes the whole group.
+> ♻️ **Already have a Foundry resource?** When you pick it, or `FOUNDRY_ACCOUNT_NAME` is set, `setup.sh` creates nothing. It checks that the `MAI-Image-2.7` and `MAI-Image-2.7-Flash` deployments exist (set `MODEL_IMAGE_HERO` and `MODEL_IMAGE_BULK` if yours have other names) and writes `.env`. Don't run `teardown.sh` on a shared resource group: it deletes the whole group.
 
 > 🌎 **Region:** `eastus` offers every MAI model this workshop uses: image, voice and transcription. Other regions may lack some of them. For example, `westus` has no MAI voices, and `westus3` has no MAI image models. See [Speech regions](https://learn.microsoft.com/azure/ai-services/speech-service/regions) and the Foundry model catalog.
 

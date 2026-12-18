@@ -2,17 +2,17 @@
 # Copyright (c) Microsoft Corporation.
 # Licensed under the MIT License.
 
-# Deploy the Azure resources for this workshop and write ../.env.
+# Set up the Azure resources for this workshop and write ../.env.
 #
-#   bash infra/setup.sh                    # defaults: eastus, rg-mai-multimodal-product-launch
-#   AZURE_LOCATION=swedencentral AZURE_RESOURCE_GROUP=rg-my-launch bash infra/setup.sh
+#   bash infra/setup.sh          # reuse a Foundry resource, or create one after you confirm
+#   bash infra/setup.sh --yes    # no questions: reuse what .env names, otherwise create
 #
-# Creates: a Microsoft Foundry resource + project, MAI-Image-2.7 and MAI-Image-2.7-Flash
+# Reuse comes first. If this folder's .env (or your shell) sets FOUNDRY_ACCOUNT_NAME and
+# AZURE_RESOURCE_GROUP, that resource is used and nothing is created. Otherwise the script lists
+# the Foundry resources in your subscription so you can pick one, and asks before it creates:
+# a resource group (default rg-mai-multimodal-product-launch in eastus, or AZURE_RESOURCE_GROUP and
+# AZURE_LOCATION), a Microsoft Foundry resource + project, MAI-Image-2.7 and MAI-Image-2.7-Flash
 # deployments, and the Foundry User role for you. Voice and transcription need no deployment.
-#
-# Already have a Foundry resource with the image models deployed? Point at it, and nothing is created:
-#
-#   AZURE_RESOURCE_GROUP=rg-existing FOUNDRY_ACCOUNT_NAME=my-foundry bash infra/setup.sh
 #
 # Optional: FOUNDRY_PROJECT_NAME (default: the resource's first project), and MODEL_IMAGE_HERO /
 # MODEL_IMAGE_BULK if your deployment names differ from the model names.
@@ -21,6 +21,17 @@ set -euo pipefail
 INFRA_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 WORKSHOP_DIR="$(dirname "$INFRA_DIR")"
 ENV_FILE="$WORKSHOP_DIR/.env"
+ASSUME_YES=false
+[[ "${1:-}" == "--yes" || "${1:-}" == "-y" ]] && ASSUME_YES=true
+
+read_env() { [[ -f "$ENV_FILE" ]] && grep -E "^$1=" "$ENV_FILE" | tail -1 | cut -d= -f2- || true; }
+
+# Settings in your shell win; otherwise reuse what .env already says.
+AZURE_RESOURCE_GROUP="${AZURE_RESOURCE_GROUP:-$(read_env AZURE_RESOURCE_GROUP)}"
+AZURE_LOCATION="${AZURE_LOCATION:-$(read_env AZURE_LOCATION)}"
+FOUNDRY_ACCOUNT_NAME="${FOUNDRY_ACCOUNT_NAME:-$(read_env FOUNDRY_ACCOUNT_NAME)}"
+MODEL_IMAGE_HERO="${MODEL_IMAGE_HERO:-$(read_env MODEL_IMAGE_HERO)}"
+MODEL_IMAGE_BULK="${MODEL_IMAGE_BULK:-$(read_env MODEL_IMAGE_BULK)}"
 
 # eastus offers every MAI model used here. Other regions may lack voices or image models.
 LOCATION="${AZURE_LOCATION:-eastus}"
@@ -54,6 +65,22 @@ else
   PRINCIPAL_TYPE="User"
 fi
 
+if [[ -z "$FOUNDRY_ACCOUNT_NAME" && -t 0 && "$ASSUME_YES" == false ]]; then
+  mapfile -t FOUND < <(az cognitiveservices account list --query "[?kind=='AIServices'].[name, resourceGroup, location]" -o tsv)
+  if (( ${#FOUND[@]} )); then
+    echo "==> Foundry resources already in this subscription"
+    for i in "${!FOUND[@]}"; do
+      read -r name group region <<<"${FOUND[$i]}"
+      printf "    %2d) %s  (%s, %s)\n" "$((i + 1))" "$name" "$group" "$region"
+    done
+    read -r -p "    Reuse one? Enter its number, or press Enter to create a new one: " PICK
+    if [[ "$PICK" =~ ^[0-9]+$ ]] && (( PICK >= 1 && PICK <= ${#FOUND[@]} )); then
+      read -r FOUNDRY_ACCOUNT_NAME AZURE_RESOURCE_GROUP _ <<<"${FOUND[$((PICK - 1))]}"
+      RESOURCE_GROUP="$AZURE_RESOURCE_GROUP"
+    fi
+  fi
+fi
+
 if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
   ACCOUNT="$FOUNDRY_ACCOUNT_NAME"
   if [[ -z "${AZURE_RESOURCE_GROUP:-}" ]]; then
@@ -63,6 +90,7 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
   echo "==> Using existing Foundry resource $ACCOUNT in $RESOURCE_GROUP (nothing will be created)"
   if ! ACCOUNT_ID="$(az cognitiveservices account show --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" --query id -o tsv 2>/dev/null)"; then
     echo "⚠️  Can't find $ACCOUNT in $RESOURCE_GROUP. Check both names and your subscription."
+    echo "    Deleted it with teardown.sh? Remove FOUNDRY_ACCOUNT_NAME from .env, then run this script again to create a new one."
     exit 1
   fi
   LOCATION="$(az cognitiveservices account show --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" --query location -o tsv)"
@@ -108,6 +136,20 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
   echo "✅ Done. .env points at $ACCOUNT ($LOCATION), project $PROJECT. Nothing was created."
   echo "   Don't run infra/teardown.sh on a shared resource group: it deletes the whole group."
   exit 0
+fi
+
+echo "==> No existing Foundry resource chosen, so this creates new ones:"
+echo "    resource group $RESOURCE_GROUP in $LOCATION, a Foundry resource and project, and the image model deployments."
+if [[ "$ASSUME_YES" == false ]]; then
+  if [[ ! -t 0 ]]; then
+    echo "⚠️  Not running interactively, so nothing was created. Run again with --yes to create them."
+    exit 1
+  fi
+  read -r -p "    Create them? [y/N] " CONFIRM
+  if [[ ! "$CONFIRM" =~ ^[Yy]$ ]]; then
+    echo "Nothing was created."
+    exit 0
+  fi
 fi
 
 echo "==> Checking which MAI image models $LOCATION offers"
