@@ -37,6 +37,7 @@ MODEL_IMAGE_BULK="${MODEL_IMAGE_BULK:-$(read_env MODEL_IMAGE_BULK)}"
 LOCATION="${AZURE_LOCATION:-eastus}"
 RESOURCE_GROUP="${AZURE_RESOURCE_GROUP:-rg-mai-multimodal-product-launch}"
 IMAGE_MODELS=("MAI-Image-2.7" "MAI-Image-2.7-Flash")
+STREAMING_MODEL="MAI-Transcribe-2-Streaming"
 
 set_env() {
   local key="$1" value="$2"
@@ -132,6 +133,14 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
       --query "min([?name=='$HERO' || name=='$BULK'].sku.capacity)" -o tsv)"
     if [[ -n "$RPM" ]]; then set_env RATE_LIMIT_RPM "$RPM"; fi
   fi
+  STREAMING="$(az cognitiveservices account deployment list --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" \
+    --query "[?properties.model.name=='$STREAMING_MODEL'].name | [0]" -o tsv)"
+  if [[ -n "$STREAMING" ]]; then
+    set_env MODEL_TRANSCRIBE_STREAMING "$STREAMING"
+    echo "    ✅ Live captions (03, section 3.10) will use $STREAMING"
+  else
+    echo "    ℹ️  No $STREAMING_MODEL deployment, so section 3.10 (live captions) will skip."
+  fi
   echo
   echo "✅ Done. .env points at $ACCOUNT ($LOCATION), project $PROJECT. Nothing was created."
   echo "   Don't run infra/teardown.sh on a shared resource group: it deletes the whole group."
@@ -166,6 +175,13 @@ for model in "${IMAGE_MODELS[@]}"; do
   fi
 done
 [[ "$DEPLOY_IMAGES" == true ]] && echo "    ✅ ${IMAGE_MODELS[*]}"
+DEPLOY_STREAMING=false
+if grep -qx "$STREAMING_MODEL" <<<"$AVAILABLE"; then
+  DEPLOY_STREAMING=true
+  echo "    ✅ $STREAMING_MODEL, for live captions in 03"
+else
+  echo "    ℹ️  $STREAMING_MODEL isn't offered in $LOCATION, so section 3.10 (live captions) will skip."
+fi
 
 echo "==> Creating resource group $RESOURCE_GROUP in $LOCATION"
 az group create --name "$RESOURCE_GROUP" --location "$LOCATION" \
@@ -176,7 +192,7 @@ OUTPUTS="$(az deployment group create \
   --name mai-multimodal-product-launch \
   --resource-group "$RESOURCE_GROUP" \
   --template-file "$INFRA_DIR/main.bicep" \
-  --parameters location="$LOCATION" principalId="$PRINCIPAL_ID" principalType="$PRINCIPAL_TYPE" deployImageModels="$DEPLOY_IMAGES" \
+  --parameters location="$LOCATION" principalId="$PRINCIPAL_ID" principalType="$PRINCIPAL_TYPE" deployImageModels="$DEPLOY_IMAGES" deployStreaming="$DEPLOY_STREAMING" \
   --query properties.outputs -o json)"
 
 output() { python3 -c "import json,sys; print(json.load(sys.stdin)['$1']['value'])" <<<"$OUTPUTS"; }
@@ -192,6 +208,7 @@ if [[ "$DEPLOY_IMAGES" == true ]]; then
   set_env MODEL_IMAGE_BULK "${IMAGE_MODELS[1]}"
   set_env RATE_LIMIT_RPM 5
 fi
+[[ "$DEPLOY_STREAMING" == true ]] && set_env MODEL_TRANSCRIBE_STREAMING "$STREAMING_MODEL"
 
 echo
 echo "✅ Done. Resources are in $RESOURCE_GROUP ($LOCATION)."

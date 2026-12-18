@@ -22,6 +22,9 @@ param principalType string = 'User'
 @description('Deploy the MAI image models. setup.sh turns this off if the region does not offer them.')
 param deployImageModels bool = true
 
+@description('Deploy MAI-Transcribe-2-Streaming for live captions. setup.sh turns this on only where the region offers it.')
+param deployStreaming bool = false
+
 @description('Image model deployments. Capacity is requests per minute for these models.')
 param imageModels array = [
   { name: 'MAI-Image-2.7', version: '2026-11-02', capacity: 5 }
@@ -76,6 +79,17 @@ resource deployments 'Microsoft.CognitiveServices/accounts/deployments@2025-06-0
     dependsOn: [project]
   }
 ]
+
+resource streaming 'Microsoft.CognitiveServices/accounts/deployments@2025-06-01' = if (deployStreaming) {
+  parent: account
+  name: 'MAI-Transcribe-2-Streaming'
+  sku: { name: 'GlobalStandard', capacity: 5 }
+  properties: {
+    model: { format: 'Microsoft', name: 'MAI-Transcribe-2-Streaming', version: '2026-08-06' }
+    versionUpgradeOption: 'OnceNewDefaultVersionAvailable'
+  }
+  dependsOn: [deployments]
+}
 
 resource foundryUser 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
   scope: account
