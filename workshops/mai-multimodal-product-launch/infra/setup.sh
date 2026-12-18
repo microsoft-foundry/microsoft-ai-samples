@@ -141,6 +141,14 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
   else
     echo "    ℹ️  No $STREAMING_MODEL deployment, so section 3.10 (live captions) will skip."
   fi
+  VIDEO="$(az cognitiveservices account deployment list --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" \
+    --query "[?properties.model.name=='Fal-LTX-2.5-Fast'].name | [0]" -o tsv)"
+  if [[ -n "$VIDEO" ]]; then
+    set_env MODEL_VIDEO "$VIDEO"
+    echo "    ✅ The launch film (05) will use $VIDEO"
+  else
+    echo "    ℹ️  No Fal-LTX-2.5-Fast deployment, so 05 (the launch film) can only replay. Deploy it in the Foundry portal to run it live."
+  fi
   echo
   echo "✅ Done. .env points at $ACCOUNT ($LOCATION), project $PROJECT. Nothing was created."
   echo "   Don't run infra/teardown.sh on a shared resource group: it deletes the whole group."
@@ -213,5 +221,6 @@ fi
 echo
 echo "✅ Done. Resources are in $RESOURCE_GROUP ($LOCATION)."
 echo "   New role assignments can take a few minutes to apply. If the first live call returns 401 or 403, wait and retry."
+echo "   For 05 (the launch film), deploy Fal-LTX-2.5-Fast in the Foundry portal, then run this script again to add it to .env."
 echo "   Switch a notebook to live with DEMO_MODE=\"live\" in its mode cell, or DEMO_MODE=live in .env."
 echo "   When you're finished: bash infra/teardown.sh"

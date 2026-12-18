@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -42,6 +43,13 @@ def promote(number: str) -> None:
             if not (picture.mode == "RGBA" and picture.getchannel("A").getextrema()[0] < 255):
                 picture = picture.convert("RGB")
             picture.save(target / f"{path.stem}.webp", "WEBP", quality=85, method=6)
+        elif path.suffix.lower() == ".mp4":
+            if path.stem.endswith("-preview"):
+                continue  # The notebook makes its own small preview in replay
+            # Replay only needs a small copy: 540p, compressed. The full video stays in output/.
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-vf", "scale=-2:540",
+                            "-c:v", "libx264", "-crf", "30", "-preset", "slow", "-c:a", "aac", "-b:a", "64k",
+                            "-movflags", "+faststart", str(target / path.name)], check=True)
         else:
             shutil.copy2(path, target / path.name)
         count += 1

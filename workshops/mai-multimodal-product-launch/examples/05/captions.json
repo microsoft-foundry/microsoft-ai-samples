@@ -1,0 +1,79 @@
+{
+  "durationMilliseconds": 10000,
+  "combinedPhrases": [
+    {
+      "text": "The TrailMaster X4 is back, ready for rain. $250 at Contoso Outdoors."
+    }
+  ],
+  "phrases": [
+    {
+      "offsetMilliseconds": 0,
+      "durationMilliseconds": 10000,
+      "text": "The TrailMaster X4 is back, ready for rain. $250 at Contoso Outdoors.",
+      "words": [
+        {
+          "text": "The",
+          "offsetMilliseconds": 40,
+          "durationMilliseconds": 139
+        },
+        {
+          "text": "TrailMaster",
+          "offsetMilliseconds": 180,
+          "durationMilliseconds": 740
+        },
+        {
+          "text": "X4",
+          "offsetMilliseconds": 1040,
+          "durationMilliseconds": 940
+        },
+        {
+          "text": "is",
+          "offsetMilliseconds": 2280,
+          "durationMilliseconds": 239
+        },
+        {
+          "text": "back,",
+          "offsetMilliseconds": 2520,
+          "durationMilliseconds": 500
+        },
+        {
+          "text": "ready",
+          "offsetMilliseconds": 3560,
+          "durationMilliseconds": 339
+        },
+        {
+          "text": "for",
+          "offsetMilliseconds": 3900,
+          "durationMilliseconds": 160
+        },
+        {
+          "text": "rain.",
+          "offsetMilliseconds": 4060,
+          "durationMilliseconds": 519
+        },
+        {
+          "text": "$250",
+          "offsetMilliseconds": 5040,
+          "durationMilliseconds": 1580
+        },
+        {
+          "text": "at",
+          "offsetMilliseconds": 7060,
+          "durationMilliseconds": 259
+        },
+        {
+          "text": "Contoso",
+          "offsetMilliseconds": 7320,
+          "durationMilliseconds": 839
+        },
+        {
+          "text": "Outdoors.",
+          "offsetMilliseconds": 8160,
+          "durationMilliseconds": 839
+        }
+      ],
+      "locale": "en",
+      "confidence": 0
+    }
+  ]
+}

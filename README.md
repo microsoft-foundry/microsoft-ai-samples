@@ -27,12 +27,12 @@ Explore practical developer scenarios through runnable code, notebooks, and hand
 
 | Type | Name | What you'll build | MAI models |
 | --- | --- | --- | --- |
-| Sample | [Sketch to campaign](samples/mai-image-sketch-to-product/) | Product concepts, campaign scenes and branded social posts generated from sketches | MAI Image 2.7 Flash, MAI Image 2.7 |
-| Workshop | [Multimodal Product Launch](workshops/mai-multimodal-product-launch/) | A launch kit for a retail product: posters and ads, a radio spot, checked transcripts, and a new storefront | MAI Image 2.7, MAI Image 2.7 Flash, MAI Voice 2.1, MAI Transcribe 2, MAI Code Flash (in GitHub Copilot) |
-| Sample | [Text to speech with MAI-Voice](samples/mai-voice-text-to-speech/) | A podcast opening generated from a script, with voices, speaking styles and SSML | MAI Voice 2.1, MAI Voice 2.1 Flash |
-| Sample | [Speech to text with MAI-Transcribe](samples/mai-transcribe-speech-to-text/) | A podcast transcript with speaker diarization, word timestamps and keyword hints | MAI Transcribe 2 |
-| Sample | [Multi-model podcast studio](samples/multi-model-podcast-studio/) | Narrated, source-checked decks and podcasts generated from model release announcements | MAI Voice 2.1, MAI Image 2.7, MAI Image 2.7 Flash, MAI Transcribe 2 (+ Microsoft Decision 1.1, GPT-6 Sol) |
-| Dataset | [Contoso Retail](data/contoso-retail/) | Shared product catalog (20 products, manuals, photos) for retail scenarios | — |
+| Sample | [Sketch to campaign](samples/mai-image-sketch-to-product/README.md) | Product concepts, campaign scenes and branded social posts generated from sketches | MAI Image 2.7 Flash, MAI Image 2.7 |
+| Workshop | [Multimodal Multi-model Product Launch](workshops/mai-multimodal-product-launch/README.md) | A launch kit for a retail product: posters and ads, a radio spot, checked transcripts, a new storefront and a captioned launch film | MAI Image 2.7, MAI Image 2.7 Flash, MAI Voice 2.1, MAI Transcribe 2.5, MAI Code 2 Flash (in GitHub Copilot) (+ LTX 2.5 Fast video from fal) |
+| Sample | [Text to speech with MAI-Voice](samples/mai-voice-text-to-speech/README.md) | A podcast opening generated from a script, with voices, speaking styles and SSML | MAI Voice 2.1, MAI Voice 2.1 Flash |
+| Sample | [Speech to text with MAI-Transcribe](samples/mai-transcribe-speech-to-text/README.md) | A podcast transcript with speaker diarization, word timestamps and keyword hints | MAI Transcribe 2 |
+| Sample | [Multi-model podcast studio](samples/multi-model-podcast-studio/README.md) | Narrated, source-checked decks and podcasts generated from model release announcements | MAI Voice 2.1, MAI Image 2.7, MAI Image 2.7 Flash, MAI Transcribe 2 (+ Microsoft Decision 1.1, GPT-6 Sol) |
+| Dataset | [Contoso Retail](data/contoso-retail/README.md) | Shared product catalog (20 products, manuals, photos) for retail scenarios | — |
 | | | | |
 
 Find the rest of the catalog in [`samples/`](samples/), [`workshops/`](workshops/), and [`data/`](data/). More notebooks and workshops will be added as they become available.
@@ -98,7 +98,7 @@ You'll need the **Foundry User** role on the Microsoft Foundry resource you use.
 
 | If you want to… | Start here |
 | --- | --- |
-| Learn the MAI models end to end, with a story | The [Multimodal Product Launch](workshops/mai-multimodal-product-launch/) workshop. Set `DEMO_MODE=replay` to view outputs from a saved run, or `DEMO_MODE=live` to run it against live model deployments |
+| Learn the MAI models end to end, with a story | The [Multimodal Multi-model Product Launch](workshops/mai-multimodal-product-launch/README.md) workshop. Set `DEMO_MODE=replay` to view outputs from a saved run, or `DEMO_MODE=live` to run it against live model deployments |
 | Try one model or feature | A sample in [`samples/`](samples/) |
 | Code with MAI | GitHub Copilot in VS Code: choose MAI Code 2 or MAI Code 2 Flash in the model picker (see [Accessing MAI models](#accessing-mai-models)) |
 

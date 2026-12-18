@@ -2,11 +2,11 @@
 
 ---
 
-# Multimodal Product Launch with MAI Models
+# Multimodal Multi-model Product Launch with MAI Models
 
 > **What can Microsoft AI (MAI) models do for a real product launch — and which model fits each job?**
 
-A hands-on workshop for developers. **Contoso Outdoors**, a made-up retailer of camping gear, is relaunching its **TrailMaster X4** tent. You'll build the whole launch kit with MAI models in Microsoft Foundry and GitHub Copilot: posters and ads with **MAI-Image**, a radio spot with **MAI-Voice**, checked transcripts with **MAI-Transcribe**, and a new storefront with a **MAI-Code** model.
+A hands-on workshop for developers. **Contoso Outdoors**, a made-up retailer of camping gear, is relaunching its **TrailMaster X4** tent. You'll build the whole launch kit with MAI models in Microsoft Foundry and GitHub Copilot: posters and ads with **MAI-Image**, a radio spot with **MAI-Voice**, checked transcripts with **MAI-Transcribe**, a new storefront with a **MAI-Code** model, and a launch film that brings them together with a video model from **fal**.
 
 Each notebook gives one job to one MAI model family, and answers the questions a customer would ask about it. Where a model comes in a standard and a **Flash** version, we try both and decide which job needs which.
 
@@ -21,9 +21,10 @@ Each notebook gives one job to one MAI model family, and answers the questions a
 | 02 | [Give it a voice](./02-give-it-a-voice.ipynb) | How can MAI Voice 2.1 models give a launch its voice? | MAI Voice 2.1, MAI Voice 2.1 Flash |
 | 03 | [Hear your customers](./03-hear-your-customers.ipynb) | How can MAI Transcribe 2.5 turn launch audio into answers? | MAI Transcribe 2.5 |
 | 04 | [Refresh the storefront](./04-refresh-the-storefront.ipynb) | Can a coding model turn our napkin sketch into a website? | The latest MAI Code Flash model in GitHub Copilot (MAI Code 2 Flash in December 2026) |
-| 99 | [Learner guide](./99-learner-guide.ipynb) | How do you build with MAI models, step by step? | Every MAI model family: a reference manual with request templates and a debugging playbook. Runs without Azure |
+| 05 | [Make the launch film](./05-launch-video-campaign.ipynb) | Can our launch pictures, a voice and captions become a 10-second teaser? | LTX 2.5 Fast (fal) with MAI-Image-2.7, MAI Voice 2.1 and MAI Transcribe 2.5 |
+| 99 | [Learner guide](./99-learner-guide.ipynb) | How do I build multi-model, multimodal AI? | **Vision:** MAI-Image-2.7 and 2.7-Flash · **Speech:** MAI Voice 2.1, MAI Transcribe 2.5 and MAI Transcribe 2 Streaming · **Video:** LTX 2.5 Fast from fal · **Code:** MAI Code 2 in GitHub Copilot. Annotated requests, settings, prompting guides and a debugging playbook. Runs without Azure |
 
-Each one stands alone, but they tell one story in order: the pictures from 01 become the radio ad in 02, the ad is checked in 03, and 04 puts it all on the new launch page. Keep 99 open beside them as your manual.
+Each one stands alone, but they tell one story in order: the pictures from 01 become the radio ad in 02, the ad is checked in 03, 04 puts it all on the new launch page, and 05 cuts the pictures and voice into a captioned launch film. Keep 99 open beside them as your manual.
 
 <br/>
 
@@ -79,7 +80,7 @@ python3 -m venv .venv
 
 > 🌎 **Region:** `eastus` offers every MAI model this workshop uses: image, voice and transcription. Other regions may lack some of them. For example, `westus` has no MAI voices, and `westus3` has no MAI image models. See [Speech regions](https://learn.microsoft.com/azure/ai-services/speech-service/regions) and the Foundry model catalog.
 
-Notebook 04 builds a website, so running it live also needs **Node.js** and npm, plus GitHub Copilot in VS Code. The readiness check in notebook 00 tells you what's missing.
+Notebook 04 builds a website, so running it live also needs **Node.js** and npm, plus GitHub Copilot in VS Code. Notebook 05 needs a **fal video model** deployment, such as LTX 2.5 Fast, named in `.env` as `MODEL_VIDEO` (deploy it in the Foundry portal; `setup.sh` finds it), and **FFmpeg**, which the dev container includes. The readiness check in notebook 00 tells you what's missing.
 
 Your pictures, audio and site files are saved under `output/`, which Git ignores. Replay mode shows yours first, then ours from `examples/`.
 
@@ -94,7 +95,8 @@ Your pictures, audio and site files are saved under `output/`, which Git ignores
 | **Release status varies** | MAI-Image-2.7 and Flash are in public preview in Foundry. MAI Voice 2.1 and Flash are in preview, and the MAI-Code Flash model in Copilot may be too. Check the model cards before production promises |
 | **Every run is different** | Your pictures and audio won't match ours. Judge them with each section's checklist, not by matching ours |
 | **Text and speech are English-first** | Have a native speaker check other languages |
-| **You pay per use** | Per picture, per character spoken and per hour transcribed. See [MAI pricing](https://aka.ms/MAIModelPricing) and [Speech pricing](https://aka.ms/SpeechPricing) |
+| **One model isn't from Microsoft** | The video model in 05 is served by fal, outside Microsoft, under [fal's terms](https://fal.ai/legal). Microsoft's product terms and data protection addendum don't cover that part. Send only pictures you're allowed to share |
+| **You pay per use** | Per picture, per character spoken, per hour transcribed and per second of video. See [MAI pricing](https://aka.ms/MAIModelPricing) and [Speech pricing](https://aka.ms/SpeechPricing) |
 
 <br/>
 
@@ -102,7 +104,7 @@ Your pictures, audio and site files are saved under `output/`, which Git ignores
 
 | Path | What it is |
 | --- | --- |
-| `00-…ipynb` to `04-…ipynb` | The notebooks |
+| `00-…ipynb` to `05-…ipynb` | The notebooks |
 | `requirements.txt` | The Python packages these notebooks need |
 | `.env.example` | Every setting the notebooks read. `infra/setup.sh` creates `.env` from it |
 | `infra/` | `main.bicep`, `setup.sh` and `teardown.sh`: everything Azure needs for this workshop |

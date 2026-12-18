@@ -41,11 +41,18 @@
       "alt": "MAI Models · Multimodal Product Launch — Refresh the storefront: Can a coding model turn our napkin sketch into a website? Microsoft AI Samples"
     },
     {
+      "out": "workshops/mai-multimodal-product-launch/assets/banners/05-launch-video-campaign.svg",
+      "art": "multimodal-samples",
+      "title": "Make the launch film",
+      "subtitle": "Can our pictures, a voice and captions become a launch film?",
+      "alt": "MAI Models · Multimodal Product Launch — Make the launch film: Can our pictures, a voice and captions become a launch film? Microsoft AI Samples"
+    },
+    {
       "out": "workshops/mai-multimodal-product-launch/assets/banners/99-learner-guide.svg",
       "art": "open-book",
       "title": "Learner guide",
-      "subtitle": "How do you build with MAI models, step by step?",
-      "alt": "MAI Models · Multimodal Product Launch — Learner guide: How do you build with MAI models, step by step? Microsoft AI Samples"
+      "subtitle": "How do I build multi-model, multimodal AI?",
+      "alt": "MAI Models · Multimodal Product Launch — Learner guide: How do I build multi-model, multimodal AI? Microsoft AI Samples"
     }
   ]
 }
