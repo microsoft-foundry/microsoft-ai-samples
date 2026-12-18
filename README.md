@@ -106,7 +106,14 @@ You'll need the **Foundry User** role on the Microsoft Foundry resource you use.
 
 Each sample's README lists the model deployments it needs.
 
-- **For the workshop:** run `bash infra/setup.sh` from its folder. It creates the Foundry resource and deployments, and writes `.env` for you. Already have a Foundry resource? Point the script at it and nothing is created; see the workshop's README.
+- **For the workshop:** change to the workshop folder, then run the setup script:
+
+  ```bash
+  cd workshops/mai-multimodal-product-launch
+  bash infra/setup.sh
+  ```
+
+  It creates the Foundry resource and deployments, and writes `.env` in that folder. Already have a Foundry resource? Point the script at it and nothing is created; see the [workshop's README](workshops/mai-multimodal-product-launch/README.md#run-it-live).
 - **For a sample:** deploy the models in the [Foundry portal](https://ai.azure.com), then copy `.env.example` to `.env` in the sample's folder and fill in your project endpoint and deployment names.
 
 `.env` holds only endpoints and deployment names, never keys, and Git ignores it.
