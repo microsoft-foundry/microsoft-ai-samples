@@ -33,6 +33,7 @@ Add rows for this week's releases, or point the optional `ANNOUNCEMENTS_FILE` se
    so you need no separate Speech setting.
 2. **Deployments** for each job: Microsoft-Decision-1.1, MAI-Image-2.7, MAI-Image-2.7-Flash, and (for notebook 02)
    a chat model for the writer, such as GPT-6 Sol. MAI-Voice-2.1 and MAI-Transcribe-2.5 need no deployment.
+   Deployment names can't contain "Microsoft", so name the Decision deployment `Decision-1.1`, as `.env.example` expects.
 3. **Sign in, keyless.** Run `az login`, and make sure you have the **Foundry User** role on the Foundry resource.
    The notebooks use `DefaultAzureCredential`, and no API keys.
 4. **Settings.** Copy [`.env.example`](.env.example) to `.env` next to the notebooks and fill in the endpoint and
