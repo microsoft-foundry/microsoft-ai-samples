@@ -98,7 +98,7 @@ You'll need the **Foundry User** role on the Microsoft Foundry resource you use.
 
 | If you want to… | Start here |
 | --- | --- |
-| Learn the MAI models end to end, with a story | The [Multimodal Product Launch](workshops/mai-multimodal-product-launch/) workshop. Its notebooks also run in **replay mode**, showing saved results without Azure |
+| Learn the MAI models end to end, with a story | The [Multimodal Product Launch](workshops/mai-multimodal-product-launch/) workshop. Set `DEMO_MODE=replay` to view outputs from a saved run, or `DEMO_MODE=live` to run it against live model deployments |
 | Try one model or feature | A sample in [`samples/`](samples/) |
 | Code with MAI | GitHub Copilot in VS Code: choose MAI Code 2 or MAI Code 2 Flash in the model picker (see [Accessing MAI models](#accessing-mai-models)) |
 
