@@ -19,57 +19,57 @@
         {
           "text": "TrailMaster",
           "offsetMilliseconds": 180,
-          "durationMilliseconds": 740
+          "durationMilliseconds": 620
         },
         {
           "text": "X4",
-          "offsetMilliseconds": 1040,
-          "durationMilliseconds": 940
+          "offsetMilliseconds": 800,
+          "durationMilliseconds": 520
         },
         {
           "text": "is",
-          "offsetMilliseconds": 2280,
-          "durationMilliseconds": 239
+          "offsetMilliseconds": 1320,
+          "durationMilliseconds": 119
         },
         {
           "text": "back,",
-          "offsetMilliseconds": 2520,
-          "durationMilliseconds": 500
+          "offsetMilliseconds": 1440,
+          "durationMilliseconds": 380
         },
         {
           "text": "ready",
-          "offsetMilliseconds": 3560,
-          "durationMilliseconds": 339
+          "offsetMilliseconds": 1940,
+          "durationMilliseconds": 300
         },
         {
           "text": "for",
-          "offsetMilliseconds": 3900,
-          "durationMilliseconds": 160
+          "offsetMilliseconds": 2240,
+          "durationMilliseconds": 179
         },
         {
           "text": "rain.",
-          "offsetMilliseconds": 4060,
-          "durationMilliseconds": 519
+          "offsetMilliseconds": 2420,
+          "durationMilliseconds": 439
         },
         {
           "text": "$250",
-          "offsetMilliseconds": 5040,
-          "durationMilliseconds": 1580
+          "offsetMilliseconds": 4880,
+          "durationMilliseconds": 1320
         },
         {
           "text": "at",
-          "offsetMilliseconds": 7060,
-          "durationMilliseconds": 259
+          "offsetMilliseconds": 7220,
+          "durationMilliseconds": 240
         },
         {
           "text": "Contoso",
-          "offsetMilliseconds": 7320,
-          "durationMilliseconds": 839
+          "offsetMilliseconds": 7460,
+          "durationMilliseconds": 799
         },
         {
           "text": "Outdoors.",
-          "offsetMilliseconds": 8160,
-          "durationMilliseconds": 839
+          "offsetMilliseconds": 8800,
+          "durationMilliseconds": 679
         }
       ],
       "locale": "en",

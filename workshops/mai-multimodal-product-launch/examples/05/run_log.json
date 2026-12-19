@@ -1,37 +1,37 @@
 {
   "1-midday": {
     "model": "Fal-LTX-2.5-Fast",
-    "seconds": 55.2,
+    "seconds": 57.3,
     "size": "1280×720",
     "clip_seconds": 6.0,
     "prompt": "Gentle handheld walk toward the green tent with the burnt-orange rainfly at a lakeside campsite. The rainfly ripples in a light breeze; the water sparkles."
   },
   "2-dusk": {
     "model": "Fal-LTX-2.5-Fast",
-    "seconds": 55.0,
+    "seconds": 54.2,
     "size": "1280×720",
     "clip_seconds": 6.0,
     "prompt": "Slow, steady push-in toward the glowing tent at dusk, keeping the tent in frame. The lantern flickers, the campfire flames dance, and the lake reflects the orange sky."
   },
   "voice-1-midday": {
     "model": "MAI-Voice-2.1",
-    "seconds": 2.7,
-    "audio_seconds": 4.66,
+    "seconds": 2.4,
+    "audio_seconds": 2.93,
     "text": "The TrailMaster X4 is back, ready for rain."
   },
   "voice-2-dusk": {
     "model": "MAI-Voice-2.1",
-    "seconds": 2.0,
-    "audio_seconds": 4.13,
+    "seconds": 1.9,
+    "audio_seconds": 4.61,
     "text": "Two hundred fifty dollars, at Contoso Outdoors."
   },
   "captions": {
     "model": "MAI-Transcribe-2.5",
-    "seconds": 1.37
+    "seconds": 2.24
   },
   "launch-film": {
     "model": "FFmpeg",
-    "seconds": 12.8,
+    "seconds": 12.1,
     "clip_seconds": 10.0
   }
 }

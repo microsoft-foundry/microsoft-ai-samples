@@ -1,0 +1,28 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.01,
+  "clip": "05-radio-en",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    }
+  },
+  "reply": {
+    "durationMilliseconds": 17260,
+    "combinedPhrases": [
+      {
+        "text": "Rain in the forecast? Bring it! The Trailmaster X4 from Outdoor Living sleeps four, stands up on its own, and comes with its own rainfly. Home, anywhere, for $250. Find it at Contoso Outdoors."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 17260,
+        "text": "Rain in the forecast? Bring it! The Trailmaster X4 from Outdoor Living sleeps four, stands up on its own, and comes with its own rainfly. Home, anywhere, for $250. Find it at Contoso Outdoors.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

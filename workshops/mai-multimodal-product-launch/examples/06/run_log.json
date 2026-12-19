@@ -1,0 +1,2360 @@
+{
+  "first-call": {
+    "model": "Decision-1.1",
+    "seconds": 0.597,
+    "answers": {
+      "main_point": {
+        "type": "choice",
+        "choice": "space",
+        "confidence": 0.7119526056325066,
+        "probabilities": {
+          "price": 0.004948236584741509,
+          "setup": 0.021944196389033686,
+          "space": 0.78396445422438,
+          "weather": 0.18914311280184481
+        }
+      },
+      "mentions_price": {
+        "type": "noul",
+        "noul": 0.00016445447554381577
+      },
+      "tone": {
+        "type": "score",
+        "score": 0.5172015344713714,
+        "confidence": 0.3425052562960591,
+        "legend": {
+          "0": "Flat",
+          "1": "Friendly",
+          "2": "Excited",
+          "3": "Over the top"
+        },
+        "probabilities": {
+          "0": 0.5068789422220443,
+          "1": 0.4693473487209715,
+          "2": 0.02346694142055257,
+          "3": 0.000306767636431582
+        }
+      }
+    },
+    "tokens": {
+      "input": 143,
+      "output": 3
+    },
+    "request": "d6c81f0f8d56"
+  },
+  "check-c01": {
+    "model": "Decision-1.1",
+    "seconds": 0.18,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.017267362773341087
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9993471252494883,
+        "probabilities": {
+          "differs": 0.0001670351734248159,
+          "matches": 0.00026821466024952976,
+          "no_price": 0.9995647501663256
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.635265342045759,
+        "probabilities": {
+          "cannot_tell": 0.23862153816414816,
+          "contradicted": 0.004534900472012548,
+          "supported": 0.7568435613638393
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.15883910057005154
+      }
+    },
+    "tokens": {
+      "input": 909,
+      "output": 4
+    },
+    "request": "c584e1d35023"
+  },
+  "check-c04": {
+    "model": "Decision-1.1",
+    "seconds": 0.198,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9989671804693894
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9995805010912417,
+        "probabilities": {
+          "differs": 9.688825819001375e-05,
+          "matches": 0.00018277768098208432,
+          "no_price": 0.9997203340608278
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9980984527939674,
+        "probabilities": {
+          "cannot_tell": 0.0008408071260737635,
+          "contradicted": 0.0004268910112813378,
+          "supported": 0.9987323018626448
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.36090464671212125
+      }
+    },
+    "tokens": {
+      "input": 908,
+      "output": 4
+    },
+    "request": "e2c6df24a170"
+  },
+  "check-c03": {
+    "model": "Decision-1.1",
+    "seconds": 0.539,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9980427186795294
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9833085672876409,
+        "probabilities": {
+          "differs": 0.004708101648308701,
+          "matches": 0.006419520159930799,
+          "no_price": 0.9888723781917605
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.988277432473383,
+        "probabilities": {
+          "cannot_tell": 0.005957030773869994,
+          "contradicted": 0.0018580142438747139,
+          "supported": 0.9921849549822552
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.4602292666120817
+      }
+    },
+    "tokens": {
+      "input": 909,
+      "output": 4
+    },
+    "request": "20f830b731f5"
+  },
+  "check-c02": {
+    "model": "Decision-1.1",
+    "seconds": 0.55,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9993281965547123
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.9985737498352214,
+        "probabilities": {
+          "differs": 0.0009003239936660275,
+          "matches": 0.9990491665568143,
+          "no_price": 5.050944951968022e-05
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9835833830355032,
+        "probabilities": {
+          "cannot_tell": 0.009246826801995294,
+          "contradicted": 0.0016975845076693875,
+          "supported": 0.9890555886903354
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.3684946657015898
+      }
+    },
+    "tokens": {
+      "input": 915,
+      "output": 4
+    },
+    "request": "d8e2cf48e6e9"
+  },
+  "check-c05": {
+    "model": "Decision-1.1",
+    "seconds": 0.178,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9792862913710182
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9976565824591135,
+        "probabilities": {
+          "differs": 0.0006277415363904618,
+          "matches": 0.000934536824200568,
+          "no_price": 0.998437721639409
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9889997897868881,
+        "probabilities": {
+          "cannot_tell": 0.006660425408199759,
+          "contradicted": 0.0006730480672081621,
+          "supported": 0.9926665265245921
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.49941584646644627
+      }
+    },
+    "tokens": {
+      "input": 908,
+      "output": 4
+    },
+    "request": "0d38a71ae415"
+  },
+  "check-c06": {
+    "model": "Decision-1.1",
+    "seconds": 0.178,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9890516986204998
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9986605567444322,
+        "probabilities": {
+          "differs": 0.00031829650754868573,
+          "matches": 0.0005746656628298722,
+          "no_price": 0.9991070378296215
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.8618497393750095,
+        "probabilities": {
+          "cannot_tell": 0.08401182013297827,
+          "contradicted": 0.008088353617015305,
+          "supported": 0.9078998262500064
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.30205544310738974
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "83365cbe8882"
+  },
+  "check-c08": {
+    "model": "Decision-1.1",
+    "seconds": 0.175,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.0747328559262613
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.999099172503586,
+        "probabilities": {
+          "differs": 0.00029018697068754716,
+          "matches": 0.0003103646935884854,
+          "no_price": 0.999399448335724
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.6070070343676959,
+        "probabilities": {
+          "cannot_tell": 0.25723089870009735,
+          "contradicted": 0.004764411721438757,
+          "supported": 0.7380046895784639
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.2622276342740368
+      }
+    },
+    "tokens": {
+      "input": 909,
+      "output": 4
+    },
+    "request": "fbee96f42ffc"
+  },
+  "check-c07": {
+    "model": "Decision-1.1",
+    "seconds": 0.194,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.969306244773251
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9989375916587231,
+        "probabilities": {
+          "differs": 0.00030091475801883265,
+          "matches": 0.0004073574694991223,
+          "no_price": 0.999291727772482
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "contradicted",
+        "confidence": 0.8172290375934441,
+        "probabilities": {
+          "cannot_tell": 0.10391246534815846,
+          "contradicted": 0.8781526917289627,
+          "supported": 0.01793484292287885
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.32389298946456185
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "7f9160b1ec8c"
+  },
+  "check-c10": {
+    "model": "Decision-1.1",
+    "seconds": 0.175,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.2658917952055975
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9989506920926001,
+        "probabilities": {
+          "differs": 0.0002959177718936424,
+          "matches": 0.0004036208330394974,
+          "no_price": 0.9993004613950668
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.4869344648923013,
+        "probabilities": {
+          "cannot_tell": 0.3355701790428704,
+          "contradicted": 0.006473511028928647,
+          "supported": 0.6579563099282009
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.30875168520107454
+      }
+    },
+    "tokens": {
+      "input": 909,
+      "output": 4
+    },
+    "request": "7a81db73f55f"
+  },
+  "check-c09": {
+    "model": "Decision-1.1",
+    "seconds": 0.2,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.998490680158993
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.9970965482085443,
+        "probabilities": {
+          "differs": 0.0018569996075998246,
+          "matches": 0.9980643654723629,
+          "no_price": 7.863492003731437e-05
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9580707850688881,
+        "probabilities": {
+          "cannot_tell": 0.024467834313579885,
+          "contradicted": 0.0034849756404947215,
+          "supported": 0.9720471900459254
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.21562944465114864
+      }
+    },
+    "tokens": {
+      "input": 914,
+      "output": 4
+    },
+    "request": "341553faf129"
+  },
+  "check-c11": {
+    "model": "Decision-1.1",
+    "seconds": 0.178,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 8.965592493912534e-05
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.999643474084388,
+        "probabilities": {
+          "differs": 0.00012555838407268195,
+          "matches": 0.00011212555966853688,
+          "no_price": 0.9997623160562588
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "cannot_tell",
+        "confidence": 0.9550470937346713,
+        "probabilities": {
+          "cannot_tell": 0.9700313958231143,
+          "contradicted": 0.002246637054923289,
+          "supported": 0.02772196712196247
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.12244498928296477
+      }
+    },
+    "tokens": {
+      "input": 907,
+      "output": 4
+    },
+    "request": "e823aefac7d4"
+  },
+  "check-c12": {
+    "model": "Decision-1.1",
+    "seconds": 0.195,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9983169376455455
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9995944002408765,
+        "probabilities": {
+          "differs": 0.0001198918201872342,
+          "matches": 0.0001505080192283159,
+          "no_price": 0.9997296001605843
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9759568970935593,
+        "probabilities": {
+          "cannot_tell": 0.012847719046186054,
+          "contradicted": 0.003181016224774378,
+          "supported": 0.9839712647290395
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.0585437285945692
+      }
+    },
+    "tokens": {
+      "input": 929,
+      "output": 4
+    },
+    "request": "950f86a64625"
+  },
+  "check-c13": {
+    "model": "Decision-1.1",
+    "seconds": 0.18,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9569817308647399
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.9982137055212381,
+        "probabilities": {
+          "differs": 0.0011330176419307918,
+          "matches": 0.9988091370141587,
+          "no_price": 5.784534391045175e-05
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.7956247379348147,
+        "probabilities": {
+          "cannot_tell": 0.1327691685418166,
+          "contradicted": 0.0034810061683067297,
+          "supported": 0.8637498252898765
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.12323872576224768
+      }
+    },
+    "tokens": {
+      "input": 914,
+      "output": 4
+    },
+    "request": "8365a3a8a0a0"
+  },
+  "check-c14": {
+    "model": "Decision-1.1",
+    "seconds": 0.186,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.08049612054292402
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9993804101827148,
+        "probabilities": {
+          "differs": 0.00014454852296920718,
+          "matches": 0.0002685113552209128,
+          "no_price": 0.9995869401218099
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "cannot_tell",
+        "confidence": 0.9986260967979503,
+        "probabilities": {
+          "cannot_tell": 0.999084064531967,
+          "contradicted": 0.0004492922554450658,
+          "supported": 0.000466643212587846
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.09852128960466458
+      }
+    },
+    "tokens": {
+      "input": 911,
+      "output": 4
+    },
+    "request": "b830a55a31b3"
+  },
+  "check-c15": {
+    "model": "Decision-1.1",
+    "seconds": 0.18,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 8.784085282591335e-05
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9995478183120561,
+        "probabilities": {
+          "differs": 8.002096014184249e-05,
+          "matches": 0.0002214334984875623,
+          "no_price": 0.9996985455413707
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "cannot_tell",
+        "confidence": 0.2491386963012402,
+        "probabilities": {
+          "cannot_tell": 0.4994257975341601,
+          "contradicted": 0.005049144610948803,
+          "supported": 0.49552505785489104
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.4310264819267788
+      }
+    },
+    "tokens": {
+      "input": 908,
+      "output": 4
+    },
+    "request": "f8667d44a59f"
+  },
+  "check-c16": {
+    "model": "Decision-1.1",
+    "seconds": 0.201,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.005271920618928952
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9976101023366706,
+        "probabilities": {
+          "differs": 0.0005726386150110865,
+          "matches": 0.001020626493875298,
+          "no_price": 0.9984067348911138
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "cannot_tell",
+        "confidence": 0.9771317971398674,
+        "probabilities": {
+          "cannot_tell": 0.9847545314265783,
+          "contradicted": 0.0016297046415134566,
+          "supported": 0.013615763931908248
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.18308670052632364
+      }
+    },
+    "tokens": {
+      "input": 913,
+      "output": 4
+    },
+    "request": "a24a0e6b63d7"
+  },
+  "check-c17": {
+    "model": "Decision-1.1",
+    "seconds": 0.196,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9978290992171734
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.9930677749730223,
+        "probabilities": {
+          "differs": 0.004566637125423406,
+          "matches": 0.9953785166486816,
+          "no_price": 5.484622589496633e-05
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9703087748495887,
+        "probabilities": {
+          "cannot_tell": 0.014641212538868966,
+          "contradicted": 0.005152937561405296,
+          "supported": 0.9802058498997257
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.3713488321300253
+      }
+    },
+    "tokens": {
+      "input": 2719,
+      "output": 4
+    },
+    "request": "1c2b248093a2"
+  },
+  "check-c18": {
+    "model": "Decision-1.1",
+    "seconds": 0.182,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.014710744542690588
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9997481452181547,
+        "probabilities": {
+          "differs": 7.691623005398898e-05,
+          "matches": 9.098695784293836e-05,
+          "no_price": 0.999832096812103
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "cannot_tell",
+        "confidence": 0.9990356240731084,
+        "probabilities": {
+          "cannot_tell": 0.9993570827154057,
+          "contradicted": 0.0003117510898314175,
+          "supported": 0.0003311661947628326
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.14631369236711156
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "eef79d3fedf3"
+  },
+  "check-c20": {
+    "model": "Decision-1.1",
+    "seconds": 0.179,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9757746307124319
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.996995012823553,
+        "probabilities": {
+          "differs": 0.0018928075322168713,
+          "matches": 0.9979966752157019,
+          "no_price": 0.00011051725208121919
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9319092920153713,
+        "probabilities": {
+          "cannot_tell": 0.04286051970104134,
+          "contradicted": 0.002533285622044534,
+          "supported": 0.9546061946769142
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.2947283479419226
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "884722775350"
+  },
+  "check-c19": {
+    "model": "Decision-1.1",
+    "seconds": 0.293,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9982895502183614
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.9201775733119326,
+        "probabilities": {
+          "differs": 0.05305249659727371,
+          "matches": 0.9467850488746218,
+          "no_price": 0.00016245452810456146
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.8847748447890349,
+        "probabilities": {
+          "cannot_tell": 0.03777377058144794,
+          "contradicted": 0.03904299955919537,
+          "supported": 0.9231832298593566
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.22470153157050704
+      }
+    },
+    "tokens": {
+      "input": 2718,
+      "output": 4
+    },
+    "request": "e868460a87af"
+  },
+  "check-c21": {
+    "model": "Decision-1.1",
+    "seconds": 0.178,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9978978090063856
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9990281301681581,
+        "probabilities": {
+          "differs": 0.00031110088745473424,
+          "matches": 0.0003368123337731676,
+          "no_price": 0.9993520867787721
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.983018325826456,
+        "probabilities": {
+          "cannot_tell": 0.008197646991211803,
+          "contradicted": 0.003123469124484365,
+          "supported": 0.9886788838843039
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.015584415258837485
+      }
+    },
+    "tokens": {
+      "input": 923,
+      "output": 4
+    },
+    "request": "4f43a41c3f8e"
+  },
+  "check-c22": {
+    "model": "Decision-1.1",
+    "seconds": 0.175,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9971831233731604
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9980706120158866,
+        "probabilities": {
+          "differs": 0.0005095341351825264,
+          "matches": 0.0007767245208931122,
+          "no_price": 0.9987137413439244
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.988535425689381,
+        "probabilities": {
+          "cannot_tell": 0.007059347762368134,
+          "contradicted": 0.0005837017780444862,
+          "supported": 0.9923569504595874
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.3315083262362942
+      }
+    },
+    "tokens": {
+      "input": 910,
+      "output": 4
+    },
+    "request": "68bf7d2cb71e"
+  },
+  "check-c23": {
+    "model": "Decision-1.1",
+    "seconds": 0.196,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9934977608359596
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9985601348128481,
+        "probabilities": {
+          "differs": 0.0003399939355474418,
+          "matches": 0.0006199161892203968,
+          "no_price": 0.9990400898752321
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9960645166055317,
+        "probabilities": {
+          "cannot_tell": 0.001920122954772514,
+          "contradicted": 0.0007035326415396659,
+          "supported": 0.9973763444036878
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.1619511513643272
+      }
+    },
+    "tokens": {
+      "input": 911,
+      "output": 4
+    },
+    "request": "c84c02cbf024"
+  },
+  "check-c24": {
+    "model": "Decision-1.1",
+    "seconds": 0.183,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9966884583934492
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9995401577309351,
+        "probabilities": {
+          "differs": 0.00010326218198376486,
+          "matches": 0.00020329933072625884,
+          "no_price": 0.99969343848729
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9935155631532666,
+        "probabilities": {
+          "cannot_tell": 0.0038737272996449755,
+          "contradicted": 0.00044923059817727763,
+          "supported": 0.9956770421021778
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.05768249379279447
+      }
+    },
+    "tokens": {
+      "input": 910,
+      "output": 4
+    },
+    "request": "f259e5d0c1d4"
+  },
+  "check-c25": {
+    "model": "Decision-1.1",
+    "seconds": 0.192,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9975101604133472
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9991345744728739,
+        "probabilities": {
+          "differs": 0.00018736321458357402,
+          "matches": 0.00038958713683379256,
+          "no_price": 0.9994230496485826
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9569734514386659,
+        "probabilities": {
+          "cannot_tell": 0.012718495839240465,
+          "contradicted": 0.01596586986831553,
+          "supported": 0.9713156342924439
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.03539966891317301
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "08535fb19a92"
+  },
+  "check-c26": {
+    "model": "Decision-1.1",
+    "seconds": 0.196,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9980314413100687
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9989669470370284,
+        "probabilities": {
+          "differs": 0.00022724345945503252,
+          "matches": 0.00046145851585939685,
+          "no_price": 0.9993112980246855
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9956994978434439,
+        "probabilities": {
+          "cannot_tell": 0.002331317272829128,
+          "contradicted": 0.0005356841648750111,
+          "supported": 0.997132998562296
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.38363776893427226
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "157b6b72747f"
+  },
+  "check-c27": {
+    "model": "Decision-1.1",
+    "seconds": 0.195,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.521913299753517
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9988849167832841,
+        "probabilities": {
+          "differs": 0.00030299708697868825,
+          "matches": 0.0004403917241652876,
+          "no_price": 0.999256611188856
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.4656170499327905,
+        "probabilities": {
+          "cannot_tell": 0.3467982973172249,
+          "contradicted": 0.009457002727581338,
+          "supported": 0.6437446999551937
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.2288884301011789
+      }
+    },
+    "tokens": {
+      "input": 916,
+      "output": 4
+    },
+    "request": "2b71ad902eca"
+  },
+  "check-c28": {
+    "model": "Decision-1.1",
+    "seconds": 0.184,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9475419342723483
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.9939529465222963,
+        "probabilities": {
+          "differs": 0.003879757481411148,
+          "matches": 0.9959686310148641,
+          "no_price": 0.00015161150372471215
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "cannot_tell",
+        "confidence": 0.7412213781150414,
+        "probabilities": {
+          "cannot_tell": 0.8274809187433609,
+          "contradicted": 0.006496811638455233,
+          "supported": 0.16602226961818378
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.0815195098806753
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "4eac2a7101f5"
+  },
+  "check-c29": {
+    "model": "Decision-1.1",
+    "seconds": 0.18,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.982408700870552
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9988131524015564,
+        "probabilities": {
+          "differs": 0.0005313201128727403,
+          "matches": 0.0002599116194230005,
+          "no_price": 0.9992087682677042
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.2510757348139707,
+        "probabilities": {
+          "cannot_tell": 0.16195341021239745,
+          "contradicted": 0.33732943324495546,
+          "supported": 0.5007171565426471
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.9913533268332007
+      }
+    },
+    "tokens": {
+      "input": 919,
+      "output": 4
+    },
+    "request": "86bd196fdd81"
+  },
+  "check-c30": {
+    "model": "Decision-1.1",
+    "seconds": 0.181,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9961604923305588
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9959715628726944,
+        "probabilities": {
+          "differs": 0.0021350012358925074,
+          "matches": 0.0005506235156444835,
+          "no_price": 0.9973143752484629
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "contradicted",
+        "confidence": 0.99202501176201,
+        "probabilities": {
+          "cannot_tell": 0.004404373078649857,
+          "contradicted": 0.9946833411746734,
+          "supported": 0.0009122857466766698
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.40702070135872154
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "e735986c05f0"
+  },
+  "check-c31": {
+    "model": "Decision-1.1",
+    "seconds": 0.193,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9857859122247884
+      },
+      "price": {
+        "type": "choice",
+        "choice": "differs",
+        "confidence": 0.9987618031707117,
+        "probabilities": {
+          "differs": 0.9991745354471411,
+          "matches": 0.000786707924815136,
+          "no_price": 3.875662804370593e-05
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "contradicted",
+        "confidence": 0.9179501963886199,
+        "probabilities": {
+          "cannot_tell": 0.04558241295918507,
+          "contradicted": 0.9453001309257466,
+          "supported": 0.009117456115068194
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.2441132023791179
+      }
+    },
+    "tokens": {
+      "input": 919,
+      "output": 4
+    },
+    "request": "fa9ee149929a"
+  },
+  "batch-check": {
+    "model": "Decision-1.1",
+    "seconds": 2.25,
+    "items": 31
+  },
+  "label-m02": {
+    "model": "Decision-1.1",
+    "seconds": 0.167,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.9999745011404371
+      }
+    },
+    "tokens": {
+      "input": 100,
+      "output": 1
+    },
+    "request": "aaac0fc3cf5a"
+  },
+  "label-m03": {
+    "model": "Decision-1.1",
+    "seconds": 0.168,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.9999699707912348
+      }
+    },
+    "tokens": {
+      "input": 104,
+      "output": 1
+    },
+    "request": "f4725bd93f18"
+  },
+  "label-m01": {
+    "model": "Decision-1.1",
+    "seconds": 0.185,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.5176045663438446
+      }
+    },
+    "tokens": {
+      "input": 168,
+      "output": 1
+    },
+    "request": "2835a3056a26"
+  },
+  "label-m04": {
+    "model": "Decision-1.1",
+    "seconds": 0.168,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.9999699622516734
+      }
+    },
+    "tokens": {
+      "input": 102,
+      "output": 1
+    },
+    "request": "9052b40f61fd"
+  },
+  "label-m05": {
+    "model": "Decision-1.1",
+    "seconds": 0.166,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.999974247663433
+      }
+    },
+    "tokens": {
+      "input": 100,
+      "output": 1
+    },
+    "request": "c662c8a8c35a"
+  },
+  "label-m06": {
+    "model": "Decision-1.1",
+    "seconds": 0.163,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.022333474184937058
+      }
+    },
+    "tokens": {
+      "input": 138,
+      "output": 1
+    },
+    "request": "42a3454718ea"
+  },
+  "batch-label": {
+    "model": "Decision-1.1",
+    "seconds": 0.35,
+    "items": 6
+  },
+  "chat-c01": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.585,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 739,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "50f6911d7f52"
+  },
+  "chat-c03": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.771,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 739,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "41b75e6c6f92"
+  },
+  "chat-c02": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.878,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 743,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "3acbb604ed6f"
+  },
+  "chat-c04": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.576,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 738,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "e844e5541d54"
+  },
+  "chat-c06": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.436,
+    "answer": {
+      "checkable": true,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "27fd6f1ffa99"
+  },
+  "chat-c05": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.678,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 737,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "3fe42c4d5457"
+  },
+  "chat-c07": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.258,
+    "answer": {
+      "checkable": true,
+      "verdict": "contradicted"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "c78aed533793"
+  },
+  "chat-c09": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.28,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "c4807c108abe"
+  },
+  "chat-c08": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.982,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 739,
+      "output": 21,
+      "reasoning": 0
+    },
+    "request": "77c11b762c44"
+  },
+  "chat-c10": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.359,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 739,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "63d5828e6d1c"
+  },
+  "chat-c11": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.316,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 737,
+      "output": 21,
+      "reasoning": 0
+    },
+    "request": "4c4cf42dfdfb"
+  },
+  "chat-c12": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.385,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 759,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "71b8f25797ba"
+  },
+  "chat-c13": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.57,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "d666e9401755"
+  },
+  "chat-c15": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.235,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 738,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "ae80eae53bc2"
+  },
+  "chat-c16": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.15,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 743,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "2259e93f351c"
+  },
+  "chat-c14": {
+    "model": "gpt-6.2-sol",
+    "seconds": 2.697,
+    "answer": {
+      "checkable": true,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 741,
+      "output": 138,
+      "reasoning": 113
+    },
+    "request": "ffd0f36ce452"
+  },
+  "chat-c17": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.186,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 2456,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "36c9a16f1e54"
+  },
+  "chat-c18": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.555,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 21,
+      "reasoning": 0
+    },
+    "request": "22a5f3e9bdf0"
+  },
+  "chat-c19": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.405,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 2454,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "5d2d0ba2d2cc"
+  },
+  "chat-c20": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.509,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 740,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "a7e7e82a5fd4"
+  },
+  "chat-c21": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.321,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 752,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "94d16b8f7a33"
+  },
+  "chat-c23": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.157,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 741,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "ef7619d777c5"
+  },
+  "chat-c22": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.759,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 740,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "a1fdfd1716b7"
+  },
+  "chat-c24": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.134,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 740,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "7e02283e8e57"
+  },
+  "chat-c25": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.165,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 741,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "87ce277c221b"
+  },
+  "chat-c26": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.29,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "abb97afa1a89"
+  },
+  "chat-c28": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.352,
+    "answer": {
+      "checkable": true,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 740,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "6ee97020c158"
+  },
+  "chat-c27": {
+    "model": "gpt-6.2-sol",
+    "seconds": 2.603,
+    "answer": {
+      "checkable": true,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 746,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "7167d9c377d4"
+  },
+  "chat-c29": {
+    "model": "gpt-6.2-sol",
+    "seconds": 2.148,
+    "answer": {
+      "checkable": true,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 749,
+      "output": 69,
+      "reasoning": 44
+    },
+    "request": "085d8a7fbb38"
+  },
+  "chat-c30": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.52,
+    "answer": {
+      "checkable": true,
+      "verdict": "contradicted"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "5e5cc109d7ac"
+  },
+  "batch-chat": {
+    "model": "gpt-6.2-sol",
+    "seconds": 15.84,
+    "items": 30
+  },
+  "inbox-01": {
+    "model": "Decision-1.1",
+    "seconds": 0.178,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 7.235638497444247e-06
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 2.0657876920574386e-05
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "question",
+        "confidence": 0.997265767703531,
+        "probabilities": {
+          "complaint": 0.00025621265231435083,
+          "order": 0.0005846783935614589,
+          "praise": 0.0006836260951185916,
+          "question": 0.9978126141628247,
+          "safety": 0.000662868696180966
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.32076034667435455,
+        "confidence": 0.5992484668401515,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.6994363501301136,
+          "1": 0.2807480913622116,
+          "2": 0.01943442021088126,
+          "3": 0.0003811382967934639
+        }
+      }
+    },
+    "tokens": {
+      "input": 333,
+      "output": 4
+    },
+    "request": "b83c056b05a8"
+  },
+  "inbox-03": {
+    "model": "Decision-1.1",
+    "seconds": 0.178,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 7.299051566735997e-06
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.9996840352928617
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "order",
+        "confidence": 0.9979162301119815,
+        "probabilities": {
+          "complaint": 0.00042340683398675024,
+          "order": 0.9983329840895853,
+          "praise": 0.0003573558481552252,
+          "question": 0.0005531279131084599,
+          "safety": 0.0003331253151643709
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.997885576366257,
+        "confidence": 0.7863588302037968,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.08187039284905732,
+          "1": 0.8397691226528476,
+          "2": 0.07696499978087593,
+          "3": 0.0013954847172191517
+        }
+      }
+    },
+    "tokens": {
+      "input": 324,
+      "output": 4
+    },
+    "request": "a1f81e91f7b7"
+  },
+  "inbox-02": {
+    "model": "Decision-1.1",
+    "seconds": 0.191,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 1.2782647465125236e-05
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 2.459825502279502e-05
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "question",
+        "confidence": 0.9966977274868487,
+        "probabilities": {
+          "complaint": 0.0003145249275199325,
+          "order": 0.0006814483458990648,
+          "praise": 0.0006709858450446855,
+          "question": 0.997358181989479,
+          "safety": 0.0009748588920572451
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.514507046940962,
+        "confidence": 0.3677407292784222,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.5258055469588166,
+          "1": 0.4348825028616957,
+          "2": 0.03831130645919654,
+          "3": 0.0010006437202910929
+        }
+      }
+    },
+    "tokens": {
+      "input": 326,
+      "output": 4
+    },
+    "request": "6e634745ccd3"
+  },
+  "inbox-04": {
+    "model": "Decision-1.1",
+    "seconds": 0.174,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 5.7722454766029746e-06
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.9998211183006234
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "complaint",
+        "confidence": 0.9983578901454191,
+        "probabilities": {
+          "complaint": 0.9986863121163352,
+          "order": 0.00039922882612162733,
+          "praise": 0.0002017305352301461,
+          "question": 0.0002791886754664495,
+          "safety": 0.000433539846846684
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.8757446434216987,
+        "confidence": 0.6932115069019374,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.17838529611938073,
+          "1": 0.7699086301764531,
+          "2": 0.04928220786725291,
+          "3": 0.00242386583691328
+        }
+      }
+    },
+    "tokens": {
+      "input": 330,
+      "output": 4
+    },
+    "request": "0c9eeadda80e"
+  },
+  "inbox-05": {
+    "model": "Decision-1.1",
+    "seconds": 0.175,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 1.8504872265246433e-05
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 4.148843395477e-05
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "praise",
+        "confidence": 0.992859131026621,
+        "probabilities": {
+          "complaint": 0.001577738868514053,
+          "order": 0.0013128603646001455,
+          "praise": 0.9942873048212968,
+          "question": 0.0015558816746035359,
+          "safety": 0.0012662142709853705
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.28331381891295726,
+        "confidence": 0.6792190712222191,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.7594143034166644,
+          "1": 0.20224287512478611,
+          "2": 0.033957520587477336,
+          "3": 0.004385300871072151
+        }
+      }
+    },
+    "tokens": {
+      "input": 326,
+      "output": 4
+    },
+    "request": "148c79e5e98b"
+  },
+  "inbox-06": {
+    "model": "Decision-1.1",
+    "seconds": 0.171,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 2.5327532572110293e-05
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.9998570862264368
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "safety",
+        "confidence": 0.9937421703480829,
+        "probabilities": {
+          "complaint": 0.0015005848872737702,
+          "order": 0.0006538973419274027,
+          "praise": 0.000581802467902585,
+          "question": 0.002269979024430034,
+          "safety": 0.9949937362784663
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 2.8467317698730565,
+        "confidence": 0.8463971769340374,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.0052061975207221625,
+          "1": 0.027653717786026797,
+          "2": 0.08234220199272288,
+          "3": 0.8847978827005281
+        }
+      }
+    },
+    "tokens": {
+      "input": 337,
+      "output": 4
+    },
+    "request": "042ad7ca45cb"
+  },
+  "inbox-07": {
+    "model": "Decision-1.1",
+    "seconds": 0.175,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 0.9988099437048445
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.9995856329043048
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "order",
+        "confidence": 0.9751838921347484,
+        "probabilities": {
+          "complaint": 0.0040302450190687275,
+          "order": 0.9801471137077987,
+          "praise": 0.0019718646308085203,
+          "question": 0.008311413905121957,
+          "safety": 0.005539362737202032
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 1.1503080646924528,
+        "confidence": 0.29211354031568576,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.20824978915979525,
+          "1": 0.4690851552367643,
+          "2": 0.2867722573546327,
+          "3": 0.0358927982488077
+        }
+      }
+    },
+    "tokens": {
+      "input": 341,
+      "output": 4
+    },
+    "request": "eb5fd07495a0"
+  },
+  "inbox-08": {
+    "model": "Decision-1.1",
+    "seconds": 0.177,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 7.077367949035696e-06
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 3.962786322210521e-05
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "question",
+        "confidence": 0.9978141598036596,
+        "probabilities": {
+          "complaint": 0.00023091651852398792,
+          "order": 0.0004332493618603415,
+          "praise": 0.0004038797979840721,
+          "question": 0.9982513278429277,
+          "safety": 0.0006806264787039423
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.7464510018919878,
+        "confidence": 0.5171722584422066,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.3092428845983437,
+          "1": 0.6378791938316549,
+          "2": 0.05006195664967135,
+          "3": 0.0028159649203300546
+        }
+      }
+    },
+    "tokens": {
+      "input": 330,
+      "output": 4
+    },
+    "request": "872076a94816"
+  },
+  "inbox-09": {
+    "model": "Decision-1.1",
+    "seconds": 0.18,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 6.982602368249147e-05
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.9999638520576654
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "order",
+        "confidence": 0.998693250082719,
+        "probabilities": {
+          "complaint": 0.0003071812656344949,
+          "order": 0.9989546000661752,
+          "praise": 0.00023250632548514467,
+          "question": 0.0002600716050363311,
+          "safety": 0.0002456407376688564
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 1.0330071615906893,
+        "confidence": 0.9201251148836431,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.014443551284409453,
+          "1": 0.9400938361627323,
+          "2": 0.04347451223061777,
+          "3": 0.0019881003222404488
+        }
+      }
+    },
+    "tokens": {
+      "input": 324,
+      "output": 4
+    },
+    "request": "671fffaa0318"
+  },
+  "inbox-11": {
+    "model": "Decision-1.1",
+    "seconds": 0.172,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 0.9989546174428878
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.03232540087034388
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "praise",
+        "confidence": 0.9968195173966814,
+        "probabilities": {
+          "complaint": 0.0005972292261887176,
+          "order": 0.0005424936358073066,
+          "praise": 0.9974556139173452,
+          "question": 0.0007823031561384509,
+          "safety": 0.0006223600645204057
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.2686884926598099,
+        "confidence": 0.6914301225278899,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.7685725918959174,
+          "1": 0.19719573352367836,
+          "2": 0.031202264605081347,
+          "3": 0.0030294099753229477
+        }
+      }
+    },
+    "tokens": {
+      "input": 340,
+      "output": 4
+    },
+    "request": "bc3318104f83"
+  },
+  "inbox-12": {
+    "model": "Decision-1.1",
+    "seconds": 0.174,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 1.1782491057067877e-05
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.5849336368883495
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "question",
+        "confidence": 0.9427564572968161,
+        "probabilities": {
+          "complaint": 0.0008875430792568965,
+          "order": 0.0417651434226852,
+          "praise": 0.0018144908965679095,
+          "question": 0.954205165837453,
+          "safety": 0.0013276567640369515
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.3841131368633725,
+        "confidence": 0.5178801183334492,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.6384100887500869,
+          "1": 0.33939154756333934,
+          "2": 0.021873501759687965,
+          "3": 0.0003248619268857557
+        }
+      }
+    },
+    "tokens": {
+      "input": 324,
+      "output": 4
+    },
+    "request": "e9c8b55d2097"
+  },
+  "inbox-10": {
+    "model": "Decision-1.1",
+    "seconds": 0.202,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 7.006361174366292e-06
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.0002844481738246794
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "praise",
+        "confidence": 0.9964889513468274,
+        "probabilities": {
+          "complaint": 0.0007682262860278988,
+          "order": 0.0006985074072914074,
+          "praise": 0.997191161077462,
+          "question": 0.0008403988365763286,
+          "safety": 0.0005017063926423525
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.03854171382810862,
+        "confidence": 0.9555175190357281,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.9666381392767961,
+          "1": 0.028407686403225926,
+          "2": 0.004728495535050911,
+          "3": 0.00022567878492695833
+        }
+      }
+    },
+    "tokens": {
+      "input": 324,
+      "output": 4
+    },
+    "request": "366f2748a848"
+  },
+  "batch-inbox": {
+    "model": "Decision-1.1",
+    "seconds": 0.75,
+    "items": 12
+  }
+}
