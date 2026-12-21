@@ -1,0 +1,116 @@
+# Speaker notes for a 5-minute walkthrough of 01 · Build the launch kit.
+# Build the deck:  .venv/bin/python .github/skills/notebook-walkthrough/scripts/build_deck.py assets/walkthroughs/01-build-launch-kit.yaml
+# Run the notebook in replay mode first, so the deck shows saved outputs.
+notebook: ../../01-build-launch-kit.ipynb
+title: "01 · Build the launch kit"
+minutes: 5
+skip: ["## 1.2", "## 1.3", "## 1.6", "## 1.7", "## 1.8", "## 1.9", "## 1.11", "## 1.14", "## 1.15",
+       "## 1.19", "## 1.20", "## 1.21"]
+
+title_notes: |
+  In this notebook we relaunch one tent with one image model, MAI-Image-2.7, and its faster version, Flash.
+  Everything you'll see is saved from a real run, so nothing here is waiting on a model.
+
+closing_notes: |
+  Thanks for watching. Scan the code to get the workshop. Every notebook runs in replay mode, so you can
+  follow along without Azure. Next, in notebook two, the ad copy we just drew becomes a radio spot.
+
+slides:
+  - cells: ["## 1.1"]
+    notes: |
+      Contoso wants to relaunch the TrailMaster X4 tent, and marketing needs everything: posters, a catalog page,
+      ads, a banner. Normally that's weeks of photo shoots. Today we see how far one image model gets us in an afternoon.
+
+  - cells: ["## 1.4", {cell: "5", show: output}]
+    notes: |
+      Setup is three small cells. Settings come from the .env file, and you sign in with your Azure login, so
+      there are no keys in the code. One helper draws new pictures, the other edits pictures you already have.
+
+  - cells: ["## 1.5", {cell: "11", show: code, max_lines: 7}]
+    notes: |
+      First, the hardest test. Text has been the weak spot of image models for years. So we ask for a whole poster:
+      a headline, the product name, a price badge, feature lines and a footer.
+
+  - cells: [{cell: "11", show: output}]
+    notes: |
+      One prompt, about 33 seconds. In this run every word came out right, even the price and the footer. Check the
+      hierarchy too: headline, then name, then price. Small text is still the hardest part, so always read it.
+
+  - cells: ["## 1.10"]
+    notes: |
+      Customers write very specific briefs. So here's one with seven exact details: a watch at a quarter to seven,
+      a lantern on the left, one mug upright and one tipped over, three trekking poles.
+
+  - cells: [{cell: "27", show: output}, {cell: "29", show: output, fragment: true}]
+    notes: |
+      Then you score it like a judge. It got five out of seven. It missed the clock time and the count of poles,
+      the classic traps. One run is one sample, so average a few before you quote a number.
+
+  - cells: ["## 1.12"]
+    notes: |
+      Now we edit instead of draw. The campsite photo has three problems: a stranger in the background, the old price
+      on the sign, and a rainfly color we want to change.
+
+  - cells: [{cell: "35", show: output}, {cell: "38", fragment: true}]
+    notes: |
+      Three fixes in a row, about 25 seconds each. The stranger is gone, the sign goes from 299 dollars to 250, and
+      the rainfly turns from orange to blue. Look at what shouldn't change: the lake, the trees, the tent's shape.
+
+  - cells: ["36", {cell: "37", show: output}]
+    notes: |
+      The slider compares the first photo with the last. Each edit is a fresh picture, so details can drift a little
+      each time. For a chain of edits, compare the end with the start.
+
+  - cells: ["## 1.13", {cell: "40", show: output}]
+    notes: |
+      The edits API takes up to five reference pictures. Flash made these five studio shots, about 13 seconds each,
+      because shots on white are routine work.
+
+  - cells: [{cell: "42", show: output}, {cell: "43", fragment: true}]
+    notes: |
+      MAI-Image-2.7 combines all five into one scene in about 52 seconds. Go product by product: the pack, the stove,
+      the lining of the bag. With five references, the smallest details are the first to slip.
+
+  - cells: ["## 1.16"]
+    notes: |
+      Every launch needs cutouts: the product with nothing behind it. New in 2.7: ask for a transparent background,
+      and the picture comes back see-through. No tracing round guylines by hand.
+
+  - cells: [{cell: "01-cutout-make", show: output}]
+    notes: |
+      The tent comes from MAI-Image-2.7, because people will study it. The sticker comes from Flash, in 15 seconds.
+      The checkerboard means nothing is there. Zoom in on the guylines and look for a grey halo.
+
+  - cells: [{cell: "01-cutout-place", show: output}]
+    notes: |
+      This cell doesn't call the model. It drops the same cutouts onto three layouts. On a flat page they look at home.
+      On a photo the tent can float, because a cutout has no shadow. For real scenes, use an edit with references.
+
+  - cells: ["## 1.17"]
+    notes: |
+      So which model do you need? The features are the same. Flash costs about ten dollars per thousand pictures,
+      the full model about thirty-five. So we measure speed and finish with a blind test.
+
+  - cells: [{cell: "59", show: output}, {cell: "57", show: output, fragment: true}]
+    notes: |
+      In our run, Flash took about 14 seconds a picture and the full model about 28, so about half. In the blind
+      test, I picked each model twice. Speed depends on your region and prompt, so share your own numbers.
+
+  - cells: [{cell: "61", show: output}]
+    notes: |
+      Here's the pattern we'd suggest to most customers. Draft six ideas on Flash, each in about 14 seconds,
+      and pick a favorite.
+
+  - cells: ["62", {cell: "63", show: output}]
+    notes: |
+      Then MAI-Image-2.7 finishes it, with the draft as a reference. Drag the slider: it keeps the layout but sharpens
+      the detail and the type.
+
+  - cells: ["## 1.18"]
+    notes: |
+      Let's step back and gather everything from this run onto one contact sheet.
+
+  - cells: [{cell: "66", show: output}]
+    notes: |
+      That's the launch kit: fifty pictures. MAI-Image-2.7 made 34, Flash made 16 in under four minutes of drawing.
+      Before any of it ships, a person still checks every word, price and label.

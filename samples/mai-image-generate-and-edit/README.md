@@ -2,7 +2,7 @@
 
 Draw a picture from words with MAI-Image-2.7, try it in different shapes and sizes, then edit it and two photos of your own.
 
-> Originally created by [Nitya Narasimhan](https://github.com/nitya) in [microsoft-foundry/model-releases](https://github.com/microsoft-foundry/model-releases/tree/e2d0f011d2f735ae018cfbd61a43393e0b992380/models/microsoft-ai/mai-image-2.5).
+> Adapted from the [model-releases](https://aka.ms/model-releases) repository, where these samples first appeared. We keep updating them here to support the latest MAI models.
 
 ## Notebook
 
@@ -12,14 +12,17 @@ Draw a picture from words with MAI-Image-2.7, try it in different shapes and siz
 
 ## Before you begin
 
-The notebook signs in **without a key**, using your Azure sign-in through `DefaultAzureCredential`.
+**Just reading?** The notebook starts in replay mode: it shows saved results from `examples/`, with no Azure, sign-in or cost.
+To make your own, set `DEMO_MODE=live` in `.env` (or in the notebook's mode cell) and follow the steps below.
+
+In live mode the notebook signs in **without a key**, using your Azure sign-in through `DefaultAzureCredential`.
 
 1. Create a [Microsoft Foundry](https://ai.azure.com) project and deploy **MAI-Image-2.7**.
 2. Ask for the **Foundry User** role on the project, then sign in: `az login`.
 3. Copy `.env.example` to `.env` in this folder and fill in your project endpoint and deployment names.
 4. Install the packages once, in the repo's `.venv`: `pip install -r requirements.txt`.
 
-Pictures you make are saved in `output/` next to the notebook, which git ignores.
+Pictures you make are saved in `output/` next to the notebook, which git ignores. Replay shows yours first, then the ones in `examples/`.
 
 ## Models used
 

@@ -2,7 +2,7 @@
 
 Direct the style of a MAI voice, then test it across languages, mixed-language sentences, and long scripts.
 
-> Originally created by [Nitya Narasimhan](https://github.com/nitya) in [microsoft-foundry/model-releases](https://github.com/microsoft-foundry/model-releases/tree/e2d0f011d2f735ae018cfbd61a43393e0b992380/models/microsoft-ai/mai-voice-2).
+> Adapted from the [model-releases](https://aka.ms/model-releases) repository, where these samples first appeared. We keep updating them here to support the latest MAI models.
 
 ## Notebooks
 
@@ -11,15 +11,20 @@ Direct the style of a MAI voice, then test it across languages, mixed-language s
 | [01-direct-expressive-delivery.ipynb](./01-direct-expressive-delivery.ipynb) | How do you steer the style of a MAI voice? | Make a plain baseline, compare styles and their strength, direct a short scene, and hear it again from the faster Flash model |
 | [02-test-multilingual-long-form.ipynb](./02-test-multilingual-long-form.ipynb) | Can one MAI voice narrate long scripts in many languages? | Hear one welcome in five languages, mix two languages in one sentence, and build a long narration from pieces |
 
-Each notebook runs on its own. Audio is saved as WAV files under `output/`, which you shouldn't commit.
+Each notebook runs on its own, in one of two modes:
+
+- **Replay** (the default) plays saved audio from one of our runs, in `examples/01/` and `examples/02/`. You don't need Azure: just install the packages and run the cells.
+- **Live** calls the MAI voices and saves your audio as MP3 files in `output/01/` and `output/02/`, which Git ignores. Set `DEMO_MODE=live` in `.env`, or `DEMO_MODE = "live"` in the notebook's mode cell.
 
 ## Before you begin
+
+Replay mode only needs step 4. For live mode, you need all of these:
 
 1. **A Microsoft Foundry project** in a region that offers MAI voices. Check the [Speech region table](https://learn.microsoft.com/azure/ai-services/speech-service/regions). MAI voices come with the Foundry resource, so there's nothing to deploy.
 2. **The Foundry User role** on that Foundry resource, for your own account.
 3. **Sign in** with `az login`. The notebooks are keyless: they use `DefaultAzureCredential`, so there's no API key to copy.
 4. **Install** the packages: `pip install -r requirements.txt`.
-5. **Settings:** copy `.env.example` to `.env` next to the notebooks and set `MICROSOFT_FOUNDRY_ENDPOINT`. The notebooks work out the Speech address from it.
+5. **Settings:** copy `.env.example` to `.env` next to the notebooks, set `MICROSOFT_FOUNDRY_ENDPOINT`, and set `DEMO_MODE=live`. The notebooks work out the Speech address from the endpoint.
 
 MAI voices are in public preview, with no service-level agreement, so don't use them for production workloads yet. Speech is billed per character; see [Speech pricing](https://azure.microsoft.com/pricing/details/speech/).
 

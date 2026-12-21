@@ -93,11 +93,16 @@ Your pictures, audio and site files are saved under `output/`, which Git ignores
 
 Running this as an instructor-led workshop, or recording a short video? Each notebook can have a **walkthrough deck**: slides built from the notebook's own cells and saved results, one section at a time, with **speaker notes** for about 5 minutes of talk. Nothing runs during the talk, so there are no spinners or rate limits on screen, and you don't need Azure.
 
-| Notebook | Deck | Speaker notes |
-| --- | --- | --- |
-| 05 · Make the launch film | [05-launch-video-campaign.html](./assets/walkthroughs/05-launch-video-campaign.html) | [05-launch-video-campaign.yaml](./assets/walkthroughs/05-launch-video-campaign.yaml) |
+| Notebook | Deck | Speaker notes | Talk |
+| --- | --- | --- | --- |
+| 00 · Set the stage | [00-set-the-stage.html](./assets/walkthroughs/00-set-the-stage.html) | [00-set-the-stage.yaml](./assets/walkthroughs/00-set-the-stage.yaml) | about 3 minutes |
+| 01 · Build the launch kit | [01-build-launch-kit.html](./assets/walkthroughs/01-build-launch-kit.html) | [01-build-launch-kit.yaml](./assets/walkthroughs/01-build-launch-kit.yaml) | about 5 minutes |
+| 02 · Give it a voice | [02-give-it-a-voice.html](./assets/walkthroughs/02-give-it-a-voice.html) | [02-give-it-a-voice.yaml](./assets/walkthroughs/02-give-it-a-voice.yaml) | about 5 minutes |
+| 03 · Hear your customers | [03-hear-your-customers.html](./assets/walkthroughs/03-hear-your-customers.html) | [03-hear-your-customers.yaml](./assets/walkthroughs/03-hear-your-customers.yaml) | about 5 minutes |
+| 05 · Make the launch film | [05-launch-video-campaign.html](./assets/walkthroughs/05-launch-video-campaign.html) | [05-launch-video-campaign.yaml](./assets/walkthroughs/05-launch-video-campaign.yaml) | about 5 minutes |
+| 06 · Ready for launch? | [06-ready-for-launch.html](./assets/walkthroughs/06-ready-for-launch.html) | [06-ready-for-launch.yaml](./assets/walkthroughs/06-ready-for-launch.yaml) | about 5 minutes |
 
-More decks will follow; any notebook can get one.
+04 has no deck yet: its steps happen in GitHub Copilot, and we're rethinking how to show them.
 
 **Present a deck:**
 

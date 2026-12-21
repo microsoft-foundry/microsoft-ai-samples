@@ -1,0 +1,28 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.5,
+  "clip": "rainy weather and on call agent.mp3",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    }
+  },
+  "reply": {
+    "durationMilliseconds": 42650,
+    "combinedPhrases": [
+      {
+        "text": "The weather today is so loud and can you hear me? Are you able to hear me speaking with this loud noise? Okay, if you can be able to hear me speaking, I was talking about how to create a Pomodoro timer. So a Pomodoro timer is something where you set aside a few hours to work, but then since you, uh, can't work continuously for the whole time, so this you need to figure out how to ensure it's working correctly and as it should be working. Is that, does that make sense?"
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 42650,
+        "text": "The weather today is so loud and can you hear me? Are you able to hear me speaking with this loud noise? Okay, if you can be able to hear me speaking, I was talking about how to create a Pomodoro timer. So a Pomodoro timer is something where you set aside a few hours to work, but then since you, uh, can't work continuously for the whole time, so this you need to figure out how to ensure it's working correctly and as it should be working. Is that, does that make sense?",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

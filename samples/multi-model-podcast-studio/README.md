@@ -2,7 +2,7 @@
 
 Turn model cards and release announcements into short narrated episodes, with every claim checked against its source before it's voiced.
 
-> Originally created by [Nitya Narasimhan](https://github.com/nitya) in [microsoft-foundry/model-releases](https://github.com/microsoft-foundry/model-releases/tree/e2d0f011d2f735ae018cfbd61a43393e0b992380/models/multi-model-scenarios/foundry-podcast-studio).
+> Adapted from the [model-releases](https://aka.ms/model-releases) repository, where these samples first appeared. We keep updating them here to support the latest MAI models.
 
 Every week brings new model announcements, and nobody has time to read them all. This scenario turns each one into
 a two-minute narrated deck: slides drawn for the topic, a voice reading them, captions that follow along, and a link
@@ -27,7 +27,21 @@ family, and makes `EPISODE_COUNT` episodes (3 by default). Nothing in the code n
 episodes follow the list. The bundled list is a snapshot, and the notebook tells you how old its newest row is.
 Add rows for this week's releases, or point the optional `ANNOUNCEMENTS_FILE` setting at your own list.
 
+## Two ways to run it
+
+| Mode | What it does | Needs |
+| --- | --- | --- |
+| `replay` (the default) | Shows saved results from one of our runs, in `examples/01/` and `examples/02/` | The packages and FFmpeg: no Azure, no sign-in, no cost |
+| `live` | Calls the models, and saves every result in `output/01/` and `output/02/` | Everything in the list below |
+
+Set `DEMO_MODE` to `live` in `.env`, or in the first code cell of a notebook, to make your own results. Replay
+reads your `output/` first, then `examples/`. Either way, the checks in code, the joined audio, and the players
+are worked out again from the saved results.
+
 ## Before you begin
+
+These steps are for live mode. For replay, `pip install -r requirements.txt` is all you need, plus FFmpeg on your
+`PATH`, which the notebooks use to join the audio.
 
 1. **A Microsoft Foundry project** in a region with MAI voices and MAI-Transcribe. Speech runs on the same resource,
    so you need no separate Speech setting.

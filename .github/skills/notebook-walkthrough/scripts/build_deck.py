@@ -206,7 +206,8 @@ def cover_cell(spec: dict, nb: dict, nb_path: Path, deck: Path) -> dict:
         parts.append(f'<img class="wt-cover-banner" {src} alt=""/>')
     else:
         parts.append(f'<div class="wt-cover-title">{escape(spec.get("title", nb_path.stem))}</div>')
-    if question:
+    # The banner's subtitle already asks a short version of the question, so show it only without a banner.
+    if question and (not banner or spec.get("question")):
         parts.append(f'<div class="wt-cover-question">{escape(question)}</div>')
     parts.append(f'<div class="wt-cover-meta">A {minutes:g}-minute walkthrough</div></div>')
     return {"cell_type": "markdown", "metadata": {"slideshow": {"slide_type": "slide"}}, "source": "".join(parts)}

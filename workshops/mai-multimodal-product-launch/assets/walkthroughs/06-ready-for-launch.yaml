@@ -1,0 +1,124 @@
+# Speaker notes for a 5-minute walkthrough of 06 · Ready for launch?
+# Build the deck:  .venv/bin/python .github/skills/notebook-walkthrough/scripts/build_deck.py assets/walkthroughs/06-ready-for-launch.yaml
+# Run the notebook in replay mode first, so the deck shows saved outputs.
+notebook: ../../06-ready-for-launch.ipynb
+title: "06 · Ready for launch?"
+minutes: 5
+skip: ["## 6.3", "## 6.12", "## 6.13", "## 6.14"]
+
+title_notes: |
+  It's the night before launch. We check every claim the launch kit makes, quickly,
+  and send only the doubtful ones to a person. Everything here is saved from a real run.
+
+closing_notes: |
+  Thanks for watching. Scan the code to get the workshop. Every notebook runs in replay mode, so you can
+  follow along without Azure. When you're done, the teardown script deletes what setup made.
+
+slides:
+  - cells: ["## 6.1"]
+    notes: |
+      Notebooks one to five made posters, audio, a storefront and a film. Legal wants a go or no-go on every word.
+      We use Microsoft Decision 1.1, built to judge, not to write. It's not an MAI model, but you call it the same way.
+
+  - cells: ["## 6.2"]
+    notes: |
+      A chat model answers in words. A decision model takes some input, the state, and a few typed questions,
+      and answers each with a number. Yes or no, pick one, or a score.
+
+  - cells: ["06-when"]
+    notes: |
+      When to use it: classifying, checking against a source, routing, guardrails. When not to: anything that
+      needs writing. Look at the bottom right: it shouldn't be the only decision-maker.
+
+  - cells: ["## 6.4", {cell: "06-settings", show: output}, "### One call, to see its shape"]
+    notes: |
+      Setup reads the settings, and two helpers wrap the two models.
+      Then one small request, with one question of each type.
+
+  - title: "6.4 One call, to see its shape"
+    cells: [{cell: "06-first-call", show: output}]
+    notes: |
+      Three questions: a yes or no, a pick-one, and a scale. The reply took 0.6 seconds, with 3 tokens out.
+      Every answer is a number. Code can compare a number with a threshold. It can't do that with a paragraph.
+
+  - cells: ["## 6.5"]
+    notes: |
+      First, no model at all. Plain code collects every sentence a customer will see or hear.
+      We also plant three claims that are wrong on purpose. If a check misses one, we can't trust it with real ones.
+
+  - cells: [{cell: "06-gather", show: output}, {cell: "06-gather-look", fragment: true}]
+    notes: |
+      Thirty-one sentences, three of them planted, and six pieces of media. Repeats are checked once.
+      The limit: the list only has what we gave it, so gathering is the part you must keep complete.
+
+  - cells: ["## 6.6"]
+    notes: |
+      Each sentence goes in with the product facts, and four questions in one request.
+      Note the third label, cannot tell. Without it, every doubtful case is forced into a wrong yes or no.
+
+  - cells: [{cell: "06-truth", show: output}]
+    notes: |
+      Thirty-one checks in 2.25 seconds. Look at the last three rows, the planted ones. Sleeps six and $199: contradicted.
+      Fully waterproof: supported, at 50 percent. Why? The manual says water-resistant, and also "Waterproof: Yes".
+      The check is only as good as the source we give it.
+
+  - cells: ["## 6.7"]
+    notes: |
+      So brand rules become typed questions too: never say waterproof, use the catalog price, label AI content.
+      Code checks prices as well.
+
+  - cells: [{cell: "06-brand", reveal: output, max_lines: 7}]
+    notes: |
+      Here's the AI-label question, written as a yes or no. The brand rule catches waterproof at 99 percent. Model and code agree $199 is wrong.
+      In the media, the launch film has no AI label. Nobody planted that: it's a real gap.
+      The store announcement only just passed, at 52 percent.
+
+  - cells: ["## 6.8"]
+    notes: |
+      Plain code turns the answers into three queues: fix, a person checks, or ready.
+      Pick the threshold from the cost of a mistake.
+
+  - cells: [{cell: "06-route", show: output}]
+    notes: |
+      Five to fix, including all three planted claims, each for the right reason. One for a person.
+      A person reads one doubtful line, not every line. Test the threshold on real examples first.
+
+  - cells: ["## 6.9"]
+    notes: |
+      Now the measurement. A chat model, gpt-6.2-sol, gets the same two questions, the same sentences, and the same facts.
+
+  - cells: [{cell: "06-compare", show: output}]
+    notes: |
+      A median of 0.18 seconds a check, against 1.42. About eight times faster here, not fifty.
+      Four output tokens against about twenty-four. They agree on 24 of 30.
+      In every difference, the chat model said cannot tell.
+
+  - cells: [{cell: "06-compare-look"}]
+    notes: |
+      The honest limit: thirty checks is a demo, not a benchmark. Our pick for launch night:
+      the decision model runs every check, a chat model drafts fixes, and a person reads the doubtful lines.
+
+  - cells: ["## 6.10"]
+    notes: |
+      Launch day brings messages for TrailMate, the store's chatbot. Each gets four questions:
+      topic, urgency, does it need a person, and is it trying to give the chatbot orders.
+
+  - cells: [{cell: "06-inbox", show: output}]
+    notes: |
+      Twelve sorted in 0.75 seconds, 11 where we expected. The safety report goes first.
+      Both injections are blocked, even the one hidden in a review. The miss: a returns question went to a person.
+
+  - cells: [{cell: "06-inbox-look"}]
+    notes: |
+      A screen lowers the risk. It doesn't remove it. So TrailMate shouldn't be able to issue refunds at all,
+      and blocked messages still go to a person.
+
+  - cells: ["## 6.11", {cell: "06-go", show: output}]
+    notes: |
+      One scoreboard. All three planted claims caught. The verdict: no-go until two things are fixed:
+      Glacier Blue, a colour the manual doesn't list, and the film's missing AI label. Plus one line for a person.
+
+  - cells: [{cell: "06-go-look"}]
+    notes: |
+      Notice who made that call. Code did, from rules you can read. The model never said go.
+      It judges the small things, and people own the decision.

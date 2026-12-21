@@ -35,7 +35,7 @@ which loads from a CDN.
 ## Every deck, by default
 
 - **A title slide**, generated: the README's H1 beside the notebook as a small label, the notebook's
-  banner, its bold question, and "A 5-minute walkthrough".
+  banner (or, without one, its title and bold question), and "A 5-minute walkthrough" (from `minutes`).
 - **A fixed header** on every content slide: the gradient rule and the section title (the nearest
   `## ` heading) always sit at the same point. The notebook's own divider and heading line are
   removed from the cells so they don't repeat. Code slides take their section's title.

@@ -13,6 +13,7 @@ notebooks on it.
 | --- | --- |
 | [scripts/check_notebooks.py](./scripts/check_notebooks.py) | Checks notebooks and their README against the template. Exits with 1 on errors |
 | [scripts/normalize_notebooks.py](./scripts/normalize_notebooks.py) | Strips editor metadata, adds cell IDs, compresses saved images and audio |
+| [scripts/promote_examples.py](./scripts/promote_examples.py) | Copies a live run from `output/` to committed `examples/`, compacted, for replay mode |
 
 Both scripts run with the repo's `.venv` (they need Pillow, plus `ffmpeg` on the PATH for audio).
 
@@ -62,8 +63,46 @@ The banner cell, exactly:
 > 🧪 **Saved outputs are compressed previews** from an earlier run. They're representative, not exact: your run will differ.
 ```
 
-Workshops keep their own section numbering (`1.3 Before you start`) and replay mode, but follow
-the same banner, title, tone, settings, and metadata rules.
+Workshops keep their own section numbering (`1.3 Before you start`), but follow
+the same banner, title, tone, settings, metadata and replay rules.
+
+### Replay mode
+
+Every notebook can be read and run without Azure, from a committed live run. One switch, two modes:
+
+| Mode | What it does | Needs |
+| --- | --- | --- |
+| `replay` (the default) | Shows saved results: yours in `output/` first, then ours in `examples/` | Nothing: no Azure, no sign-in, no cost |
+| `live` | Calls the models, and saves every result to `output/` | `.env`, `az login`, the deployments |
+
+How to build it:
+
+1. **The mode cell**, first code cell in *Before you begin*: `DEMO_MODE = None  # ✏️ "live" or "replay" overrides .env`,
+   then `mode = (DEMO_MODE or os.environ.get("DEMO_MODE") or "replay").strip().lower()`, and print the mode.
+   `.env.example` lists `DEMO_MODE=replay` first.
+2. **Folders beside the notebook:** `output/` (Git ignores it) and `examples/` (committed). For a sample with several
+   notebooks, use `output/01/` and `examples/01/` per notebook.
+3. **Every model call goes through a helper** that, in replay, returns the saved result: `output/` first, then
+   `examples/`. If neither has it, say so and stop (`raise SystemExit("🔁 No saved <name> yet. Set DEMO_MODE to live to make it.")`).
+   In live, the helper saves the result (the picture, audio or reply JSON) under a stable name, and adds an entry
+   to `run_log.json`: model, seconds, and anything the notebook prints later (sizes, tokens, timings).
+4. **Print where results came from**, every time: `🔁 <name> · <model> · <seconds> s (from examples/)` in replay,
+   and the live equivalent. Timings in replay are the saved ones, not re-measured.
+5. **Settings tolerate replay.** `setting()` takes a placeholder default for the endpoint, so replay runs with no
+   `.env`. Create `DefaultAzureCredential()` up front, but only ask it for a token inside live calls.
+6. **Local work runs in both modes:** charts, scoring, word error rates and FFmpeg edits recompute from the saved results.
+7. **Promote a live run, then replay it:**
+
+   ```bash
+   .venv/bin/python .github/skills/mai-notebook-template/scripts/promote_examples.py <folder>/output <folder>/examples
+   DEMO_MODE=replay FOUNDRY_PROJECT_ENDPOINT='https://<resource>.services.ai.azure.com/api/projects/<project>' \
+     .venv/bin/jupyter nbconvert --to notebook --execute --inplace <notebook>.ipynb
+   ```
+
+   Move `output/` aside first, so the saved outputs say "from examples/". Then normalize and check.
+8. **Keep `examples/` small:** WebP pictures, MP3 audio, 540p video (the promote script does this). Under about 15 MB per sample.
+
+Workshop notebooks use the same pattern, with `infra/promote_examples.py` and `examples/NN/`.
 
 ### Settings and sign-in
 

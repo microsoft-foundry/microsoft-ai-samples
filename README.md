@@ -4,14 +4,11 @@
   <a href="https://microsoft.ai/models/mai-image-2-7/"><img src="https://img.shields.io/badge/MAI_Image-2.7-F06B5C?style=flat-square" alt="MAI Image 2.7" /></a>&nbsp;&nbsp;
   <a href="https://microsoft.ai/models/mai-voice-2-1/"><img src="https://img.shields.io/badge/MAI_Voice-2.1-5FA463?style=flat-square" alt="MAI Voice 2.1" /></a>&nbsp;&nbsp;
   <a href="https://microsoft.ai/news/mai-transcribe-2-5/"><img src="https://img.shields.io/badge/MAI_Transcribe-2.5-9B7FD4?style=flat-square" alt="MAI Transcribe 2.5" /></a>&nbsp;&nbsp;
-  <a href="https://microsoft.ai/models/mai-realtime-1/"><img src="https://img.shields.io/badge/MAI_Realtime-1-3FB8AF?style=flat-square" alt="MAI Realtime 1" /></a>&nbsp;&nbsp;
   <a href="https://microsoft.ai/models/mai-code-2/"><img src="https://img.shields.io/badge/MAI_Code-2-72A7FF?style=flat-square" alt="MAI Code 2" /></a>&nbsp;&nbsp;
-  <a href="https://microsoft.ai/models/mai-cyber-2-flash/"><img src="https://img.shields.io/badge/MAI_Cyber-2_Flash-E8A0BF?style=flat-square" alt="MAI Cyber 2 Flash" /></a>&nbsp;&nbsp;
-  <a href="https://microsoft.ai/models/mai-thinking-1/"><img src="https://img.shields.io/badge/MAI_Thinking-1-F2B33D?style=flat-square" alt="MAI Thinking 1" /></a>&nbsp;&nbsp;
   <a href="https://ai.azure.com/catalog/models/Microsoft-Decision-1.1"><img src="https://img.shields.io/badge/Microsoft_Decision-1.1-8C9BAB?style=flat-square" alt="Microsoft Decision 1.1" /></a>
 </p>
 
-<p align="center"><sub>Latest versions as of December 2026. Image, Voice, Transcribe, Thinking and Decision run in <a href="https://ai.azure.com/catalog/models?publisher=microsoft">Microsoft Foundry</a>; Code in GitHub Copilot; Realtime in MAI Labs (Foundry limited preview); Cyber in MDASH.</sub></p>
+<p align="center"><sub>Latest versions as of December 2026. Image, Voice, Transcribe and Decision run in <a href="https://ai.azure.com/catalog/models?publisher=microsoft">Microsoft Foundry</a>; Code in GitHub Copilot.</sub></p>
 
 ---
 
@@ -60,7 +57,7 @@ Content is organized into these top-level folders:
 | Developer goal | Where | How to access |
 | --- | --- | --- |
 | Code with MAI | [GitHub Copilot](https://docs.github.com/en/copilot/reference/ai-models/supported-models) | Select an available MAI coding model ([MAI Code 2](https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf) or [MAI Code 2 Flash](https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf)) in Copilot's model picker. Availability depends on your plan, Copilot surface, and organization policies. |
-| Build an app on Azure | [Microsoft Foundry](https://ai.azure.com/) / [Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) | Use your Azure subscription to set up a supported model or service, authenticate, and call its API. Start with the [reasoning](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking), [image](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image), or [voice](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) guide. |
+| Build an app on Azure | [Microsoft Foundry](https://ai.azure.com/) / [Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) | Use your Azure subscription to set up a supported model or service, authenticate, and call its API. Start with the [image](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image) or [voice](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) guide. |
 | Build an app through a unified third-party API | [OpenRouter](https://openrouter.ai/microsoft/) | Create an OpenRouter API key, choose a listed MAI model ID, and follow that model's API guide. |
 
 > Model availability, pricing, and data-handling terms vary by platform. **Copilot access does not provide an API key for your application**, and not every MAI model is available on every platform. Check the linked documentation for current models, regions, preview restrictions, and any additional access requirements.

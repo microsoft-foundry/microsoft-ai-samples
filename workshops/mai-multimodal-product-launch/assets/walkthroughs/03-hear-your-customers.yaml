@@ -1,0 +1,127 @@
+# Speaker notes for a 5-minute walkthrough of 03 · Hear your customers.
+# Build the deck:  .venv/bin/python .github/skills/notebook-walkthrough/scripts/build_deck.py assets/walkthroughs/03-hear-your-customers.yaml
+# Run the notebook in replay mode first, so the deck shows saved outputs.
+notebook: ../../03-hear-your-customers.ipynb
+title: "03 · Hear your customers"
+minutes: 5
+skip: ["## 3.2", "## 3.3", "## 3.11", "## 3.12"]
+
+title_notes: |
+  In this notebook we turn the launch audio into text with MAI Transcribe 2.5, and we check that the text is right.
+  Everything here is saved from a real run.
+
+closing_notes: |
+  Thanks for watching. Scan the code to get the workshop. Every notebook runs in replay mode, so you can
+  follow along without Azure. Next, in notebook four, we give the launch kit a home on the web.
+
+slides:
+  - cells: ["## 3.1"]
+    notes: |
+      The launch is live: radio ads, a hotline, training calls. In notebook two we wrote every script,
+      so we know exactly what was said. That's our answer key, fixed before we see any results.
+
+  - cells: ["## 3.4", {cell: "03-005", show: output}]
+    notes: |
+      Setup is two cells. Settings come from the .env file, so there are no names or keys in the code.
+      The helpers send a clip, save the reply, and score it with word error rate.
+      Zero is perfect.
+
+  - cells: ["## 3.5"]
+    notes: |
+      First, the English radio spot. We listen before we read. Listen for the price and the product name.
+
+  - cells: [{cell: "03-009", reveal: output}]
+    notes: |
+      Press next to bring up the player, then press play and let the spot run. Now the transcript.
+      Word error rate 0.06, one difference. The meaning is right, but look at the names:
+      "Trailmaster" with a small m, and "Outdoor Living" as two words.
+
+  - cells: [{cell: "03-010"}]
+    notes: |
+      So check each difference: a real mistake, or a formatting choice? Word error rate can count "$250" against
+      "two hundred fifty dollars" as a mistake. Write your scoring rules down first, and keep them fixed.
+
+  - cells: ["## 3.6"]
+    notes: |
+      Keyword hints are a list of names you expect to hear.
+      We pass five, for the same spot. One, "guy lines", is never said. That's a check that hints don't make it invent words.
+
+  - cells: [{cell: "03-012", reveal: output, max_lines: 5}]
+    notes: |
+      Same clip, so play a few seconds and listen for the names. Then reveal. Without hints, 0.06.
+      With hints, 0.00: TrailMaster and OutdoorLiving, spelled our way.
+
+  - cells: [{cell: "03-013"}]
+    notes: |
+      And "guy lines" didn't appear. The honest limit: this is clean, synthetic audio.
+      Test on real recordings.
+
+  - cells: [{cell: "1c2d4308"}]
+    title: "3.6.1 Every name in the catalog"
+    notes: |
+      One tent is easy. The store sells twenty products. MAI Transcribe 2.5 takes up to ten thousand hints,
+      so we load the whole catalog: 274 names. The audio is the store announcement, which names four products.
+
+  - cells: [{cell: "23b8c363", reveal: output, max_lines: 6}]
+    title: "3.6.1 Every name in the catalog"
+    notes: |
+      Press play and count the names. Then the scores. Five tent hints: word error rate 0.14, and none of the
+      four names spelled exactly. The whole catalog: 0.00, and three of four.
+
+  - cells: [{cell: "94e41e30"}]
+    title: "3.6.1 Every name in the catalog"
+    notes: |
+      The fourth was off by one capital letter. Hints are hints, not forced output. And stick to the documented limit:
+      the older model took all 274 without an error, which doesn't mean it used them.
+
+  - cells: ["## 3.7"]
+    notes: |
+      The ads also run in Spanish and French. We don't tell the model which language to expect. It works it out.
+
+  - cells: [{cell: "03-015", reveal: output, max_lines: 3}]
+    notes: |
+      Play the Spanish spot, then the French. It detected Spanish and French, with scores of 0.08 and 0.09.
+      Most differences are choices, like the digit 4 for "cuatro". The brand split again: no hints here.
+
+  - cells: [{cell: "03-016"}]
+    notes: |
+      Our scoring rules were written for English. A native speaker should check both the transcript and the rules.
+
+  - cells: ["## 3.8"]
+    notes: |
+      The support call has two people, a customer and an agent. Diarization labels each phrase with a speaker number.
+
+  - cells: [{cell: "03-018", reveal: output, max_lines: 4}]
+    notes: |
+      Listen for the two voices, then reveal. Four turns, two speakers, and every agent line on speaker one.
+      The facts are intact: three-season, two-year warranty.
+
+  - cells: [{cell: "03-019"}]
+    notes: |
+      But it only gives numbers. Something else has to decide which number is the agent.
+
+  - cells: ["## 3.9", {cell: "03-021", reveal: output, max_lines: 4}]
+    notes: |
+      Once speech is text, you can search it, and every hit has a time. Rainfly turns up twice:
+      the radio spot, with and without hints. The Spanish and French spots say "doble techo" and "double toit",
+      so a plain word search misses them.
+
+  - cells: [{cell: "9ba7de3b"}]
+    notes: |
+      So far everything was batch: a finished file in, one transcript out. Live captions need streaming.
+      A preview model takes audio in small pieces, and sends back guesses, then final text.
+      We play the store announcement at speaking speed. Streaming isn't offered in East US.
+
+  - cells: [{cell: "5b1d7eeb", reveal: output, max_lines: 3}]
+    notes: |
+      First words on screen after about 0.7 seconds. That feels live. Watch the guesses change as audio arrives.
+      But the names: "Trail Master", two words. None of four right, against three of four for batch with hints.
+
+  - cells: [{cell: "623d3957"}]
+    notes: |
+      That's because streaming has no keyword hints in this API. Use batch where spelling matters,
+      and streaming when people need the words right now. Measure delay on the real stream.
+
+  - cells: ["## 3.13"]
+    notes: |
+      This notebook creates no Azure resources. You pay per hour of audio, and our clips are about a minute.

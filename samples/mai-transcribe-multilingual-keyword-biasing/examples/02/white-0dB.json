@@ -1,0 +1,31 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.24,
+  "clip": "white_0dB.wav",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    },
+    "locales": [
+      "en-US"
+    ]
+  },
+  "reply": {
+    "durationMilliseconds": 49820,
+    "combinedPhrases": [
+      {
+        "text": "Hello, I am building an encore agent for DevOps, and the idea is to get engineers built in, when... Okay, hear me out. When engineers are put into them, the technically spend like 10 to 20 minutes understanding the context, checking dashboards, logs, flows, and related alerts before they can start modernizing. What if we had an agent that automates that shared process and, yeah, does a blind, um, execution of something else?"
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 49820,
+        "text": "Hello, I am building an encore agent for DevOps, and the idea is to get engineers built in, when... Okay, hear me out. When engineers are put into them, the technically spend like 10 to 20 minutes understanding the context, checking dashboards, logs, flows, and related alerts before they can start modernizing. What if we had an agent that automates that shared process and, yeah, does a blind, um, execution of something else?",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,1084 @@
+{
+ "durationMilliseconds": 96480,
+ "combinedPhrases": [
+  {
+   "text": "Claude Haiku 5.5 is now available in Microsoft Foundry. It is the fastest and most efficient model in the Claude 5.5 family, designed for high-volume, cost-sensitive agentic work. For most tasks, it costs around 75% less than Claude Haiku 4.5. That makes it an option for repeated work where speed and cost matter. What is different here is both capability and control. Anthropic calls Haiku 5.5 its most capable Haiku model yet, with improvements over Haiku 4.5 in coding, tool use, computer use, and agents. It is also the first Haiku model with effort controls, so developers can tune the balance between cost and intelligence for each task. To try it, explore Claude Haiku 5.5 in Microsoft Foundry and evaluate it on the focused tasks your application performs most often. Consider quick customer questions or knowledge-based lookups in interactive experiences. You can also test document field extraction, classification, summaries, and flags for review as repeatable tasks in a larger workflow. When you evaluate it, check whether the task is well defined and whether its speed, quality, and cost fit your workflow. Its stated role is focused execution as part of a broader workflow. Adjust effort controls to match task demands and assess the focused tasks your application repeats most often in Microsoft Foundry."
+  }
+ ],
+ "phrases": [
+  {
+   "offsetMilliseconds": 0,
+   "durationMilliseconds": 96480,
+   "text": "Claude Haiku 5.5 is now available in Microsoft Foundry. It is the fastest and most efficient model in the Claude 5.5 family, designed for high-volume, cost-sensitive agentic work. For most tasks, it costs around 75% less than Claude Haiku 4.5. That makes it an option for repeated work where speed and cost matter. What is different here is both capability and control. Anthropic calls Haiku 5.5 its most capable Haiku model yet, with improvements over Haiku 4.5 in coding, tool use, computer use, and agents. It is also the first Haiku model with effort controls, so developers can tune the balance between cost and intelligence for each task. To try it, explore Claude Haiku 5.5 in Microsoft Foundry and evaluate it on the focused tasks your application performs most often. Consider quick customer questions or knowledge-based lookups in interactive experiences. You can also test document field extraction, classification, summaries, and flags for review as repeatable tasks in a larger workflow. When you evaluate it, check whether the task is well defined and whether its speed, quality, and cost fit your workflow. Its stated role is focused execution as part of a broader workflow. Adjust effort controls to match task demands and assess the focused tasks your application repeats most often in Microsoft Foundry.",
+   "words": [
+    {
+     "text": "Claude",
+     "offsetMilliseconds": 80,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "Haiku",
+     "offsetMilliseconds": 420,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "5.5",
+     "offsetMilliseconds": 1000,
+     "durationMilliseconds": 940
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 1940,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "now",
+     "offsetMilliseconds": 2080,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "available",
+     "offsetMilliseconds": 2340,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 2840,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 2980,
+     "durationMilliseconds": 600
+    },
+    {
+     "text": "Foundry.",
+     "offsetMilliseconds": 3580,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "It",
+     "offsetMilliseconds": 4700,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 4860,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 5000,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "fastest",
+     "offsetMilliseconds": 5180,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 5800,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "most",
+     "offsetMilliseconds": 5960,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "efficient",
+     "offsetMilliseconds": 6340,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 6840,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 7260,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 7380,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "Claude",
+     "offsetMilliseconds": 7520,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "5.5",
+     "offsetMilliseconds": 7960,
+     "durationMilliseconds": 860
+    },
+    {
+     "text": "family,",
+     "offsetMilliseconds": 8820,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "designed",
+     "offsetMilliseconds": 9660,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 10100,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "high-volume,",
+     "offsetMilliseconds": 10280,
+     "durationMilliseconds": 800
+    },
+    {
+     "text": "cost-sensitive",
+     "offsetMilliseconds": 11240,
+     "durationMilliseconds": 1000
+    },
+    {
+     "text": "agentic",
+     "offsetMilliseconds": 12240,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "work.",
+     "offsetMilliseconds": 12780,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "For",
+     "offsetMilliseconds": 13760,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "most",
+     "offsetMilliseconds": 13940,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "tasks,",
+     "offsetMilliseconds": 14320,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 14940,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "costs",
+     "offsetMilliseconds": 15100,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "around",
+     "offsetMilliseconds": 15480,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "75%",
+     "offsetMilliseconds": 15880,
+     "durationMilliseconds": 979
+    },
+    {
+     "text": "less",
+     "offsetMilliseconds": 16860,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "than",
+     "offsetMilliseconds": 17420,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "Claude",
+     "offsetMilliseconds": 17620,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "Haiku",
+     "offsetMilliseconds": 17960,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "4.5.",
+     "offsetMilliseconds": 18480,
+     "durationMilliseconds": 960
+    },
+    {
+     "text": "That",
+     "offsetMilliseconds": 19940,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "makes",
+     "offsetMilliseconds": 20120,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 20360,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "an",
+     "offsetMilliseconds": 20460,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "option",
+     "offsetMilliseconds": 20600,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 20940,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "repeated",
+     "offsetMilliseconds": 21140,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "work",
+     "offsetMilliseconds": 21660,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "where",
+     "offsetMilliseconds": 22240,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "speed",
+     "offsetMilliseconds": 22500,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 23120,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "cost",
+     "offsetMilliseconds": 23300,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "matter.",
+     "offsetMilliseconds": 23800,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "What",
+     "offsetMilliseconds": 25430,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 25710,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "different",
+     "offsetMilliseconds": 25870,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "here",
+     "offsetMilliseconds": 26250,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 26470,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "both",
+     "offsetMilliseconds": 26650,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "capability",
+     "offsetMilliseconds": 27230,
+     "durationMilliseconds": 800
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 28370,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "control.",
+     "offsetMilliseconds": 28670,
+     "durationMilliseconds": 600
+    },
+    {
+     "text": "Anthropic",
+     "offsetMilliseconds": 29930,
+     "durationMilliseconds": 600
+    },
+    {
+     "text": "calls",
+     "offsetMilliseconds": 30530,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "Haiku",
+     "offsetMilliseconds": 30910,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "5.5",
+     "offsetMilliseconds": 31510,
+     "durationMilliseconds": 819
+    },
+    {
+     "text": "its",
+     "offsetMilliseconds": 32330,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "most",
+     "offsetMilliseconds": 32490,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "capable",
+     "offsetMilliseconds": 32870,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "Haiku",
+     "offsetMilliseconds": 33490,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 33890,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "yet,",
+     "offsetMilliseconds": 34290,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 34910,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "improvements",
+     "offsetMilliseconds": 35070,
+     "durationMilliseconds": 660
+    },
+    {
+     "text": "over",
+     "offsetMilliseconds": 35730,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "Haiku",
+     "offsetMilliseconds": 36030,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "4.5",
+     "offsetMilliseconds": 36510,
+     "durationMilliseconds": 799
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 37310,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "coding,",
+     "offsetMilliseconds": 37470,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "tool",
+     "offsetMilliseconds": 38310,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "use,",
+     "offsetMilliseconds": 38650,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "computer",
+     "offsetMilliseconds": 39370,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "use,",
+     "offsetMilliseconds": 39930,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 40630,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "agents.",
+     "offsetMilliseconds": 40850,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "It",
+     "offsetMilliseconds": 41730,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 41850,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "also",
+     "offsetMilliseconds": 41990,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 42350,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "first",
+     "offsetMilliseconds": 42470,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "Haiku",
+     "offsetMilliseconds": 42950,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 43370,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 43970,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "effort",
+     "offsetMilliseconds": 44230,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "controls,",
+     "offsetMilliseconds": 44590,
+     "durationMilliseconds": 700
+    },
+    {
+     "text": "so",
+     "offsetMilliseconds": 45450,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "developers",
+     "offsetMilliseconds": 45630,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 46250,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "tune",
+     "offsetMilliseconds": 46450,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 46730,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "balance",
+     "offsetMilliseconds": 46810,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "between",
+     "offsetMilliseconds": 47210,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "cost",
+     "offsetMilliseconds": 47610,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 48280,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "intelligence",
+     "offsetMilliseconds": 48460,
+     "durationMilliseconds": 859
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 49320,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "each",
+     "offsetMilliseconds": 49520,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "task.",
+     "offsetMilliseconds": 49780,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "To",
+     "offsetMilliseconds": 51760,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "try",
+     "offsetMilliseconds": 51880,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "it,",
+     "offsetMilliseconds": 52140,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "explore",
+     "offsetMilliseconds": 52540,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "Claude",
+     "offsetMilliseconds": 53080,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "Haiku",
+     "offsetMilliseconds": 53480,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "5.5",
+     "offsetMilliseconds": 54100,
+     "durationMilliseconds": 859
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 54960,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 55080,
+     "durationMilliseconds": 600
+    },
+    {
+     "text": "Foundry",
+     "offsetMilliseconds": 55680,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 56460,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "evaluate",
+     "offsetMilliseconds": 56620,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 57160,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "on",
+     "offsetMilliseconds": 57280,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 57380,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "focused",
+     "offsetMilliseconds": 57500,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "tasks",
+     "offsetMilliseconds": 57960,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "your",
+     "offsetMilliseconds": 58420,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "application",
+     "offsetMilliseconds": 58600,
+     "durationMilliseconds": 579
+    },
+    {
+     "text": "performs",
+     "offsetMilliseconds": 59180,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "most",
+     "offsetMilliseconds": 59720,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "often.",
+     "offsetMilliseconds": 59980,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "Consider",
+     "offsetMilliseconds": 61060,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "quick",
+     "offsetMilliseconds": 61520,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "customer",
+     "offsetMilliseconds": 61820,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "questions",
+     "offsetMilliseconds": 62240,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "or",
+     "offsetMilliseconds": 62760,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "knowledge-based",
+     "offsetMilliseconds": 62960,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "lookups",
+     "offsetMilliseconds": 63580,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 63980,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "interactive",
+     "offsetMilliseconds": 64140,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "experiences.",
+     "offsetMilliseconds": 64660,
+     "durationMilliseconds": 780
+    },
+    {
+     "text": "You",
+     "offsetMilliseconds": 65980,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 66120,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "also",
+     "offsetMilliseconds": 66300,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "test",
+     "offsetMilliseconds": 66620,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "document",
+     "offsetMilliseconds": 66960,
+     "durationMilliseconds": 479
+    },
+    {
+     "text": "field",
+     "offsetMilliseconds": 67440,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "extraction,",
+     "offsetMilliseconds": 67740,
+     "durationMilliseconds": 639
+    },
+    {
+     "text": "classification,",
+     "offsetMilliseconds": 68440,
+     "durationMilliseconds": 920
+    },
+    {
+     "text": "summaries,",
+     "offsetMilliseconds": 69360,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 70060,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "flags",
+     "offsetMilliseconds": 70300,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 70910,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "review",
+     "offsetMilliseconds": 71069,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "as",
+     "offsetMilliseconds": 71569,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "repeatable",
+     "offsetMilliseconds": 71790,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "tasks",
+     "offsetMilliseconds": 72390,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 73069,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 73190,
+     "durationMilliseconds": 60
+    },
+    {
+     "text": "larger",
+     "offsetMilliseconds": 73250,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "workflow.",
+     "offsetMilliseconds": 73610,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "When",
+     "offsetMilliseconds": 75330,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "you",
+     "offsetMilliseconds": 75510,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "evaluate",
+     "offsetMilliseconds": 75690,
+     "durationMilliseconds": 579
+    },
+    {
+     "text": "it,",
+     "offsetMilliseconds": 76270,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "check",
+     "offsetMilliseconds": 76670,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "whether",
+     "offsetMilliseconds": 76930,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 77170,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "task",
+     "offsetMilliseconds": 77310,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 77709,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "well",
+     "offsetMilliseconds": 77870,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "defined",
+     "offsetMilliseconds": 78190,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 78789,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "whether",
+     "offsetMilliseconds": 78950,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "its",
+     "offsetMilliseconds": 79230,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "speed,",
+     "offsetMilliseconds": 79390,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "quality,",
+     "offsetMilliseconds": 80010,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 80650,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "cost",
+     "offsetMilliseconds": 80890,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "fit",
+     "offsetMilliseconds": 81490,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "your",
+     "offsetMilliseconds": 81750,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "workflow.",
+     "offsetMilliseconds": 81890,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "Its",
+     "offsetMilliseconds": 83289,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "stated",
+     "offsetMilliseconds": 83490,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "role",
+     "offsetMilliseconds": 83870,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 84209,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "focused",
+     "offsetMilliseconds": 84390,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "execution",
+     "offsetMilliseconds": 84950,
+     "durationMilliseconds": 839
+    },
+    {
+     "text": "as",
+     "offsetMilliseconds": 85789,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "part",
+     "offsetMilliseconds": 85950,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "of",
+     "offsetMilliseconds": 86190,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 86289,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "broader",
+     "offsetMilliseconds": 86370,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "workflow.",
+     "offsetMilliseconds": 86890,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "Adjust",
+     "offsetMilliseconds": 88170,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "effort",
+     "offsetMilliseconds": 88730,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "controls",
+     "offsetMilliseconds": 89069,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 89630,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "match",
+     "offsetMilliseconds": 89710,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "task",
+     "offsetMilliseconds": 90130,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "demands",
+     "offsetMilliseconds": 90550,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 91230,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "assess",
+     "offsetMilliseconds": 91390,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 91770,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "focused",
+     "offsetMilliseconds": 91890,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "tasks",
+     "offsetMilliseconds": 92430,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "your",
+     "offsetMilliseconds": 92930,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "application",
+     "offsetMilliseconds": 93090,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "repeats",
+     "offsetMilliseconds": 93810,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "most",
+     "offsetMilliseconds": 94350,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "often",
+     "offsetMilliseconds": 94670,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 94990,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 95110,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "Foundry.",
+     "offsetMilliseconds": 95650,
+     "durationMilliseconds": 479
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "durationMilliseconds": 34220,
+ "combinedPhrases": [
+  {
+   "text": "Welcome back. Today we're reading model cards, the page that tells us what a model is for, what it costs, and where it stops. And we're doing it with three real cards, the ones for the models that are making this very episode. That's right. MAI Voice 2.1 is speaking, MAI Transcribe 2.5 will check our words, and MAI Image 2.7 Flash drew the pictures.\nFor each card, we'll ask one question and then act on the answer. Let's start with the voice."
+  }
+ ],
+ "phrases": [
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 120,
+   "durationMilliseconds": 7280,
+   "text": "Welcome back. Today we're reading model cards, the page that tells us what a model is for, what it costs, and where it stops.",
+   "words": [
+    {
+     "text": "Welcome",
+     "offsetMilliseconds": 120,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "back.",
+     "offsetMilliseconds": 440,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "Today",
+     "offsetMilliseconds": 1320,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "we're",
+     "offsetMilliseconds": 1600,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "reading",
+     "offsetMilliseconds": 1760,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 2040,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "cards,",
+     "offsetMilliseconds": 2360,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 3020,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "page",
+     "offsetMilliseconds": 3120,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 3440,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "tells",
+     "offsetMilliseconds": 3600,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "us",
+     "offsetMilliseconds": 3880,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "what",
+     "offsetMilliseconds": 4040,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 4180,
+     "durationMilliseconds": 40
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 4220,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 4540,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "for,",
+     "offsetMilliseconds": 4680,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "what",
+     "offsetMilliseconds": 5480,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 5640,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "costs,",
+     "offsetMilliseconds": 5740,
+     "durationMilliseconds": 639
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 6380,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "where",
+     "offsetMilliseconds": 6520,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 6700,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "stops.",
+     "offsetMilliseconds": 6820,
+     "durationMilliseconds": 580
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 8120,
+   "durationMilliseconds": 4959,
+   "text": "And we're doing it with three real cards, the ones for the models that are making this very episode.",
+   "words": [
+    {
+     "text": "And",
+     "offsetMilliseconds": 8120,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "we're",
+     "offsetMilliseconds": 8240,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "doing",
+     "offsetMilliseconds": 8400,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 8640,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 8740,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "three",
+     "offsetMilliseconds": 9000,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "real",
+     "offsetMilliseconds": 9260,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "cards,",
+     "offsetMilliseconds": 9560,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 10460,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "ones",
+     "offsetMilliseconds": 10580,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 10880,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 11040,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "models",
+     "offsetMilliseconds": 11120,
+     "durationMilliseconds": 459
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 11580,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "are",
+     "offsetMilliseconds": 11680,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "making",
+     "offsetMilliseconds": 11780,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "this",
+     "offsetMilliseconds": 12080,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "very",
+     "offsetMilliseconds": 12260,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "episode.",
+     "offsetMilliseconds": 12560,
+     "durationMilliseconds": 519
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 13880,
+   "durationMilliseconds": 13309,
+   "text": "That's right. MAI Voice 2.1 is speaking, MAI Transcribe 2.5 will check our words, and MAI Image 2.7 Flash drew the pictures.",
+   "words": [
+    {
+     "text": "That's",
+     "offsetMilliseconds": 13880,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "right.",
+     "offsetMilliseconds": 14140,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 14960,
+     "durationMilliseconds": 1079
+    },
+    {
+     "text": "Voice",
+     "offsetMilliseconds": 16040,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "2.1",
+     "offsetMilliseconds": 16560,
+     "durationMilliseconds": 740
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 17300,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "speaking,",
+     "offsetMilliseconds": 17440,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 18589,
+     "durationMilliseconds": 840
+    },
+    {
+     "text": "Transcribe",
+     "offsetMilliseconds": 19429,
+     "durationMilliseconds": 959
+    },
+    {
+     "text": "2.5",
+     "offsetMilliseconds": 20389,
+     "durationMilliseconds": 740
+    },
+    {
+     "text": "will",
+     "offsetMilliseconds": 21129,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "check",
+     "offsetMilliseconds": 21268,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "our",
+     "offsetMilliseconds": 21589,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "words,",
+     "offsetMilliseconds": 21709,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 22609,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 22849,
+     "durationMilliseconds": 879
+    },
+    {
+     "text": "Image",
+     "offsetMilliseconds": 23729,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "2.7",
+     "offsetMilliseconds": 24448,
+     "durationMilliseconds": 900
+    },
+    {
+     "text": "Flash",
+     "offsetMilliseconds": 25609,
+     "durationMilliseconds": 659
+    },
+    {
+     "text": "drew",
+     "offsetMilliseconds": 26268,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 26469,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "pictures.",
+     "offsetMilliseconds": 26589,
+     "durationMilliseconds": 600
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 27849,
+   "durationMilliseconds": 6300,
+   "text": "For each card, we'll ask one question and then act on the answer. Let's start with the voice.",
+   "words": [
+    {
+     "text": "For",
+     "offsetMilliseconds": 27849,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "each",
+     "offsetMilliseconds": 28029,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "card,",
+     "offsetMilliseconds": 28289,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "we'll",
+     "offsetMilliseconds": 28609,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "ask",
+     "offsetMilliseconds": 28769,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "one",
+     "offsetMilliseconds": 29089,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "question",
+     "offsetMilliseconds": 29349,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 30129,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "then",
+     "offsetMilliseconds": 30289,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "act",
+     "offsetMilliseconds": 30529,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "on",
+     "offsetMilliseconds": 30869,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 31029,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "answer.",
+     "offsetMilliseconds": 31189,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "Let's",
+     "offsetMilliseconds": 32829,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "start",
+     "offsetMilliseconds": 33089,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 33409,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 33569,
+     "durationMilliseconds": 59
+    },
+    {
+     "text": "voice.",
+     "offsetMilliseconds": 33629,
+     "durationMilliseconds": 520
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  }
+ ]
+}

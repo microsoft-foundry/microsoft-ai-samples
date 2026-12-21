@@ -1,0 +1,405 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.67,
+  "clip": "normal - on call agent building.mp3",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5",
+      "modelOptions": {
+        "timestamps": "word"
+      }
+    },
+    "locales": [
+      "en-US"
+    ],
+    "diarization": {
+      "enabled": true
+    }
+  },
+  "reply": {
+    "durationMilliseconds": 49820,
+    "combinedPhrases": [
+      {
+        "text": "Hello, I am building an on-call agent for DevOps, and the idea is to get engineers pinged for in- when... Okay, hear me out. When engineers are pinged for incidents, and they technically spend like 10, 15 minutes understanding the context, checking dashboards, logs, deploys, and related alerts before they can start diagnosing. What if you had an agent that automates that triage process and, yeah, does a blind, um, execution of something?"
+      }
+    ],
+    "phrases": [
+      {
+        "speaker": 0,
+        "offsetMilliseconds": 8120,
+        "durationMilliseconds": 40331,
+        "text": "Hello, I am building an on-call agent for DevOps, and the idea is to get engineers pinged for in- when... Okay, hear me out. When engineers are pinged for incidents, and they technically spend like 10, 15 minutes understanding the context, checking dashboards, logs, deploys, and related alerts before they can start diagnosing. What if you had an agent that automates that triage process and, yeah, does a blind, um, execution of something?",
+        "words": [
+          {
+            "text": "Hello,",
+            "offsetMilliseconds": 8120,
+            "durationMilliseconds": 719
+          },
+          {
+            "text": "I",
+            "offsetMilliseconds": 9320,
+            "durationMilliseconds": 199
+          },
+          {
+            "text": "am",
+            "offsetMilliseconds": 9520,
+            "durationMilliseconds": 259
+          },
+          {
+            "text": "building",
+            "offsetMilliseconds": 9780,
+            "durationMilliseconds": 780
+          },
+          {
+            "text": "an",
+            "offsetMilliseconds": 10920,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "on-call",
+            "offsetMilliseconds": 11120,
+            "durationMilliseconds": 899
+          },
+          {
+            "text": "agent",
+            "offsetMilliseconds": 12160,
+            "durationMilliseconds": 580
+          },
+          {
+            "text": "for",
+            "offsetMilliseconds": 12740,
+            "durationMilliseconds": 220
+          },
+          {
+            "text": "DevOps,",
+            "offsetMilliseconds": 12960,
+            "durationMilliseconds": 599
+          },
+          {
+            "text": "and",
+            "offsetMilliseconds": 13980,
+            "durationMilliseconds": 339
+          },
+          {
+            "text": "the",
+            "offsetMilliseconds": 14320,
+            "durationMilliseconds": 99
+          },
+          {
+            "text": "idea",
+            "offsetMilliseconds": 14420,
+            "durationMilliseconds": 439
+          },
+          {
+            "text": "is",
+            "offsetMilliseconds": 14860,
+            "durationMilliseconds": 420
+          },
+          {
+            "text": "to",
+            "offsetMilliseconds": 15280,
+            "durationMilliseconds": 59
+          },
+          {
+            "text": "get",
+            "offsetMilliseconds": 15340,
+            "durationMilliseconds": 440
+          },
+          {
+            "text": "engineers",
+            "offsetMilliseconds": 15780,
+            "durationMilliseconds": 699
+          },
+          {
+            "text": "pinged",
+            "offsetMilliseconds": 16480,
+            "durationMilliseconds": 460
+          },
+          {
+            "text": "for",
+            "offsetMilliseconds": 16940,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "in-",
+            "offsetMilliseconds": 17100,
+            "durationMilliseconds": 199
+          },
+          {
+            "text": "when...",
+            "offsetMilliseconds": 18000,
+            "durationMilliseconds": 359
+          },
+          {
+            "text": "Okay,",
+            "offsetMilliseconds": 19820,
+            "durationMilliseconds": 359
+          },
+          {
+            "text": "hear",
+            "offsetMilliseconds": 20180,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "me",
+            "offsetMilliseconds": 20340,
+            "durationMilliseconds": 179
+          },
+          {
+            "text": "out.",
+            "offsetMilliseconds": 20520,
+            "durationMilliseconds": 260
+          },
+          {
+            "text": "When",
+            "offsetMilliseconds": 21360,
+            "durationMilliseconds": 339
+          },
+          {
+            "text": "engineers",
+            "offsetMilliseconds": 22040,
+            "durationMilliseconds": 640
+          },
+          {
+            "text": "are",
+            "offsetMilliseconds": 22680,
+            "durationMilliseconds": 140
+          },
+          {
+            "text": "pinged",
+            "offsetMilliseconds": 22820,
+            "durationMilliseconds": 460
+          },
+          {
+            "text": "for",
+            "offsetMilliseconds": 23280,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "incidents,",
+            "offsetMilliseconds": 23400,
+            "durationMilliseconds": 539
+          },
+          {
+            "text": "and",
+            "offsetMilliseconds": 24732,
+            "durationMilliseconds": 259
+          },
+          {
+            "text": "they",
+            "offsetMilliseconds": 24991,
+            "durationMilliseconds": 520
+          },
+          {
+            "text": "technically",
+            "offsetMilliseconds": 25512,
+            "durationMilliseconds": 559
+          },
+          {
+            "text": "spend",
+            "offsetMilliseconds": 26072,
+            "durationMilliseconds": 500
+          },
+          {
+            "text": "like",
+            "offsetMilliseconds": 26572,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "10,",
+            "offsetMilliseconds": 26892,
+            "durationMilliseconds": 239
+          },
+          {
+            "text": "15",
+            "offsetMilliseconds": 27132,
+            "durationMilliseconds": 220
+          },
+          {
+            "text": "minutes",
+            "offsetMilliseconds": 27352,
+            "durationMilliseconds": 519
+          },
+          {
+            "text": "understanding",
+            "offsetMilliseconds": 27912,
+            "durationMilliseconds": 620
+          },
+          {
+            "text": "the",
+            "offsetMilliseconds": 28532,
+            "durationMilliseconds": 99
+          },
+          {
+            "text": "context,",
+            "offsetMilliseconds": 28632,
+            "durationMilliseconds": 679
+          },
+          {
+            "text": "checking",
+            "offsetMilliseconds": 29772,
+            "durationMilliseconds": 460
+          },
+          {
+            "text": "dashboards,",
+            "offsetMilliseconds": 30232,
+            "durationMilliseconds": 780
+          },
+          {
+            "text": "logs,",
+            "offsetMilliseconds": 31012,
+            "durationMilliseconds": 759
+          },
+          {
+            "text": "deploys,",
+            "offsetMilliseconds": 31772,
+            "durationMilliseconds": 780
+          },
+          {
+            "text": "and",
+            "offsetMilliseconds": 32552,
+            "durationMilliseconds": 199
+          },
+          {
+            "text": "related",
+            "offsetMilliseconds": 32751,
+            "durationMilliseconds": 440
+          },
+          {
+            "text": "alerts",
+            "offsetMilliseconds": 33192,
+            "durationMilliseconds": 460
+          },
+          {
+            "text": "before",
+            "offsetMilliseconds": 34072,
+            "durationMilliseconds": 399
+          },
+          {
+            "text": "they",
+            "offsetMilliseconds": 34472,
+            "durationMilliseconds": 159
+          },
+          {
+            "text": "can",
+            "offsetMilliseconds": 34632,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "start",
+            "offsetMilliseconds": 34952,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "diagnosing.",
+            "offsetMilliseconds": 35672,
+            "durationMilliseconds": 840
+          },
+          {
+            "text": "What",
+            "offsetMilliseconds": 37012,
+            "durationMilliseconds": 179
+          },
+          {
+            "text": "if",
+            "offsetMilliseconds": 37192,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "you",
+            "offsetMilliseconds": 37512,
+            "durationMilliseconds": 140
+          },
+          {
+            "text": "had",
+            "offsetMilliseconds": 37652,
+            "durationMilliseconds": 219
+          },
+          {
+            "text": "an",
+            "offsetMilliseconds": 37872,
+            "durationMilliseconds": 179
+          },
+          {
+            "text": "agent",
+            "offsetMilliseconds": 38052,
+            "durationMilliseconds": 619
+          },
+          {
+            "text": "that",
+            "offsetMilliseconds": 39012,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "automates",
+            "offsetMilliseconds": 39212,
+            "durationMilliseconds": 839
+          },
+          {
+            "text": "that",
+            "offsetMilliseconds": 40052,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "triage",
+            "offsetMilliseconds": 40292,
+            "durationMilliseconds": 479
+          },
+          {
+            "text": "process",
+            "offsetMilliseconds": 40812,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "and,",
+            "offsetMilliseconds": 41632,
+            "durationMilliseconds": 339
+          },
+          {
+            "text": "yeah,",
+            "offsetMilliseconds": 42832,
+            "durationMilliseconds": 479
+          },
+          {
+            "text": "does",
+            "offsetMilliseconds": 43632,
+            "durationMilliseconds": 580
+          },
+          {
+            "text": "a",
+            "offsetMilliseconds": 44332,
+            "durationMilliseconds": 59
+          },
+          {
+            "text": "blind,",
+            "offsetMilliseconds": 44391,
+            "durationMilliseconds": 960
+          },
+          {
+            "text": "um,",
+            "offsetMilliseconds": 46432,
+            "durationMilliseconds": 679
+          },
+          {
+            "text": "execution",
+            "offsetMilliseconds": 47192,
+            "durationMilliseconds": 679
+          },
+          {
+            "text": "of",
+            "offsetMilliseconds": 47872,
+            "durationMilliseconds": 140
+          },
+          {
+            "text": "something?",
+            "offsetMilliseconds": 48012,
+            "durationMilliseconds": 439
+          }
+        ],
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

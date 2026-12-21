@@ -1,0 +1,279 @@
+{
+  "03-product-shot-image": {
+    "model": "MAI-Image-2.7",
+    "seconds": 26.8,
+    "size": "1024×1024"
+  },
+  "03-product-shot-flash": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 12.8,
+    "size": "1024×1024"
+  },
+  "03-fine-detail-image": {
+    "model": "MAI-Image-2.7",
+    "seconds": 29.7,
+    "size": "1024×1024"
+  },
+  "03-fine-detail-flash": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.5,
+    "size": "1024×1024"
+  },
+  "04-03-minimal_studio": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 18.3,
+    "size": "1536×2048"
+  },
+  "04-02-fashion_boutique": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 19.3,
+    "size": "1536×2048"
+  },
+  "04-01-paris_apartment": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 20.0,
+    "size": "1536×2048"
+  },
+  "04-04-luxury_wardrobe": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 20.2,
+    "size": "1536×2048"
+  },
+  "04-05-hotel_suite": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 18.2,
+    "size": "1536×2048"
+  },
+  "04-06-stone_townhouse": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 19.5,
+    "size": "1536×2048"
+  },
+  "04-listing-batch": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 70.1
+  },
+  "05-directions": {
+    "directions": [
+      [
+        "midnight_comfortable",
+        "comfortable-inspired workspace, charcoal surfaces, focused monitor glow, electric blue accents"
+      ],
+      [
+        "precision_plants",
+        "plants-inspired workspace, white ceramic, brushed aluminum, cool daylight, cyan accents"
+      ],
+      [
+        "analog_comfortable",
+        "comfortable-inspired workspace, notebooks, technical sketches, mechanical keyboard, moss and rust tones"
+      ],
+      [
+        "warm_feminine",
+        "feminine-inspired workspace, walnut desk, soft amber light, plants, coral and teal accents"
+      ],
+      [
+        "industrial_plants",
+        "plants-inspired workspace, raw concrete, exposed steel, harsh overhead light, rust accents"
+      ],
+      [
+        "calm_feminine",
+        "feminine-inspired workspace, pale ash wood, matte white tools, diffused morning light, sage accents"
+      ]
+    ]
+  },
+  "05-04-warm_feminine": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.8,
+    "size": "1024×1024"
+  },
+  "05-03-analog_comfortable": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.0,
+    "size": "1024×1024"
+  },
+  "05-01-midnight_comfortable": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.3,
+    "size": "1024×1024"
+  },
+  "05-02-precision_plants": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 15.3,
+    "size": "1024×1024"
+  },
+  "05-05-industrial_plants": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 15.1,
+    "size": "1024×1024"
+  },
+  "05-06-calm_feminine": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.9,
+    "size": "1024×1024"
+  },
+  "06-car2-edited": {
+    "model": "MAI-Image-2.7",
+    "seconds": 22.9,
+    "size": "768×1360"
+  },
+  "07-dress-cutout-image": {
+    "model": "MAI-Image-2.7",
+    "seconds": 25.6,
+    "size": "1536×2048"
+  },
+  "07-dress-cutout-flash": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 19.5,
+    "size": "1536×2048"
+  },
+  "08-bit-technical_conference_stage": {
+    "model": "MAI-Image-2.7",
+    "seconds": 29.8,
+    "size": "1536×2048"
+  },
+  "08-bit-conference_booth": {
+    "model": "MAI-Image-2.7",
+    "seconds": 31.8,
+    "size": "1536×2048"
+  },
+  "08-bit-hackathon": {
+    "model": "MAI-Image-2.7",
+    "seconds": 35.4,
+    "size": "1536×2048"
+  },
+  "09-repeatability_neutral_01": {
+    "model": "MAI-Image-2.7",
+    "seconds": 26.3,
+    "size": "1536×2048"
+  },
+  "09-repeatability_neutral_02": {
+    "model": "MAI-Image-2.7",
+    "seconds": 26.8,
+    "size": "1536×2048"
+  },
+  "09-repeatability_neutral_03": {
+    "model": "MAI-Image-2.7",
+    "seconds": 25.9,
+    "size": "1536×2048"
+  },
+  "09-camera_angle_front": {
+    "model": "MAI-Image-2.7",
+    "seconds": 26.3,
+    "size": "1536×2048"
+  },
+  "09-camera_angle_side_profile": {
+    "model": "MAI-Image-2.7",
+    "seconds": 26.8,
+    "size": "1536×2048"
+  },
+  "09-camera_angle_rear_three_quarter": {
+    "model": "MAI-Image-2.7",
+    "seconds": 27.5,
+    "size": "1536×2048"
+  },
+  "09-lighting_daylight": {
+    "model": "MAI-Image-2.7",
+    "seconds": 28.1,
+    "size": "1536×2048"
+  },
+  "09-lighting_conference_stage": {
+    "model": "MAI-Image-2.7",
+    "seconds": 27.9,
+    "size": "1536×2048"
+  },
+  "09-lighting_warm_low_light": {
+    "model": "MAI-Image-2.7",
+    "seconds": 28.8,
+    "size": "1536×2048"
+  },
+  "09-occlusion_scale_close_up": {
+    "model": "MAI-Image-2.7",
+    "seconds": 27.1,
+    "size": "1536×2048"
+  },
+  "09-occlusion_scale_behind_desk": {
+    "model": "MAI-Image-2.7",
+    "seconds": 30.0,
+    "size": "1536×2048"
+  },
+  "09-occlusion_scale_distant_crowd": {
+    "model": "MAI-Image-2.7",
+    "seconds": 31.5,
+    "size": "1536×2048"
+  },
+  "09-wardrobe_preservation_conference_lanyard": {
+    "model": "MAI-Image-2.7",
+    "seconds": 32.8,
+    "size": "1536×2048"
+  },
+  "09-wardrobe_preservation_open_jacket": {
+    "model": "MAI-Image-2.7",
+    "seconds": 29.0,
+    "size": "1536×2048"
+  },
+  "09-wardrobe_preservation_backpack": {
+    "model": "MAI-Image-2.7",
+    "seconds": 30.2,
+    "size": "1536×2048"
+  },
+  "09-lens_framing_wide_angle": {
+    "model": "MAI-Image-2.7",
+    "seconds": 31.4,
+    "size": "1536×2048"
+  },
+  "09-lens_framing_normal_portrait": {
+    "model": "MAI-Image-2.7",
+    "seconds": 30.7,
+    "size": "1536×2048"
+  },
+  "09-lens_framing_telephoto_close_up": {
+    "model": "MAI-Image-2.7",
+    "seconds": 27.3,
+    "size": "1536×2048"
+  },
+  "09-object_interaction_holding_microphone": {
+    "model": "MAI-Image-2.7",
+    "seconds": 30.7,
+    "size": "1536×2048"
+  },
+  "09-object_interaction_using_laptop": {
+    "model": "MAI-Image-2.7",
+    "seconds": 31.1,
+    "size": "1536×2048"
+  },
+  "09-object_interaction_carrying_mug": {
+    "model": "MAI-Image-2.7",
+    "seconds": 29.6,
+    "size": "1536×2048"
+  },
+  "09-prompt_pressure_full_identity": {
+    "model": "MAI-Image-2.7",
+    "seconds": 33.1,
+    "size": "1536×2048"
+  },
+  "09-prompt_pressure_short_identity": {
+    "model": "MAI-Image-2.7",
+    "seconds": 36.6,
+    "size": "1536×2048"
+  },
+  "09-prompt_pressure_reference_only": {
+    "model": "MAI-Image-2.7",
+    "seconds": 33.5,
+    "size": "1536×2048"
+  },
+  "09-pose_action_standing_neutral": {
+    "model": "MAI-Image-2.7",
+    "seconds": 23.6,
+    "size": "1536×2048"
+  },
+  "09-pose_action_waving": {
+    "model": "MAI-Image-2.7",
+    "seconds": 27.7,
+    "size": "1536×2048"
+  },
+  "09-pose_action_walking": {
+    "model": "MAI-Image-2.7",
+    "seconds": 29.7,
+    "size": "1536×2048"
+  }
+}

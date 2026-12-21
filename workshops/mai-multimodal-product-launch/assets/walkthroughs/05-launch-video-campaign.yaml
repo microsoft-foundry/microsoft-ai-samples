@@ -52,7 +52,7 @@ slides:
 
   - cells: [{cell: "b15e2d99", reveal: output}, {cell: "1057a276", fragment: true}]
     notes: |
-      About 55 seconds per clip. Scan the frames left to right and watch the product: is the rainfly still
+      About 55 seconds per clip. Press play, then scan the frames beside it and watch the product: is the rainfly still
       orange, is the logo still there? Details drift in the last frames, and text goes first. That's why we
       keep words out of the video and put them in captions.
 
@@ -84,7 +84,7 @@ slides:
 
   - cells: ["## 5.10", {cell: "b3b40fa1", reveal: output}]
     notes: |
-      Where did the time go? Video took 110 of the 129 seconds. Voice and captions took a few seconds each.
+      Where did the time go? Video took about 112 of the 130 seconds. Voice and captions took a few seconds each.
       So if you need to speed this up, video is the only step worth looking at.
 
   - cells: [{cell: "ce4f2370"}]

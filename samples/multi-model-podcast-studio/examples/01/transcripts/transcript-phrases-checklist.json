@@ -1,0 +1,415 @@
+{
+ "durationMilliseconds": 32270,
+ "combinedPhrases": [
+  {
+   "text": "So what do we check before we build? One, what it's for. Two, the limits. Three, the price and whether it's temporary. Four, the life cycle label. Five, access and regions. And six, what the card doesn't say. Those gaps are where our own tests go. That's the episode. Every claim we cited came from a card, and we checked each one before we recorded it. Thanks for listening. See you next time."
+  }
+ ],
+ "phrases": [
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 40,
+   "durationMilliseconds": 15320,
+   "text": "So what do we check before we build? One, what it's for. Two, the limits. Three, the price and whether it's temporary. Four, the life cycle label. Five, access and regions.",
+   "words": [
+    {
+     "text": "So",
+     "offsetMilliseconds": 40,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "what",
+     "offsetMilliseconds": 180,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "do",
+     "offsetMilliseconds": 380,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 460,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "check",
+     "offsetMilliseconds": 580,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "before",
+     "offsetMilliseconds": 900,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 1220,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "build?",
+     "offsetMilliseconds": 1340,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "One,",
+     "offsetMilliseconds": 2360,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "what",
+     "offsetMilliseconds": 3060,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "it's",
+     "offsetMilliseconds": 3260,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "for.",
+     "offsetMilliseconds": 3440,
+     "durationMilliseconds": 360
+    },
+    {
+     "text": "Two,",
+     "offsetMilliseconds": 4440,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 5080,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "limits.",
+     "offsetMilliseconds": 5200,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "Three,",
+     "offsetMilliseconds": 6320,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 6920,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "price",
+     "offsetMilliseconds": 7040,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 7940,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "whether",
+     "offsetMilliseconds": 8120,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "it's",
+     "offsetMilliseconds": 8400,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "temporary.",
+     "offsetMilliseconds": 8560,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "Four,",
+     "offsetMilliseconds": 9800,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 10560,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "life",
+     "offsetMilliseconds": 10680,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "cycle",
+     "offsetMilliseconds": 10980,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "label.",
+     "offsetMilliseconds": 11320,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "Five,",
+     "offsetMilliseconds": 12360,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "access",
+     "offsetMilliseconds": 13380,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 14440,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "regions.",
+     "offsetMilliseconds": 14700,
+     "durationMilliseconds": 659
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 16057,
+   "durationMilliseconds": 5379,
+   "text": "And six, what the card doesn't say. Those gaps are where our own tests go.",
+   "words": [
+    {
+     "text": "And",
+     "offsetMilliseconds": 16057,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "six,",
+     "offsetMilliseconds": 16217,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "what",
+     "offsetMilliseconds": 16937,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 17077,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "card",
+     "offsetMilliseconds": 17177,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "doesn't",
+     "offsetMilliseconds": 17617,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "say.",
+     "offsetMilliseconds": 17957,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "Those",
+     "offsetMilliseconds": 19017,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "gaps",
+     "offsetMilliseconds": 19357,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "are",
+     "offsetMilliseconds": 19937,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "where",
+     "offsetMilliseconds": 20057,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "our",
+     "offsetMilliseconds": 20297,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "own",
+     "offsetMilliseconds": 20417,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "tests",
+     "offsetMilliseconds": 20737,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "go.",
+     "offsetMilliseconds": 21137,
+     "durationMilliseconds": 300
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 2,
+   "offsetMilliseconds": 22157,
+   "durationMilliseconds": 7500,
+   "text": "That's the episode. Every claim we cited came from a card, and we checked each one before we recorded it.",
+   "words": [
+    {
+     "text": "That's",
+     "offsetMilliseconds": 22157,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 22477,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "episode.",
+     "offsetMilliseconds": 22637,
+     "durationMilliseconds": 600
+    },
+    {
+     "text": "Every",
+     "offsetMilliseconds": 24177,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "claim",
+     "offsetMilliseconds": 24477,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 24797,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "cited",
+     "offsetMilliseconds": 24896,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "came",
+     "offsetMilliseconds": 25597,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "from",
+     "offsetMilliseconds": 25817,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 25997,
+     "durationMilliseconds": 39
+    },
+    {
+     "text": "card,",
+     "offsetMilliseconds": 26037,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 26857,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 26957,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "checked",
+     "offsetMilliseconds": 27097,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "each",
+     "offsetMilliseconds": 27477,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "one",
+     "offsetMilliseconds": 27737,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "before",
+     "offsetMilliseconds": 28377,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 28837,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "recorded",
+     "offsetMilliseconds": 28997,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "it.",
+     "offsetMilliseconds": 29477,
+     "durationMilliseconds": 179
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 30357,
+   "durationMilliseconds": 1560,
+   "text": "Thanks for listening. See you next time.",
+   "words": [
+    {
+     "text": "Thanks",
+     "offsetMilliseconds": 30357,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 30577,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "listening.",
+     "offsetMilliseconds": 30677,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "See",
+     "offsetMilliseconds": 31117,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "you",
+     "offsetMilliseconds": 31297,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "next",
+     "offsetMilliseconds": 31377,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "time.",
+     "offsetMilliseconds": 31637,
+     "durationMilliseconds": 280
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  }
+ ]
+}
