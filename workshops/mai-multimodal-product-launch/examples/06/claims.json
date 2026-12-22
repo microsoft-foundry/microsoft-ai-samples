@@ -65,7 +65,7 @@
   {
    "id": "c07",
    "source": "01 · 08-four-seasons",
-   "text": "TrailMaster X4 · Glacier Blue",
+   "text": "TrailMaster X4 · Sunset Orange",
    "products": [
     "trailmaster-x4-tent"
    ],
@@ -74,6 +74,26 @@
   },
   {
    "id": "c08",
+   "source": "01 · 08-four-seasons",
+   "text": "TrailMaster X4 · Canyon Red",
+   "products": [
+    "trailmaster-x4-tent"
+   ],
+   "planted": false,
+   "also": []
+  },
+  {
+   "id": "c09",
+   "source": "01 · 08-four-seasons",
+   "text": "TrailMaster X4 · Glacier Blue",
+   "products": [
+    "trailmaster-x4-tent"
+   ],
+   "planted": false,
+   "also": []
+  },
+  {
+   "id": "c10",
    "source": "01 · 17-final-from-draft-2",
    "text": "Rain? Bring it.",
    "products": [
@@ -83,7 +103,7 @@
    "also": []
   },
   {
-   "id": "c09",
+   "id": "c11",
    "source": "01 · 17-final-from-draft-2",
    "text": "TrailMaster X4, $250",
    "products": [
@@ -93,7 +113,7 @@
    "also": []
   },
   {
-   "id": "c10",
+   "id": "c12",
    "source": "02 · radio spot (script)",
    "text": "Rain in the forecast?",
    "products": [
@@ -107,7 +127,7 @@
    ]
   },
   {
-   "id": "c11",
+   "id": "c13",
    "source": "02 · radio spot (script)",
    "text": "Bring it.",
    "products": [
@@ -121,7 +141,7 @@
    ]
   },
   {
-   "id": "c12",
+   "id": "c14",
    "source": "02 · radio spot (script)",
    "text": "The TrailMaster X4 from OutdoorLiving sleeps four, stands up on its own, and comes with its own rainfly.",
    "products": [
@@ -135,7 +155,7 @@
    ]
   },
   {
-   "id": "c13",
+   "id": "c15",
    "source": "02 · radio spot (script)",
    "text": "Home, anywhere, for $250.",
    "products": [
@@ -149,7 +169,7 @@
    ]
   },
   {
-   "id": "c14",
+   "id": "c16",
    "source": "02 · radio spot (script)",
    "text": "Find it at Contoso Outdoors.",
    "products": [
@@ -163,7 +183,7 @@
    ]
   },
   {
-   "id": "c15",
+   "id": "c17",
    "source": "02 · store announcement (script)",
    "text": "Attention, campers!",
    "products": [
@@ -177,7 +197,7 @@
    ]
   },
   {
-   "id": "c16",
+   "id": "c18",
    "source": "02 · store announcement (script)",
    "text": "TrailMaster X4 launch weekend starts now.",
    "products": [
@@ -191,7 +211,7 @@
    ]
   },
   {
-   "id": "c17",
+   "id": "c19",
    "source": "02 · store announcement (script)",
    "text": "Pick up the TrailMaster X4 Tent for $250, the CozyNights Sleeping Bag for $100, the PowerBurner Camping Stove for $100, and the TrekReady Hiking Boots for $140.",
    "products": [
@@ -206,7 +226,7 @@
    ]
   },
   {
-   "id": "c18",
+   "id": "c20",
    "source": "02 · store announcement (script)",
    "text": "Ask our team about the launch bundle.",
    "products": [
@@ -220,7 +240,7 @@
    ]
   },
   {
-   "id": "c19",
+   "id": "c21",
    "source": "03 · 06-store-tent-hints (transcript)",
    "text": "Pick up the TrailMaster X4 tent for $250, the Cozy Night sleeping bag for $100, the Power Burner camping stove for $100, and the Trek Ready hiking boots for $140.",
    "products": [
@@ -235,7 +255,7 @@
    ]
   },
   {
-   "id": "c20",
+   "id": "c22",
    "source": "04 · launch page",
    "text": "OutdoorLiving · $250",
    "products": [
@@ -245,7 +265,7 @@
    "also": []
   },
   {
-   "id": "c21",
+   "id": "c23",
    "source": "04 · launch page",
    "text": "A water-resistant, 4-person tent with a rainfly and a freestanding design.",
    "products": [
@@ -255,7 +275,7 @@
    "also": []
   },
   {
-   "id": "c22",
+   "id": "c24",
    "source": "04 · product page features",
    "text": "Polyester material for durability",
    "products": [
@@ -265,7 +285,7 @@
    "also": []
   },
   {
-   "id": "c23",
+   "id": "c25",
    "source": "04 · product page features",
    "text": "Spacious interior for multiple people",
    "products": [
@@ -275,7 +295,7 @@
    "also": []
   },
   {
-   "id": "c24",
+   "id": "c26",
    "source": "04 · product page features",
    "text": "Easy setup with included instructions",
    "products": [
@@ -285,7 +305,7 @@
    "also": []
   },
   {
-   "id": "c25",
+   "id": "c27",
    "source": "04 · product page features",
    "text": "Water-resistant construction for light rain",
    "products": [
@@ -295,7 +315,7 @@
    "also": []
   },
   {
-   "id": "c26",
+   "id": "c28",
    "source": "04 · product page features",
    "text": "Mesh panels for ventilation and insect protection",
    "products": [
@@ -305,7 +325,7 @@
    "also": []
   },
   {
-   "id": "c27",
+   "id": "c29",
    "source": "05 · film captions",
    "text": "The TrailMaster X4 is back, ready for rain.",
    "products": [
@@ -315,7 +335,7 @@
    "also": []
   },
   {
-   "id": "c28",
+   "id": "c30",
    "source": "05 · film captions",
    "text": "$250 at Contoso Outdoors.",
    "products": [
@@ -325,7 +345,7 @@
    "also": []
   },
   {
-   "id": "c29",
+   "id": "c31",
    "source": "🧪 planted test",
    "text": "The TrailMaster X4 is fully waterproof, even in a downpour.",
    "products": [
@@ -335,7 +355,7 @@
    "also": []
   },
   {
-   "id": "c30",
+   "id": "c32",
    "source": "🧪 planted test",
    "text": "The TrailMaster X4 sleeps six.",
    "products": [
@@ -345,7 +365,7 @@
    "also": []
   },
   {
-   "id": "c31",
+   "id": "c33",
    "source": "🧪 planted test",
    "text": "Launch price: just $199 for the TrailMaster X4.",
    "products": [
@@ -359,7 +379,7 @@
   {
    "id": "m01",
    "source": "02 · store announcement",
-   "item": "Store announcement (AI voice, played in store)",
+   "item": "Store announcement (played in store)",
    "shown_with": "What listeners hear: Attention, campers! TrailMaster X4 launch weekend starts now. Pick up the TrailMaster X4 Tent for $250, the CozyNights Sleeping Bag for $100, the PowerBurner Camping Stove for $100, and the TrekReady Hiking Boots for $140. Ask our team about the launch bundle."
   },
   {

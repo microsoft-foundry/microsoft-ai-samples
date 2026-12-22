@@ -1,6 +1,6 @@
 {
   "model": "MAI-Transcribe-2.5",
-  "seconds": 1.7,
+  "seconds": 1.35,
   "clip": "normal - on call agent building.flac",
   "definition": {
     "enhancedMode": {

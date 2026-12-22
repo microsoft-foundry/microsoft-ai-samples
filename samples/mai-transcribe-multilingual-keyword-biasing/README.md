@@ -11,9 +11,9 @@ Get product names and jargon spelled your way in noisy, multilingual audio, then
 | [01-keywords-in-any-language.ipynb](./01-keywords-in-any-language.ipynb) | Can MAI Transcribe 2.5 spell your product names right, in whatever language your callers speak? | Run a baseline across formats and language settings, compare clean and verbatim transcripts, add keyword hints, and let the model detect Spanish |
 | [02-noise-benchmark.ipynb](./02-noise-benchmark.ipynb) | How much accuracy does MAI Transcribe 2.5 lose as background noise gets louder? | Mix one clip with four kinds of noise at fixed levels, score every transcript with WER and CER, and plot where accuracy falls off |
 
-Each notebook runs on its own. The clips in [`data/`](./data/) are deliberately hard contact-centre recordings: rain, room noise, a café, whispering and far-away speech, plus one in Spanish.
+Each notebook runs on its own. The clips in [`data/`](./data/) are deliberately hard contact-centre recordings: rain, room noise, a café, whispering and far-away speech, plus one in Spanish. One more, `product names - support call.mp3`, is a 13-second message made with MAI Voice that names made-up products, so notebook 01 can show keyword hints fixing spellings a model can't know.
 
-The benchmark scores against `data/reference/transcripts.json`, which you write yourself: notebook 02 shows how. Without it, the sweep still reports speed, but not accuracy.
+The benchmark scores against [`data/reference/transcripts.json`](./data/reference/transcripts.json), the words spoken in the clean clip. There's no script for that recording, so it's a corrected transcript; notebook 02 explains how it was made and how to write one for your own clips.
 
 ## How to run them
 

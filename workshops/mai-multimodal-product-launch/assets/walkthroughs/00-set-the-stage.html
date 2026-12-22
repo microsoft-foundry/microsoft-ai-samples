@@ -7430,7 +7430,7 @@ main {
     </script>
 <!-- End of mathjax configuration --><!-- Reveal Theme -->
 <link href="https://unpkg.com/reveal.js@4.0.2/dist/theme/simple.css" id="theme" rel="stylesheet"/>
-<meta name="walkthrough-source" content="6b837bb756d6115b">
+<meta name="walkthrough-source" content="dc98de8ea538c2de">
 <title>00 · One tent, one launch · walkthrough</title>
 <style>
 /* Copyright (c) Microsoft Corporation. Licensed under the MIT License. */
@@ -7601,9 +7601,14 @@ In three minutes you'll see the story, which model does which job, and how to fo
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Contoso Outdoors, a made-up retailer of camping and hiking gear, is changing how it works with AI, one job at a time.</p>
-<p>Marketing is relaunching the <strong>TrailMaster X4</strong> tent, and the website needs a refresh, including a home for <strong>TrailMate</strong>, the support chatbot customers will talk to.</p>
-<p>Here's the tent, straight from its product manual in the shared <a href="../../../../data/contoso-retail/README.md">Contoso Retail dataset</a> (<code>data/contoso-retail/manuals/trailmaster-x4-tent.md</code>):</p>
+<p>Contoso Outdoors is a fictitious retailer of camping and hiking gear. They are currently undergoing an AI transformation - exploring how AI can improve or reimagine various products and services - one job at a time. To kick things off, they identified two tasks:</p>
+<ul>
+<li>Marketing wants to relaunch their popular <strong>TrailMaster X4</strong> tent and need help building their launch kit.</li>
+<li>Engineering wants to refresh the website - adding a launch page for <strong>TrailMate</strong> and a support chatbot customers can talk to.</li>
+</ul>
+<p>Here's what the original Trailmaster X4 tent tent looks like:</p>
+<p><img alt="Trailmaster X4 Tent" src="../../../../data/contoso-retail/images/trailmaster-x4-tent/02.webp"/></p>
+<p>And here are the <a href="../../../../data/contoso-retail/manuals/trailmaster-x4-tent.md">Trailmaster X4 Tent details</a> from the Contoso Retail dataset:</p>
 <table>
 <thead>
 <tr>
@@ -7643,7 +7648,13 @@ In three minutes you'll see the story, which model does which job, and how to fo
 </tbody>
 </table>
 <blockquote>
-<p>🔎 <strong>Look closely:</strong> the manual says <em>"water-resistant construction to withstand light rain"</em> and, a few lines later, <em>"Waterproof: Yes"</em>. Which one goes in an ad? Promising more than the product does is called <strong>overclaiming</strong>, and it costs customers' trust. In this workshop we say <em>water-resistant, with a rainfly</em>, and nothing stronger.</p>
+<p>🔎 <strong>Look closely:</strong></p>
+<ul>
+<li>the manual says <em>"water-resistant construction to withstand light rain"</em> and,</li>
+<li>a few lines later it says, <em>"Waterproof: Yes"</em>.</li>
+</ul>
+<p>Which one goes in an ad? Promising more than the product does is called <strong>overclaiming</strong>, and it costs customers' trust.
+In this workshop we want to say <em>water-resistant, with a rainfly</em>, and nothing stronger.</p>
 </blockquote>
 </div>
 </div>
@@ -7825,10 +7836,10 @@ We don't take this table on trust. Each notebook runs both on the same job, and 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Last week, the web team sketched the new storefront on a napkin. Four screens, a chat bubble on every page, and three ways in: the website, an API and an MCP server for agents.</p>
-<p><img alt="A hand-drawn napkin sketch of the new Contoso Outdoors store: Home, All tents, Product, and Ask Contoso screens, with notes about filters, a photo gallery and three doors: web, REST and MCP." src="../napkin/inked.webp" width="420"/></p>
+<p><img alt="A hand-drawn napkin sketch of the new Contoso Outdoors store: Home, All tents, Product, and Ask Contoso screens, with notes about filters, a photo gallery and three doors: web, REST and MCP." src="../napkin/napkin-ui.jpeg" width="420"/></p>
 <p>Box ④, <strong>ASK CONTOSO</strong>, is where TrailMate will live. Notebook 04 gives it a place on the site, ready to connect to an agent later.</p>
 <blockquote>
-<p>👀 <strong>Look closely:</strong> can you read every word? <em>"filters price season"</em>, the ink blot by the chat bubble, the note in the corner. A model will have the same trouble. In notebook 04 we ask it to tell us what it <em>couldn't</em> read, instead of guessing.</p>
+<p>👀 <strong>Look closely:</strong> can you read every word? Do you understand the design elements and navigation? A model will have the same trouble. In notebook 04 we ask it to tell us what it <em>couldn't</em> read, instead of guessing.</p>
 </blockquote>
 </div>
 </div>

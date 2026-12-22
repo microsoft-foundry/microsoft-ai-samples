@@ -1,6 +1,6 @@
 {
   "model": "MAI-Transcribe-2.5",
-  "seconds": 1.3,
+  "seconds": 1.09,
   "clip": "Multilingual Speech Transcript - Spanish.mp3",
   "definition": {
     "enhancedMode": {

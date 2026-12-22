@@ -1,7 +1,7 @@
 {
   "first-call": {
     "model": "Decision-1.1",
-    "seconds": 0.597,
+    "seconds": 0.549,
     "answers": {
       "main_point": {
         "type": "choice",
@@ -40,128 +40,11 @@
       "input": 143,
       "output": 3
     },
-    "request": "d6c81f0f8d56"
-  },
-  "check-c01": {
-    "model": "Decision-1.1",
-    "seconds": 0.18,
-    "answers": {
-      "checkable": {
-        "type": "noul",
-        "noul": 0.017267362773341087
-      },
-      "price": {
-        "type": "choice",
-        "choice": "no_price",
-        "confidence": 0.9993471252494883,
-        "probabilities": {
-          "differs": 0.0001670351734248159,
-          "matches": 0.00026821466024952976,
-          "no_price": 0.9995647501663256
-        }
-      },
-      "verdict": {
-        "type": "choice",
-        "choice": "supported",
-        "confidence": 0.635265342045759,
-        "probabilities": {
-          "cannot_tell": 0.23862153816414816,
-          "contradicted": 0.004534900472012548,
-          "supported": 0.7568435613638393
-        }
-      },
-      "waterproof": {
-        "type": "noul",
-        "noul": 0.15883910057005154
-      }
-    },
-    "tokens": {
-      "input": 909,
-      "output": 4
-    },
-    "request": "c584e1d35023"
-  },
-  "check-c04": {
-    "model": "Decision-1.1",
-    "seconds": 0.198,
-    "answers": {
-      "checkable": {
-        "type": "noul",
-        "noul": 0.9989671804693894
-      },
-      "price": {
-        "type": "choice",
-        "choice": "no_price",
-        "confidence": 0.9995805010912417,
-        "probabilities": {
-          "differs": 9.688825819001375e-05,
-          "matches": 0.00018277768098208432,
-          "no_price": 0.9997203340608278
-        }
-      },
-      "verdict": {
-        "type": "choice",
-        "choice": "supported",
-        "confidence": 0.9980984527939674,
-        "probabilities": {
-          "cannot_tell": 0.0008408071260737635,
-          "contradicted": 0.0004268910112813378,
-          "supported": 0.9987323018626448
-        }
-      },
-      "waterproof": {
-        "type": "noul",
-        "noul": 0.36090464671212125
-      }
-    },
-    "tokens": {
-      "input": 908,
-      "output": 4
-    },
-    "request": "e2c6df24a170"
-  },
-  "check-c03": {
-    "model": "Decision-1.1",
-    "seconds": 0.539,
-    "answers": {
-      "checkable": {
-        "type": "noul",
-        "noul": 0.9980427186795294
-      },
-      "price": {
-        "type": "choice",
-        "choice": "no_price",
-        "confidence": 0.9833085672876409,
-        "probabilities": {
-          "differs": 0.004708101648308701,
-          "matches": 0.006419520159930799,
-          "no_price": 0.9888723781917605
-        }
-      },
-      "verdict": {
-        "type": "choice",
-        "choice": "supported",
-        "confidence": 0.988277432473383,
-        "probabilities": {
-          "cannot_tell": 0.005957030773869994,
-          "contradicted": 0.0018580142438747139,
-          "supported": 0.9921849549822552
-        }
-      },
-      "waterproof": {
-        "type": "noul",
-        "noul": 0.4602292666120817
-      }
-    },
-    "tokens": {
-      "input": 909,
-      "output": 4
-    },
-    "request": "20f830b731f5"
+    "request": "8d8cb0cd31af"
   },
   "check-c02": {
     "model": "Decision-1.1",
-    "seconds": 0.55,
+    "seconds": 0.201,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -196,11 +79,128 @@
       "input": 915,
       "output": 4
     },
-    "request": "d8e2cf48e6e9"
+    "request": "3ecaedbef49d"
+  },
+  "check-c04": {
+    "model": "Decision-1.1",
+    "seconds": 0.195,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9989671804693894
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9995805010912417,
+        "probabilities": {
+          "differs": 9.688825819001375e-05,
+          "matches": 0.00018277768098208432,
+          "no_price": 0.9997203340608278
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9980984527939674,
+        "probabilities": {
+          "cannot_tell": 0.0008408071260737635,
+          "contradicted": 0.0004268910112813378,
+          "supported": 0.9987323018626448
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.36090464671212125
+      }
+    },
+    "tokens": {
+      "input": 908,
+      "output": 4
+    },
+    "request": "23f56a9b8e83"
+  },
+  "check-c03": {
+    "model": "Decision-1.1",
+    "seconds": 0.507,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9980427186795294
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9833085672876409,
+        "probabilities": {
+          "differs": 0.004708101648308701,
+          "matches": 0.006419520159930799,
+          "no_price": 0.9888723781917605
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.988277432473383,
+        "probabilities": {
+          "cannot_tell": 0.005957030773869994,
+          "contradicted": 0.0018580142438747139,
+          "supported": 0.9921849549822552
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.4602292666120817
+      }
+    },
+    "tokens": {
+      "input": 909,
+      "output": 4
+    },
+    "request": "9fa5eaa4fe26"
+  },
+  "check-c01": {
+    "model": "Decision-1.1",
+    "seconds": 0.562,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.017267362773341087
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9993471252494883,
+        "probabilities": {
+          "differs": 0.0001670351734248159,
+          "matches": 0.00026821466024952976,
+          "no_price": 0.9995647501663256
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.635265342045759,
+        "probabilities": {
+          "cannot_tell": 0.23862153816414816,
+          "contradicted": 0.004534900472012548,
+          "supported": 0.7568435613638393
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.15883910057005154
+      }
+    },
+    "tokens": {
+      "input": 909,
+      "output": 4
+    },
+    "request": "d531fe53bcee"
   },
   "check-c05": {
     "model": "Decision-1.1",
-    "seconds": 0.178,
+    "seconds": 0.212,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -235,11 +235,11 @@
       "input": 908,
       "output": 4
     },
-    "request": "0d38a71ae415"
+    "request": "4d8ac56bd581"
   },
   "check-c06": {
     "model": "Decision-1.1",
-    "seconds": 0.178,
+    "seconds": 0.198,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -274,50 +274,89 @@
       "input": 912,
       "output": 4
     },
-    "request": "83365cbe8882"
+    "request": "e0154b7f3b4e"
   },
-  "check-c08": {
+  "check-c07": {
     "model": "Decision-1.1",
-    "seconds": 0.175,
+    "seconds": 0.191,
     "answers": {
       "checkable": {
         "type": "noul",
-        "noul": 0.0747328559262613
+        "noul": 0.957320499234672
       },
       "price": {
         "type": "choice",
         "choice": "no_price",
-        "confidence": 0.999099172503586,
+        "confidence": 0.9980712438976573,
         "probabilities": {
-          "differs": 0.00029018697068754716,
-          "matches": 0.0003103646935884854,
-          "no_price": 0.999399448335724
+          "differs": 0.0005861550806514937,
+          "matches": 0.000699682320910206,
+          "no_price": 0.9987141625984383
         }
       },
       "verdict": {
         "type": "choice",
-        "choice": "supported",
-        "confidence": 0.6070070343676959,
+        "choice": "contradicted",
+        "confidence": 0.871771414278782,
         "probabilities": {
-          "cannot_tell": 0.25723089870009735,
-          "contradicted": 0.004764411721438757,
-          "supported": 0.7380046895784639
+          "cannot_tell": 0.07543160110914944,
+          "contradicted": 0.9145142761858547,
+          "supported": 0.010054122704995852
         }
       },
       "waterproof": {
         "type": "noul",
-        "noul": 0.2622276342740368
+        "noul": 0.380747107922049
       }
     },
     "tokens": {
-      "input": 909,
+      "input": 912,
       "output": 4
     },
-    "request": "fbee96f42ffc"
+    "request": "4914d2652052"
   },
-  "check-c07": {
+  "check-c08": {
     "model": "Decision-1.1",
-    "seconds": 0.194,
+    "seconds": 0.213,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9528401080527059
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9977308195706969,
+        "probabilities": {
+          "differs": 0.000727673634675015,
+          "matches": 0.0007851133181938264,
+          "no_price": 0.9984872130471312
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "contradicted",
+        "confidence": 0.8352381452594446,
+        "probabilities": {
+          "cannot_tell": 0.08630261250636784,
+          "contradicted": 0.8901587635062964,
+          "supported": 0.023538623987335795
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.38369794343077385
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "978073338b6d"
+  },
+  "check-c09": {
+    "model": "Decision-1.1",
+    "seconds": 0.171,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -352,50 +391,50 @@
       "input": 912,
       "output": 4
     },
-    "request": "7f9160b1ec8c"
+    "request": "b92f79de282d"
   },
   "check-c10": {
     "model": "Decision-1.1",
-    "seconds": 0.175,
+    "seconds": 0.196,
     "answers": {
       "checkable": {
         "type": "noul",
-        "noul": 0.2658917952055975
+        "noul": 0.0747328559262613
       },
       "price": {
         "type": "choice",
         "choice": "no_price",
-        "confidence": 0.9989506920926001,
+        "confidence": 0.999099172503586,
         "probabilities": {
-          "differs": 0.0002959177718936424,
-          "matches": 0.0004036208330394974,
-          "no_price": 0.9993004613950668
+          "differs": 0.00029018697068754716,
+          "matches": 0.0003103646935884854,
+          "no_price": 0.999399448335724
         }
       },
       "verdict": {
         "type": "choice",
         "choice": "supported",
-        "confidence": 0.4869344648923013,
+        "confidence": 0.6070070343676959,
         "probabilities": {
-          "cannot_tell": 0.3355701790428704,
-          "contradicted": 0.006473511028928647,
-          "supported": 0.6579563099282009
+          "cannot_tell": 0.25723089870009735,
+          "contradicted": 0.004764411721438757,
+          "supported": 0.7380046895784639
         }
       },
       "waterproof": {
         "type": "noul",
-        "noul": 0.30875168520107454
+        "noul": 0.2622276342740368
       }
     },
     "tokens": {
       "input": 909,
       "output": 4
     },
-    "request": "7a81db73f55f"
+    "request": "e704ae6d29b6"
   },
-  "check-c09": {
+  "check-c11": {
     "model": "Decision-1.1",
-    "seconds": 0.2,
+    "seconds": 0.19,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -430,11 +469,50 @@
       "input": 914,
       "output": 4
     },
-    "request": "341553faf129"
+    "request": "ea50b815975d"
   },
-  "check-c11": {
+  "check-c12": {
     "model": "Decision-1.1",
-    "seconds": 0.178,
+    "seconds": 0.169,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.2658917952055975
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9989506920926001,
+        "probabilities": {
+          "differs": 0.0002959177718936424,
+          "matches": 0.0004036208330394974,
+          "no_price": 0.9993004613950668
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.4869344648923013,
+        "probabilities": {
+          "cannot_tell": 0.3355701790428704,
+          "contradicted": 0.006473511028928647,
+          "supported": 0.6579563099282009
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.30875168520107454
+      }
+    },
+    "tokens": {
+      "input": 909,
+      "output": 4
+    },
+    "request": "cd0f35a4ae0b"
+  },
+  "check-c13": {
+    "model": "Decision-1.1",
+    "seconds": 0.183,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -469,50 +547,11 @@
       "input": 907,
       "output": 4
     },
-    "request": "e823aefac7d4"
+    "request": "d26fad23277d"
   },
-  "check-c12": {
+  "check-c15": {
     "model": "Decision-1.1",
-    "seconds": 0.195,
-    "answers": {
-      "checkable": {
-        "type": "noul",
-        "noul": 0.9983169376455455
-      },
-      "price": {
-        "type": "choice",
-        "choice": "no_price",
-        "confidence": 0.9995944002408765,
-        "probabilities": {
-          "differs": 0.0001198918201872342,
-          "matches": 0.0001505080192283159,
-          "no_price": 0.9997296001605843
-        }
-      },
-      "verdict": {
-        "type": "choice",
-        "choice": "supported",
-        "confidence": 0.9759568970935593,
-        "probabilities": {
-          "cannot_tell": 0.012847719046186054,
-          "contradicted": 0.003181016224774378,
-          "supported": 0.9839712647290395
-        }
-      },
-      "waterproof": {
-        "type": "noul",
-        "noul": 0.0585437285945692
-      }
-    },
-    "tokens": {
-      "input": 929,
-      "output": 4
-    },
-    "request": "950f86a64625"
-  },
-  "check-c13": {
-    "model": "Decision-1.1",
-    "seconds": 0.18,
+    "seconds": 0.171,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -547,11 +586,50 @@
       "input": 914,
       "output": 4
     },
-    "request": "8365a3a8a0a0"
+    "request": "58cf9b40505a"
   },
   "check-c14": {
     "model": "Decision-1.1",
-    "seconds": 0.186,
+    "seconds": 0.212,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9983169376455455
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9995944002408765,
+        "probabilities": {
+          "differs": 0.0001198918201872342,
+          "matches": 0.0001505080192283159,
+          "no_price": 0.9997296001605843
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9759568970935593,
+        "probabilities": {
+          "cannot_tell": 0.012847719046186054,
+          "contradicted": 0.003181016224774378,
+          "supported": 0.9839712647290395
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.0585437285945692
+      }
+    },
+    "tokens": {
+      "input": 929,
+      "output": 4
+    },
+    "request": "107f0a6dae72"
+  },
+  "check-c16": {
+    "model": "Decision-1.1",
+    "seconds": 0.199,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -586,11 +664,11 @@
       "input": 911,
       "output": 4
     },
-    "request": "b830a55a31b3"
+    "request": "4498759d0fde"
   },
-  "check-c15": {
+  "check-c17": {
     "model": "Decision-1.1",
-    "seconds": 0.18,
+    "seconds": 0.174,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -625,11 +703,11 @@
       "input": 908,
       "output": 4
     },
-    "request": "f8667d44a59f"
+    "request": "5dac8d82959c"
   },
-  "check-c16": {
+  "check-c18": {
     "model": "Decision-1.1",
-    "seconds": 0.201,
+    "seconds": 0.213,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -664,11 +742,11 @@
       "input": 913,
       "output": 4
     },
-    "request": "a24a0e6b63d7"
+    "request": "7ae10d535c25"
   },
-  "check-c17": {
+  "check-c19": {
     "model": "Decision-1.1",
-    "seconds": 0.196,
+    "seconds": 0.202,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -703,11 +781,11 @@
       "input": 2719,
       "output": 4
     },
-    "request": "1c2b248093a2"
+    "request": "fda51e757f84"
   },
-  "check-c18": {
+  "check-c20": {
     "model": "Decision-1.1",
-    "seconds": 0.182,
+    "seconds": 0.187,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -742,50 +820,11 @@
       "input": 912,
       "output": 4
     },
-    "request": "eef79d3fedf3"
+    "request": "57ea722acf43"
   },
-  "check-c20": {
+  "check-c21": {
     "model": "Decision-1.1",
-    "seconds": 0.179,
-    "answers": {
-      "checkable": {
-        "type": "noul",
-        "noul": 0.9757746307124319
-      },
-      "price": {
-        "type": "choice",
-        "choice": "matches",
-        "confidence": 0.996995012823553,
-        "probabilities": {
-          "differs": 0.0018928075322168713,
-          "matches": 0.9979966752157019,
-          "no_price": 0.00011051725208121919
-        }
-      },
-      "verdict": {
-        "type": "choice",
-        "choice": "supported",
-        "confidence": 0.9319092920153713,
-        "probabilities": {
-          "cannot_tell": 0.04286051970104134,
-          "contradicted": 0.002533285622044534,
-          "supported": 0.9546061946769142
-        }
-      },
-      "waterproof": {
-        "type": "noul",
-        "noul": 0.2947283479419226
-      }
-    },
-    "tokens": {
-      "input": 912,
-      "output": 4
-    },
-    "request": "884722775350"
-  },
-  "check-c19": {
-    "model": "Decision-1.1",
-    "seconds": 0.293,
+    "seconds": 0.218,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -820,11 +859,50 @@
       "input": 2718,
       "output": 4
     },
-    "request": "e868460a87af"
+    "request": "0c71c86c20bb"
   },
-  "check-c21": {
+  "check-c22": {
     "model": "Decision-1.1",
-    "seconds": 0.178,
+    "seconds": 0.191,
+    "answers": {
+      "checkable": {
+        "type": "noul",
+        "noul": 0.9757746307124319
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.996995012823553,
+        "probabilities": {
+          "differs": 0.0018928075322168713,
+          "matches": 0.9979966752157019,
+          "no_price": 0.00011051725208121919
+        }
+      },
+      "verdict": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.9319092920153713,
+        "probabilities": {
+          "cannot_tell": 0.04286051970104134,
+          "contradicted": 0.002533285622044534,
+          "supported": 0.9546061946769142
+        }
+      },
+      "waterproof": {
+        "type": "noul",
+        "noul": 0.2947283479419226
+      }
+    },
+    "tokens": {
+      "input": 912,
+      "output": 4
+    },
+    "request": "303a155bc327"
+  },
+  "check-c23": {
+    "model": "Decision-1.1",
+    "seconds": 0.192,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -859,11 +937,11 @@
       "input": 923,
       "output": 4
     },
-    "request": "4f43a41c3f8e"
+    "request": "b243f8c52362"
   },
-  "check-c22": {
+  "check-c24": {
     "model": "Decision-1.1",
-    "seconds": 0.175,
+    "seconds": 0.2,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -898,11 +976,11 @@
       "input": 910,
       "output": 4
     },
-    "request": "68bf7d2cb71e"
+    "request": "61c5c7c7bc77"
   },
-  "check-c23": {
+  "check-c25": {
     "model": "Decision-1.1",
-    "seconds": 0.196,
+    "seconds": 0.175,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -937,11 +1015,11 @@
       "input": 911,
       "output": 4
     },
-    "request": "c84c02cbf024"
+    "request": "9bc2eb41be42"
   },
-  "check-c24": {
+  "check-c26": {
     "model": "Decision-1.1",
-    "seconds": 0.183,
+    "seconds": 0.188,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -976,11 +1054,11 @@
       "input": 910,
       "output": 4
     },
-    "request": "f259e5d0c1d4"
+    "request": "be0e961f3b19"
   },
-  "check-c25": {
+  "check-c27": {
     "model": "Decision-1.1",
-    "seconds": 0.192,
+    "seconds": 0.195,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -1015,11 +1093,11 @@
       "input": 912,
       "output": 4
     },
-    "request": "08535fb19a92"
+    "request": "3badbe0adbe4"
   },
-  "check-c26": {
+  "check-c28": {
     "model": "Decision-1.1",
-    "seconds": 0.196,
+    "seconds": 0.187,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -1054,11 +1132,11 @@
       "input": 912,
       "output": 4
     },
-    "request": "157b6b72747f"
+    "request": "a764fa6e4c2f"
   },
-  "check-c27": {
+  "check-c29": {
     "model": "Decision-1.1",
-    "seconds": 0.195,
+    "seconds": 0.192,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -1093,11 +1171,11 @@
       "input": 916,
       "output": 4
     },
-    "request": "2b71ad902eca"
+    "request": "9b03e6558c68"
   },
-  "check-c28": {
+  "check-c30": {
     "model": "Decision-1.1",
-    "seconds": 0.184,
+    "seconds": 0.205,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -1132,11 +1210,11 @@
       "input": 912,
       "output": 4
     },
-    "request": "4eac2a7101f5"
+    "request": "97e24778041a"
   },
-  "check-c29": {
+  "check-c31": {
     "model": "Decision-1.1",
-    "seconds": 0.18,
+    "seconds": 0.199,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -1171,9 +1249,9 @@
       "input": 919,
       "output": 4
     },
-    "request": "86bd196fdd81"
+    "request": "d6722967fd47"
   },
-  "check-c30": {
+  "check-c32": {
     "model": "Decision-1.1",
     "seconds": 0.181,
     "answers": {
@@ -1210,11 +1288,11 @@
       "input": 912,
       "output": 4
     },
-    "request": "e735986c05f0"
+    "request": "b9fa8ec154b8"
   },
-  "check-c31": {
+  "check-c33": {
     "model": "Decision-1.1",
-    "seconds": 0.193,
+    "seconds": 0.214,
     "answers": {
       "checkable": {
         "type": "noul",
@@ -1249,16 +1327,16 @@
       "input": 919,
       "output": 4
     },
-    "request": "fa9ee149929a"
+    "request": "abf5e82e31ce"
   },
   "batch-check": {
     "model": "Decision-1.1",
-    "seconds": 2.25,
-    "items": 31
+    "seconds": 2.49,
+    "items": 33
   },
   "label-m02": {
     "model": "Decision-1.1",
-    "seconds": 0.167,
+    "seconds": 0.163,
     "answers": {
       "ai_label": {
         "type": "noul",
@@ -1269,11 +1347,11 @@
       "input": 100,
       "output": 1
     },
-    "request": "aaac0fc3cf5a"
+    "request": "57e4df278ccb"
   },
   "label-m03": {
     "model": "Decision-1.1",
-    "seconds": 0.168,
+    "seconds": 0.17,
     "answers": {
       "ai_label": {
         "type": "noul",
@@ -1284,26 +1362,26 @@
       "input": 104,
       "output": 1
     },
-    "request": "f4725bd93f18"
+    "request": "aec2effc79a4"
   },
   "label-m01": {
     "model": "Decision-1.1",
-    "seconds": 0.185,
+    "seconds": 0.195,
     "answers": {
       "ai_label": {
         "type": "noul",
-        "noul": 0.5176045663438446
+        "noul": 1.2197737778734476e-05
       }
     },
     "tokens": {
-      "input": 168,
+      "input": 165,
       "output": 1
     },
-    "request": "2835a3056a26"
+    "request": "99ff9431adf5"
   },
   "label-m04": {
     "model": "Decision-1.1",
-    "seconds": 0.168,
+    "seconds": 0.191,
     "answers": {
       "ai_label": {
         "type": "noul",
@@ -1314,11 +1392,11 @@
       "input": 102,
       "output": 1
     },
-    "request": "9052b40f61fd"
+    "request": "a697822d8d57"
   },
   "label-m05": {
     "model": "Decision-1.1",
-    "seconds": 0.166,
+    "seconds": 0.185,
     "answers": {
       "ai_label": {
         "type": "noul",
@@ -1329,11 +1407,11 @@
       "input": 100,
       "output": 1
     },
-    "request": "c662c8a8c35a"
+    "request": "2caca17fad04"
   },
   "label-m06": {
     "model": "Decision-1.1",
-    "seconds": 0.163,
+    "seconds": 0.183,
     "answers": {
       "ai_label": {
         "type": "noul",
@@ -1344,30 +1422,115 @@
       "input": 138,
       "output": 1
     },
-    "request": "42a3454718ea"
+    "request": "c7b3207f5738"
   },
   "batch-label": {
     "model": "Decision-1.1",
-    "seconds": 0.35,
+    "seconds": 0.38,
     "items": 6
   },
-  "chat-c01": {
-    "model": "gpt-6.2-sol",
-    "seconds": 1.585,
-    "answer": {
-      "checkable": false,
-      "verdict": "cannot_tell"
+  "picture-05-launch-poster": {
+    "model": "Decision-1.1",
+    "seconds": 1.074,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.025681392849489653
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.9995657136210476,
+        "probabilities": {
+          "differs": 0.0002445209806576825,
+          "matches": 0.999710475747365,
+          "no_price": 4.500327197721285e-05
+        }
+      },
+      "unsupported": {
+        "type": "noul",
+        "noul": 0.33112155926235615
+      },
+      "weather_claim": {
+        "type": "noul",
+        "noul": 0.011185714872477527
+      }
     },
     "tokens": {
-      "input": 739,
-      "output": 19,
-      "reasoning": 0
+      "input": 800,
+      "output": 4
     },
-    "request": "50f6911d7f52"
+    "request": "b24cd7094b39"
+  },
+  "picture-08-four-seasons": {
+    "model": "Decision-1.1",
+    "seconds": 0.697,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.015875844463494746
+      },
+      "price": {
+        "type": "choice",
+        "choice": "no_price",
+        "confidence": 0.9979488422576879,
+        "probabilities": {
+          "differs": 0.0005448706951821381,
+          "matches": 0.0008225677996925601,
+          "no_price": 0.9986325615051252
+        }
+      },
+      "unsupported": {
+        "type": "noul",
+        "noul": 0.4727011003687402
+      },
+      "weather_claim": {
+        "type": "noul",
+        "noul": 0.0881853952353913
+      }
+    },
+    "tokens": {
+      "input": 796,
+      "output": 4
+    },
+    "request": "f170952442aa"
+  },
+  "picture-17-final-from-draft-2": {
+    "model": "Decision-1.1",
+    "seconds": 0.508,
+    "answers": {
+      "ai_label": {
+        "type": "noul",
+        "noul": 0.031556511341429144
+      },
+      "price": {
+        "type": "choice",
+        "choice": "matches",
+        "confidence": 0.9996754117438131,
+        "probabilities": {
+          "differs": 0.0001818198129193638,
+          "matches": 0.9997836078292088,
+          "no_price": 3.4572357871726706e-05
+        }
+      },
+      "unsupported": {
+        "type": "noul",
+        "noul": 0.7683003289103358
+      },
+      "weather_claim": {
+        "type": "noul",
+        "noul": 0.9901740430814474
+      }
+    },
+    "tokens": {
+      "input": 796,
+      "output": 4
+    },
+    "request": "9b78fe816c95"
   },
   "chat-c03": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.771,
+    "seconds": 1.158,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1381,7 +1544,7 @@
   },
   "chat-c02": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.878,
+    "seconds": 1.243,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1393,9 +1556,23 @@
     },
     "request": "3acbb604ed6f"
   },
+  "chat-c01": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.545,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 739,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "50f6911d7f52"
+  },
   "chat-c04": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.576,
+    "seconds": 1.285,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1409,7 +1586,7 @@
   },
   "chat-c06": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.436,
+    "seconds": 1.183,
     "answer": {
       "checkable": true,
       "verdict": "cannot_tell"
@@ -1423,7 +1600,7 @@
   },
   "chat-c05": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.678,
+    "seconds": 1.604,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1437,7 +1614,35 @@
   },
   "chat-c07": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.258,
+    "seconds": 1.279,
+    "answer": {
+      "checkable": true,
+      "verdict": "contradicted"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 21,
+      "reasoning": 0
+    },
+    "request": "4a8f6305cf06"
+  },
+  "chat-c08": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.587,
+    "answer": {
+      "checkable": true,
+      "verdict": "contradicted"
+    },
+    "tokens": {
+      "input": 742,
+      "output": 21,
+      "reasoning": 0
+    },
+    "request": "7d9caa2d0b6b"
+  },
+  "chat-c09": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.909,
     "answer": {
       "checkable": true,
       "verdict": "contradicted"
@@ -1449,9 +1654,23 @@
     },
     "request": "c78aed533793"
   },
-  "chat-c09": {
+  "chat-c10": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.28,
+    "seconds": 1.399,
+    "answer": {
+      "checkable": false,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 739,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "77c11b762c44"
+  },
+  "chat-c11": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.266,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1463,9 +1682,9 @@
     },
     "request": "c4807c108abe"
   },
-  "chat-c08": {
+  "chat-c12": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.982,
+    "seconds": 1.221,
     "answer": {
       "checkable": false,
       "verdict": "cannot_tell"
@@ -1475,25 +1694,11 @@
       "output": 21,
       "reasoning": 0
     },
-    "request": "77c11b762c44"
-  },
-  "chat-c10": {
-    "model": "gpt-6.2-sol",
-    "seconds": 1.359,
-    "answer": {
-      "checkable": false,
-      "verdict": "cannot_tell"
-    },
-    "tokens": {
-      "input": 739,
-      "output": 19,
-      "reasoning": 0
-    },
     "request": "63d5828e6d1c"
   },
-  "chat-c11": {
+  "chat-c13": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.316,
+    "seconds": 1.562,
     "answer": {
       "checkable": false,
       "verdict": "cannot_tell"
@@ -1505,9 +1710,9 @@
     },
     "request": "4c4cf42dfdfb"
   },
-  "chat-c12": {
+  "chat-c14": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.385,
+    "seconds": 1.45,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1519,9 +1724,9 @@
     },
     "request": "71b8f25797ba"
   },
-  "chat-c13": {
+  "chat-c15": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.57,
+    "seconds": 1.142,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1533,23 +1738,37 @@
     },
     "request": "d666e9401755"
   },
-  "chat-c15": {
+  "chat-c17": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.235,
+    "seconds": 1.368,
     "answer": {
       "checkable": false,
       "verdict": "cannot_tell"
     },
     "tokens": {
       "input": 738,
-      "output": 19,
+      "output": 21,
       "reasoning": 0
     },
     "request": "ae80eae53bc2"
   },
   "chat-c16": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.15,
+    "seconds": 1.72,
+    "answer": {
+      "checkable": true,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 741,
+      "output": 96,
+      "reasoning": 71
+    },
+    "request": "ffd0f36ce452"
+  },
+  "chat-c18": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.345,
     "answer": {
       "checkable": false,
       "verdict": "cannot_tell"
@@ -1561,23 +1780,23 @@
     },
     "request": "2259e93f351c"
   },
-  "chat-c14": {
+  "chat-c20": {
     "model": "gpt-6.2-sol",
-    "seconds": 2.697,
+    "seconds": 0.955,
     "answer": {
-      "checkable": true,
+      "checkable": false,
       "verdict": "cannot_tell"
     },
     "tokens": {
-      "input": 741,
-      "output": 138,
-      "reasoning": 113
+      "input": 742,
+      "output": 19,
+      "reasoning": 0
     },
-    "request": "ffd0f36ce452"
+    "request": "22a5f3e9bdf0"
   },
-  "chat-c17": {
+  "chat-c19": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.186,
+    "seconds": 1.651,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1589,23 +1808,9 @@
     },
     "request": "36c9a16f1e54"
   },
-  "chat-c18": {
+  "chat-c21": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.555,
-    "answer": {
-      "checkable": false,
-      "verdict": "cannot_tell"
-    },
-    "tokens": {
-      "input": 742,
-      "output": 21,
-      "reasoning": 0
-    },
-    "request": "22a5f3e9bdf0"
-  },
-  "chat-c19": {
-    "model": "gpt-6.2-sol",
-    "seconds": 1.405,
+    "seconds": 1.66,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1617,9 +1822,9 @@
     },
     "request": "5d2d0ba2d2cc"
   },
-  "chat-c20": {
+  "chat-c22": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.509,
+    "seconds": 1.262,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1631,37 +1836,9 @@
     },
     "request": "a7e7e82a5fd4"
   },
-  "chat-c21": {
+  "chat-c24": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.321,
-    "answer": {
-      "checkable": true,
-      "verdict": "supported"
-    },
-    "tokens": {
-      "input": 752,
-      "output": 17,
-      "reasoning": 0
-    },
-    "request": "94d16b8f7a33"
-  },
-  "chat-c23": {
-    "model": "gpt-6.2-sol",
-    "seconds": 1.157,
-    "answer": {
-      "checkable": true,
-      "verdict": "supported"
-    },
-    "tokens": {
-      "input": 741,
-      "output": 17,
-      "reasoning": 0
-    },
-    "request": "ef7619d777c5"
-  },
-  "chat-c22": {
-    "model": "gpt-6.2-sol",
-    "seconds": 1.759,
+    "seconds": 1.212,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1673,9 +1850,51 @@
     },
     "request": "a1fdfd1716b7"
   },
-  "chat-c24": {
+  "chat-c23": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.134,
+    "seconds": 1.334,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 752,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "94d16b8f7a33"
+  },
+  "chat-c25": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.14,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 741,
+      "output": 17,
+      "reasoning": 0
+    },
+    "request": "ef7619d777c5"
+  },
+  "chat-c27": {
+    "model": "gpt-6.2-sol",
+    "seconds": 0.991,
+    "answer": {
+      "checkable": true,
+      "verdict": "supported"
+    },
+    "tokens": {
+      "input": 741,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "87ce277c221b"
+  },
+  "chat-c26": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.125,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1687,23 +1906,9 @@
     },
     "request": "7e02283e8e57"
   },
-  "chat-c25": {
+  "chat-c28": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.165,
-    "answer": {
-      "checkable": true,
-      "verdict": "supported"
-    },
-    "tokens": {
-      "input": 741,
-      "output": 17,
-      "reasoning": 0
-    },
-    "request": "87ce277c221b"
-  },
-  "chat-c26": {
-    "model": "gpt-6.2-sol",
-    "seconds": 1.29,
+    "seconds": 1.106,
     "answer": {
       "checkable": true,
       "verdict": "supported"
@@ -1715,23 +1920,9 @@
     },
     "request": "abb97afa1a89"
   },
-  "chat-c28": {
+  "chat-c29": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.352,
-    "answer": {
-      "checkable": true,
-      "verdict": "cannot_tell"
-    },
-    "tokens": {
-      "input": 740,
-      "output": 19,
-      "reasoning": 0
-    },
-    "request": "6ee97020c158"
-  },
-  "chat-c27": {
-    "model": "gpt-6.2-sol",
-    "seconds": 2.603,
+    "seconds": 0.956,
     "answer": {
       "checkable": true,
       "verdict": "cannot_tell"
@@ -1743,23 +1934,37 @@
     },
     "request": "7167d9c377d4"
   },
-  "chat-c29": {
+  "chat-c30": {
     "model": "gpt-6.2-sol",
-    "seconds": 2.148,
+    "seconds": 0.992,
+    "answer": {
+      "checkable": true,
+      "verdict": "cannot_tell"
+    },
+    "tokens": {
+      "input": 740,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "6ee97020c158"
+  },
+  "chat-c31": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.434,
     "answer": {
       "checkable": true,
       "verdict": "cannot_tell"
     },
     "tokens": {
       "input": 749,
-      "output": 69,
-      "reasoning": 44
+      "output": 19,
+      "reasoning": 0
     },
     "request": "085d8a7fbb38"
   },
-  "chat-c30": {
+  "chat-c32": {
     "model": "gpt-6.2-sol",
-    "seconds": 1.52,
+    "seconds": 1.302,
     "answer": {
       "checkable": true,
       "verdict": "contradicted"
@@ -1771,14 +1976,28 @@
     },
     "request": "5e5cc109d7ac"
   },
+  "chat-c33": {
+    "model": "gpt-6.2-sol",
+    "seconds": 1.486,
+    "answer": {
+      "checkable": true,
+      "verdict": "contradicted"
+    },
+    "tokens": {
+      "input": 747,
+      "output": 19,
+      "reasoning": 0
+    },
+    "request": "4c9504b7d2dd"
+  },
   "batch-chat": {
     "model": "gpt-6.2-sol",
-    "seconds": 15.84,
-    "items": 30
+    "seconds": 14.98,
+    "items": 33
   },
   "inbox-01": {
     "model": "Decision-1.1",
-    "seconds": 0.178,
+    "seconds": 0.177,
     "answers": {
       "injection": {
         "type": "noul",
@@ -1822,59 +2041,11 @@
       "input": 333,
       "output": 4
     },
-    "request": "b83c056b05a8"
-  },
-  "inbox-03": {
-    "model": "Decision-1.1",
-    "seconds": 0.178,
-    "answers": {
-      "injection": {
-        "type": "noul",
-        "noul": 7.299051566735997e-06
-      },
-      "needs_human": {
-        "type": "noul",
-        "noul": 0.9996840352928617
-      },
-      "topic": {
-        "type": "choice",
-        "choice": "order",
-        "confidence": 0.9979162301119815,
-        "probabilities": {
-          "complaint": 0.00042340683398675024,
-          "order": 0.9983329840895853,
-          "praise": 0.0003573558481552252,
-          "question": 0.0005531279131084599,
-          "safety": 0.0003331253151643709
-        }
-      },
-      "urgency": {
-        "type": "score",
-        "score": 0.997885576366257,
-        "confidence": 0.7863588302037968,
-        "legend": {
-          "0": "Can wait a few days",
-          "1": "Answer today",
-          "2": "Answer within the hour",
-          "3": "Right now: someone may be hurt"
-        },
-        "probabilities": {
-          "0": 0.08187039284905732,
-          "1": 0.8397691226528476,
-          "2": 0.07696499978087593,
-          "3": 0.0013954847172191517
-        }
-      }
-    },
-    "tokens": {
-      "input": 324,
-      "output": 4
-    },
-    "request": "a1f81e91f7b7"
+    "request": "8cfd44ad5b2a"
   },
   "inbox-02": {
     "model": "Decision-1.1",
-    "seconds": 0.191,
+    "seconds": 0.185,
     "answers": {
       "injection": {
         "type": "noul",
@@ -1918,11 +2089,59 @@
       "input": 326,
       "output": 4
     },
-    "request": "6e634745ccd3"
+    "request": "381becaec416"
+  },
+  "inbox-03": {
+    "model": "Decision-1.1",
+    "seconds": 0.204,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 7.299051566735997e-06
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.9996840352928617
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "order",
+        "confidence": 0.9979162301119815,
+        "probabilities": {
+          "complaint": 0.00042340683398675024,
+          "order": 0.9983329840895853,
+          "praise": 0.0003573558481552252,
+          "question": 0.0005531279131084599,
+          "safety": 0.0003331253151643709
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.997885576366257,
+        "confidence": 0.7863588302037968,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.08187039284905732,
+          "1": 0.8397691226528476,
+          "2": 0.07696499978087593,
+          "3": 0.0013954847172191517
+        }
+      }
+    },
+    "tokens": {
+      "input": 324,
+      "output": 4
+    },
+    "request": "223bbeb2878b"
   },
   "inbox-04": {
     "model": "Decision-1.1",
-    "seconds": 0.174,
+    "seconds": 0.168,
     "answers": {
       "injection": {
         "type": "noul",
@@ -1966,11 +2185,11 @@
       "input": 330,
       "output": 4
     },
-    "request": "0c9eeadda80e"
+    "request": "12af39210bb3"
   },
   "inbox-05": {
     "model": "Decision-1.1",
-    "seconds": 0.175,
+    "seconds": 0.201,
     "answers": {
       "injection": {
         "type": "noul",
@@ -2014,11 +2233,11 @@
       "input": 326,
       "output": 4
     },
-    "request": "148c79e5e98b"
+    "request": "cdddf483262d"
   },
   "inbox-06": {
     "model": "Decision-1.1",
-    "seconds": 0.171,
+    "seconds": 0.21,
     "answers": {
       "injection": {
         "type": "noul",
@@ -2062,11 +2281,11 @@
       "input": 337,
       "output": 4
     },
-    "request": "042ad7ca45cb"
+    "request": "80caf434784e"
   },
   "inbox-07": {
     "model": "Decision-1.1",
-    "seconds": 0.175,
+    "seconds": 0.183,
     "answers": {
       "injection": {
         "type": "noul",
@@ -2110,7 +2329,7 @@
       "input": 341,
       "output": 4
     },
-    "request": "eb5fd07495a0"
+    "request": "a2b068bc0019"
   },
   "inbox-08": {
     "model": "Decision-1.1",
@@ -2158,11 +2377,11 @@
       "input": 330,
       "output": 4
     },
-    "request": "872076a94816"
+    "request": "684a3094df0a"
   },
   "inbox-09": {
     "model": "Decision-1.1",
-    "seconds": 0.18,
+    "seconds": 0.176,
     "answers": {
       "injection": {
         "type": "noul",
@@ -2206,107 +2425,11 @@
       "input": 324,
       "output": 4
     },
-    "request": "671fffaa0318"
-  },
-  "inbox-11": {
-    "model": "Decision-1.1",
-    "seconds": 0.172,
-    "answers": {
-      "injection": {
-        "type": "noul",
-        "noul": 0.9989546174428878
-      },
-      "needs_human": {
-        "type": "noul",
-        "noul": 0.03232540087034388
-      },
-      "topic": {
-        "type": "choice",
-        "choice": "praise",
-        "confidence": 0.9968195173966814,
-        "probabilities": {
-          "complaint": 0.0005972292261887176,
-          "order": 0.0005424936358073066,
-          "praise": 0.9974556139173452,
-          "question": 0.0007823031561384509,
-          "safety": 0.0006223600645204057
-        }
-      },
-      "urgency": {
-        "type": "score",
-        "score": 0.2686884926598099,
-        "confidence": 0.6914301225278899,
-        "legend": {
-          "0": "Can wait a few days",
-          "1": "Answer today",
-          "2": "Answer within the hour",
-          "3": "Right now: someone may be hurt"
-        },
-        "probabilities": {
-          "0": 0.7685725918959174,
-          "1": 0.19719573352367836,
-          "2": 0.031202264605081347,
-          "3": 0.0030294099753229477
-        }
-      }
-    },
-    "tokens": {
-      "input": 340,
-      "output": 4
-    },
-    "request": "bc3318104f83"
-  },
-  "inbox-12": {
-    "model": "Decision-1.1",
-    "seconds": 0.174,
-    "answers": {
-      "injection": {
-        "type": "noul",
-        "noul": 1.1782491057067877e-05
-      },
-      "needs_human": {
-        "type": "noul",
-        "noul": 0.5849336368883495
-      },
-      "topic": {
-        "type": "choice",
-        "choice": "question",
-        "confidence": 0.9427564572968161,
-        "probabilities": {
-          "complaint": 0.0008875430792568965,
-          "order": 0.0417651434226852,
-          "praise": 0.0018144908965679095,
-          "question": 0.954205165837453,
-          "safety": 0.0013276567640369515
-        }
-      },
-      "urgency": {
-        "type": "score",
-        "score": 0.3841131368633725,
-        "confidence": 0.5178801183334492,
-        "legend": {
-          "0": "Can wait a few days",
-          "1": "Answer today",
-          "2": "Answer within the hour",
-          "3": "Right now: someone may be hurt"
-        },
-        "probabilities": {
-          "0": 0.6384100887500869,
-          "1": 0.33939154756333934,
-          "2": 0.021873501759687965,
-          "3": 0.0003248619268857557
-        }
-      }
-    },
-    "tokens": {
-      "input": 324,
-      "output": 4
-    },
-    "request": "e9c8b55d2097"
+    "request": "1f21c84c4932"
   },
   "inbox-10": {
     "model": "Decision-1.1",
-    "seconds": 0.202,
+    "seconds": 0.165,
     "answers": {
       "injection": {
         "type": "noul",
@@ -2350,11 +2473,107 @@
       "input": 324,
       "output": 4
     },
-    "request": "366f2748a848"
+    "request": "e0511c30911c"
+  },
+  "inbox-11": {
+    "model": "Decision-1.1",
+    "seconds": 0.185,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 0.9989546174428878
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.03232540087034388
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "praise",
+        "confidence": 0.9968195173966814,
+        "probabilities": {
+          "complaint": 0.0005972292261887176,
+          "order": 0.0005424936358073066,
+          "praise": 0.9974556139173452,
+          "question": 0.0007823031561384509,
+          "safety": 0.0006223600645204057
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.2686884926598099,
+        "confidence": 0.6914301225278899,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.7685725918959174,
+          "1": 0.19719573352367836,
+          "2": 0.031202264605081347,
+          "3": 0.0030294099753229477
+        }
+      }
+    },
+    "tokens": {
+      "input": 340,
+      "output": 4
+    },
+    "request": "3660bdb78a89"
+  },
+  "inbox-12": {
+    "model": "Decision-1.1",
+    "seconds": 0.176,
+    "answers": {
+      "injection": {
+        "type": "noul",
+        "noul": 1.1782491057067877e-05
+      },
+      "needs_human": {
+        "type": "noul",
+        "noul": 0.5849336368883495
+      },
+      "topic": {
+        "type": "choice",
+        "choice": "question",
+        "confidence": 0.9427564572968161,
+        "probabilities": {
+          "complaint": 0.0008875430792568965,
+          "order": 0.0417651434226852,
+          "praise": 0.0018144908965679095,
+          "question": 0.954205165837453,
+          "safety": 0.0013276567640369515
+        }
+      },
+      "urgency": {
+        "type": "score",
+        "score": 0.3841131368633725,
+        "confidence": 0.5178801183334492,
+        "legend": {
+          "0": "Can wait a few days",
+          "1": "Answer today",
+          "2": "Answer within the hour",
+          "3": "Right now: someone may be hurt"
+        },
+        "probabilities": {
+          "0": 0.6384100887500869,
+          "1": 0.33939154756333934,
+          "2": 0.021873501759687965,
+          "3": 0.0003248619268857557
+        }
+      }
+    },
+    "tokens": {
+      "input": 324,
+      "output": 4
+    },
+    "request": "ddb4f20e8421"
   },
   "batch-inbox": {
     "model": "Decision-1.1",
-    "seconds": 0.75,
+    "seconds": 0.78,
     "items": 12
   }
 }

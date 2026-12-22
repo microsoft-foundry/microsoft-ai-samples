@@ -1,6 +1,6 @@
 {
   "model": "MAI-Transcribe-2.5",
-  "seconds": 1.47,
+  "seconds": 1.4,
   "clip": "filler words for verbatim.mp3",
   "definition": {
     "enhancedMode": {

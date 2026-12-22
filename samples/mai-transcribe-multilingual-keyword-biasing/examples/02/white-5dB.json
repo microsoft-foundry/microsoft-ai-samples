@@ -1,6 +1,6 @@
 {
   "model": "MAI-Transcribe-2.5",
-  "seconds": 1.33,
+  "seconds": 1.37,
   "clip": "white_5dB.wav",
   "definition": {
     "enhancedMode": {

@@ -1,6 +1,6 @@
 {
   "model": "MAI-Transcribe-2.5",
-  "seconds": 1.56,
+  "seconds": 1.46,
   "clip": "rain + specific content.mp3",
   "definition": {
     "enhancedMode": {
@@ -9,7 +9,14 @@
     },
     "locales": [
       "en-US"
-    ]
+    ],
+    "phraseList": {
+      "phrases": [
+        "Bethany",
+        "Microsoft Foundry",
+        "speech recognition"
+      ]
+    }
   },
   "reply": {
     "durationMilliseconds": 53940,

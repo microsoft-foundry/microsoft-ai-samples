@@ -1,6 +1,6 @@
 {
   "model": "MAI-Transcribe-2.5",
-  "seconds": 1.96,
+  "seconds": 1.6,
   "clip": "normal - on call agent building.wav",
   "definition": {
     "enhancedMode": {

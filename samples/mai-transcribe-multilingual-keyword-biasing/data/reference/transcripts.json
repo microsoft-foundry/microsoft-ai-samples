@@ -1,0 +1,6 @@
+{
+  "note": "Corrected transcript of the clean clip, verbatim style. No recording script exists, so this was built from MAI Transcribe's clean-audio transcript, cross-checked against other runs and Azure Speech's standard model, and corrected by hand.",
+  "transcripts": {
+    "normal - on call agent building.mp3": "Hello, I am building an on-call agent for DevOps, and the idea is to get engineers paged for in- when... Okay, hear me out. When engineers are paged for incidents, and they technically spend like 10, 15 minutes understanding the context, checking dashboards, logs, deploys, and related alerts before they can start diagnosing. What if you had an agent that automates that triage process and, yeah, does a blind, um, execution of something?"
+  }
+}

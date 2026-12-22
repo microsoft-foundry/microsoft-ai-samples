@@ -1,6 +1,6 @@
 {
   "model": "MAI-Transcribe-2.5",
-  "seconds": 1.9,
+  "seconds": 1.28,
   "clip": "rainy weather and on call agent.mp3",
   "definition": {
     "enhancedMode": {
