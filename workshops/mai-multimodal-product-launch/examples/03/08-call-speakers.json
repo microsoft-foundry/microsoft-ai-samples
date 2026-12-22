@@ -1,0 +1,56 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.07,
+  "clip": "10-support-call",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    },
+    "diarization": {
+      "enabled": true
+    }
+  },
+  "reply": {
+    "durationMilliseconds": 23210,
+    "combinedPhrases": [
+      {
+        "text": "Hi, can I use the Trailmaster X4 in winter? Good question. The Trailmaster X4 is designed for three-season use and may not be suitable for extreme winter conditions with heavy snow and freezing temperatures. Okay, and is there a warranty? Yes. The Trailmaster X4 comes with a two-year limited warranty against manufacturing defects."
+      }
+    ],
+    "phrases": [
+      {
+        "speaker": 0,
+        "offsetMilliseconds": 80,
+        "durationMilliseconds": 3820,
+        "text": "Hi, can I use the Trailmaster X4 in winter?",
+        "locale": "en",
+        "confidence": 0
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 4240,
+        "durationMilliseconds": 9720,
+        "text": "Good question. The Trailmaster X4 is designed for three-season use and may not be suitable for extreme winter conditions with heavy snow and freezing temperatures.",
+        "locale": "en",
+        "confidence": 0
+      },
+      {
+        "speaker": 0,
+        "offsetMilliseconds": 14360,
+        "durationMilliseconds": 2039,
+        "text": "Okay, and is there a warranty?",
+        "locale": "en",
+        "confidence": 0
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 16600,
+        "durationMilliseconds": 6259,
+        "text": "Yes. The Trailmaster X4 comes with a two-year limited warranty against manufacturing defects.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,1074 @@
+{
+ "durationMilliseconds": 95090,
+ "combinedPhrases": [
+  {
+   "text": "MAI Transcribe 2.5 is now in public preview. Microsoft describes it as its most accurate and fastest transcription model to date. It covers 65 languages, supports up to 10,000 bias keywords, and transcribes an hour of audio in under 6 seconds. The listed price is 10 cents per hour of audio. The model ranks first on Flurs with a 4.5% average word error rate across 64 languages. In complex meetings, its word diarization error rate is 66% lower than MAI Transcribe 2, helping put words with the right speaker. It is also twice as fast as that earlier model, according to the announcement. To try the public preview, look for MAI Transcribe 2.5 through Azure Speech in Microsoft Foundry, OpenRouter, or Vercel. For conversational AI, it can serve as the listening layer, paired with MAI voice models for speech in and out. Other described uses include meeting transcripts, call center analytics, and captions for uploaded videos and podcasts. Before relying on benchmark results alone, check performance on the kinds of audio you actually have. The announcement notes that clean benchmarks can miss noise, accents, and hallucinated words. Its Wild ASR result is based on a synthetic data set that tests those factors separately. The model is currently available in public preview."
+  }
+ ],
+ "phrases": [
+  {
+   "offsetMilliseconds": 0,
+   "durationMilliseconds": 95087,
+   "text": "MAI Transcribe 2.5 is now in public preview. Microsoft describes it as its most accurate and fastest transcription model to date. It covers 65 languages, supports up to 10,000 bias keywords, and transcribes an hour of audio in under 6 seconds. The listed price is 10 cents per hour of audio. The model ranks first on Flurs with a 4.5% average word error rate across 64 languages. In complex meetings, its word diarization error rate is 66% lower than MAI Transcribe 2, helping put words with the right speaker. It is also twice as fast as that earlier model, according to the announcement. To try the public preview, look for MAI Transcribe 2.5 through Azure Speech in Microsoft Foundry, OpenRouter, or Vercel. For conversational AI, it can serve as the listening layer, paired with MAI voice models for speech in and out. Other described uses include meeting transcripts, call center analytics, and captions for uploaded videos and podcasts. Before relying on benchmark results alone, check performance on the kinds of audio you actually have. The announcement notes that clean benchmarks can miss noise, accents, and hallucinated words. Its Wild ASR result is based on a synthetic data set that tests those factors separately. The model is currently available in public preview.",
+   "words": [
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 80,
+     "durationMilliseconds": 1079
+    },
+    {
+     "text": "Transcribe",
+     "offsetMilliseconds": 1160,
+     "durationMilliseconds": 760
+    },
+    {
+     "text": "2.5",
+     "offsetMilliseconds": 1920,
+     "durationMilliseconds": 740
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 2900,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "now",
+     "offsetMilliseconds": 3040,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 3240,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "public",
+     "offsetMilliseconds": 3360,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "preview.",
+     "offsetMilliseconds": 3680,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 4780,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "describes",
+     "offsetMilliseconds": 5320,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 5780,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "as",
+     "offsetMilliseconds": 5940,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "its",
+     "offsetMilliseconds": 6100,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "most",
+     "offsetMilliseconds": 6300,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "accurate",
+     "offsetMilliseconds": 6680,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 7200,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "fastest",
+     "offsetMilliseconds": 7360,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "transcription",
+     "offsetMilliseconds": 7820,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 8400,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 8700,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "date.",
+     "offsetMilliseconds": 8820,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "It",
+     "offsetMilliseconds": 9840,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "covers",
+     "offsetMilliseconds": 10000,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "65",
+     "offsetMilliseconds": 10480,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "languages,",
+     "offsetMilliseconds": 11020,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "supports",
+     "offsetMilliseconds": 11820,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "up",
+     "offsetMilliseconds": 12220,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 12360,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "10,000",
+     "offsetMilliseconds": 12520,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "bias",
+     "offsetMilliseconds": 13060,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "keywords,",
+     "offsetMilliseconds": 13460,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 14280,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "transcribes",
+     "offsetMilliseconds": 14420,
+     "durationMilliseconds": 679
+    },
+    {
+     "text": "an",
+     "offsetMilliseconds": 15100,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "hour",
+     "offsetMilliseconds": 15280,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "of",
+     "offsetMilliseconds": 15560,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "audio",
+     "offsetMilliseconds": 15660,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 16060,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "under",
+     "offsetMilliseconds": 16180,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "6",
+     "offsetMilliseconds": 16480,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "seconds.",
+     "offsetMilliseconds": 16680,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 17760,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "listed",
+     "offsetMilliseconds": 17860,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "price",
+     "offsetMilliseconds": 18200,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 18560,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "10",
+     "offsetMilliseconds": 18840,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "cents",
+     "offsetMilliseconds": 19040,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "per",
+     "offsetMilliseconds": 19360,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "hour",
+     "offsetMilliseconds": 19560,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "of",
+     "offsetMilliseconds": 19880,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "audio.",
+     "offsetMilliseconds": 20020,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 21640,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 21740,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "ranks",
+     "offsetMilliseconds": 22120,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "first",
+     "offsetMilliseconds": 22440,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "on",
+     "offsetMilliseconds": 22860,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "Flurs",
+     "offsetMilliseconds": 23080,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 23880,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 24080,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "4.5%",
+     "offsetMilliseconds": 24280,
+     "durationMilliseconds": 1219
+    },
+    {
+     "text": "average",
+     "offsetMilliseconds": 25502,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "word",
+     "offsetMilliseconds": 25942,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "error",
+     "offsetMilliseconds": 26282,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "rate",
+     "offsetMilliseconds": 26582,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "across",
+     "offsetMilliseconds": 27101,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "64",
+     "offsetMilliseconds": 27562,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "languages.",
+     "offsetMilliseconds": 28122,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "In",
+     "offsetMilliseconds": 29242,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "complex",
+     "offsetMilliseconds": 29382,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "meetings,",
+     "offsetMilliseconds": 29902,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "its",
+     "offsetMilliseconds": 30522,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "word",
+     "offsetMilliseconds": 30742,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "diarization",
+     "offsetMilliseconds": 31042,
+     "durationMilliseconds": 820
+    },
+    {
+     "text": "error",
+     "offsetMilliseconds": 31862,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "rate",
+     "offsetMilliseconds": 32162,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 32762,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "66%",
+     "offsetMilliseconds": 33082,
+     "durationMilliseconds": 1000
+    },
+    {
+     "text": "lower",
+     "offsetMilliseconds": 34082,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "than",
+     "offsetMilliseconds": 34482,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 34802,
+     "durationMilliseconds": 920
+    },
+    {
+     "text": "Transcribe",
+     "offsetMilliseconds": 35722,
+     "durationMilliseconds": 799
+    },
+    {
+     "text": "2,",
+     "offsetMilliseconds": 36522,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "helping",
+     "offsetMilliseconds": 37182,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "put",
+     "offsetMilliseconds": 37542,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "words",
+     "offsetMilliseconds": 37781,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 38202,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 38342,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "right",
+     "offsetMilliseconds": 38442,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "speaker.",
+     "offsetMilliseconds": 38662,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "It",
+     "offsetMilliseconds": 39662,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 39781,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "also",
+     "offsetMilliseconds": 39902,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "twice",
+     "offsetMilliseconds": 40182,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "as",
+     "offsetMilliseconds": 40562,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "fast",
+     "offsetMilliseconds": 40682,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "as",
+     "offsetMilliseconds": 41102,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 41242,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "earlier",
+     "offsetMilliseconds": 41462,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "model,",
+     "offsetMilliseconds": 41842,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "according",
+     "offsetMilliseconds": 42382,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 42762,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 42842,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "announcement.",
+     "offsetMilliseconds": 42962,
+     "durationMilliseconds": 579
+    },
+    {
+     "text": "To",
+     "offsetMilliseconds": 44742,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "try",
+     "offsetMilliseconds": 44842,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 45081,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "public",
+     "offsetMilliseconds": 45202,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "preview,",
+     "offsetMilliseconds": 45602,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "look",
+     "offsetMilliseconds": 46422,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 46622,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 46964,
+     "durationMilliseconds": 799
+    },
+    {
+     "text": "Transcribe",
+     "offsetMilliseconds": 47763,
+     "durationMilliseconds": 859
+    },
+    {
+     "text": "2.5",
+     "offsetMilliseconds": 49163,
+     "durationMilliseconds": 880
+    },
+    {
+     "text": "through",
+     "offsetMilliseconds": 50184,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "Azure",
+     "offsetMilliseconds": 50483,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "Speech",
+     "offsetMilliseconds": 50903,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 51623,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 51763,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "Foundry,",
+     "offsetMilliseconds": 52384,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "OpenRouter,",
+     "offsetMilliseconds": 53004,
+     "durationMilliseconds": 780
+    },
+    {
+     "text": "or",
+     "offsetMilliseconds": 53784,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "Vercel.",
+     "offsetMilliseconds": 53984,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "For",
+     "offsetMilliseconds": 55484,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "conversational",
+     "offsetMilliseconds": 55644,
+     "durationMilliseconds": 880
+    },
+    {
+     "text": "AI,",
+     "offsetMilliseconds": 56524,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 57264,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 57384,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "serve",
+     "offsetMilliseconds": 57524,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "as",
+     "offsetMilliseconds": 57844,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 57984,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "listening",
+     "offsetMilliseconds": 58084,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "layer,",
+     "offsetMilliseconds": 58544,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "paired",
+     "offsetMilliseconds": 59144,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 59504,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 59844,
+     "durationMilliseconds": 800
+    },
+    {
+     "text": "voice",
+     "offsetMilliseconds": 60644,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "models",
+     "offsetMilliseconds": 61024,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 61624,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "speech",
+     "offsetMilliseconds": 61784,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 62304,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 62484,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "out.",
+     "offsetMilliseconds": 62684,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "Other",
+     "offsetMilliseconds": 64244,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "described",
+     "offsetMilliseconds": 64464,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "uses",
+     "offsetMilliseconds": 64984,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "include",
+     "offsetMilliseconds": 65404,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "meeting",
+     "offsetMilliseconds": 65904,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "transcripts,",
+     "offsetMilliseconds": 66324,
+     "durationMilliseconds": 780
+    },
+    {
+     "text": "call",
+     "offsetMilliseconds": 67283,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "center",
+     "offsetMilliseconds": 67604,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "analytics,",
+     "offsetMilliseconds": 67923,
+     "durationMilliseconds": 660
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 68764,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "captions",
+     "offsetMilliseconds": 68904,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 69503,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "uploaded",
+     "offsetMilliseconds": 69726,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "videos",
+     "offsetMilliseconds": 70246,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 70766,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "podcasts.",
+     "offsetMilliseconds": 70886,
+     "durationMilliseconds": 920
+    },
+    {
+     "text": "Before",
+     "offsetMilliseconds": 73066,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "relying",
+     "offsetMilliseconds": 73446,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "on",
+     "offsetMilliseconds": 73946,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "benchmark",
+     "offsetMilliseconds": 74126,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "results",
+     "offsetMilliseconds": 74666,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "alone,",
+     "offsetMilliseconds": 75066,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "check",
+     "offsetMilliseconds": 75826,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "performance",
+     "offsetMilliseconds": 76106,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "on",
+     "offsetMilliseconds": 76826,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 76986,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "kinds",
+     "offsetMilliseconds": 77066,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "of",
+     "offsetMilliseconds": 77506,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "audio",
+     "offsetMilliseconds": 77626,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "you",
+     "offsetMilliseconds": 78106,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "actually",
+     "offsetMilliseconds": 78386,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "have.",
+     "offsetMilliseconds": 78906,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 80006,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "announcement",
+     "offsetMilliseconds": 80166,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "notes",
+     "offsetMilliseconds": 80626,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 80986,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "clean",
+     "offsetMilliseconds": 81206,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "benchmarks",
+     "offsetMilliseconds": 81586,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 82206,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "miss",
+     "offsetMilliseconds": 82446,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "noise,",
+     "offsetMilliseconds": 82726,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "accents,",
+     "offsetMilliseconds": 83426,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 84126,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "hallucinated",
+     "offsetMilliseconds": 84246,
+     "durationMilliseconds": 739
+    },
+    {
+     "text": "words.",
+     "offsetMilliseconds": 84986,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "Its",
+     "offsetMilliseconds": 86046,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "Wild",
+     "offsetMilliseconds": 86246,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "ASR",
+     "offsetMilliseconds": 86686,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "result",
+     "offsetMilliseconds": 87126,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 87726,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "based",
+     "offsetMilliseconds": 87866,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "on",
+     "offsetMilliseconds": 88186,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 88306,
+     "durationMilliseconds": 39
+    },
+    {
+     "text": "synthetic",
+     "offsetMilliseconds": 88346,
+     "durationMilliseconds": 579
+    },
+    {
+     "text": "data",
+     "offsetMilliseconds": 88926,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "set",
+     "offsetMilliseconds": 89206,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 89666,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "tests",
+     "offsetMilliseconds": 89826,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "those",
+     "offsetMilliseconds": 90226,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "factors",
+     "offsetMilliseconds": 90506,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "separately.",
+     "offsetMilliseconds": 91026,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 92226,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 92306,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 92626,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "currently",
+     "offsetMilliseconds": 92746,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "available",
+     "offsetMilliseconds": 93166,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 93786,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "public",
+     "offsetMilliseconds": 93946,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "preview.",
+     "offsetMilliseconds": 94286,
+     "durationMilliseconds": 480
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  }
+ ]
+}

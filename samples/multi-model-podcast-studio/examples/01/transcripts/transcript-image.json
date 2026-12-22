@@ -1,0 +1,740 @@
+{
+ "durationMilliseconds": 56270,
+ "combinedPhrases": [
+  {
+   "text": "Third card: MAI Image 2.7 Flash. Here the price line doesn't give a number. It says pricing is based on deployment type and tokens used. So we read the token count from each response and do the math once we have the current rate. The card also caps output at 4,194,304 pixels in total, which is 2048 by 2048. Language matters too. English is the primary language, and text rendering inside images is optimized for English. And look at the life cycle label. This one is a preview. Here's my favorite part. Under known limitations, the card says the provider has not supplied this information. When a card is silent, that's our cue to test it ourselves. So we keep the images simple, and we don't ask for any text in them."
+  }
+ ],
+ "phrases": [
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 80,
+   "durationMilliseconds": 11160,
+   "text": "Third card: MAI Image 2.7 Flash. Here the price line doesn't give a number. It says pricing is based on deployment type and tokens used.",
+   "words": [
+    {
+     "text": "Third",
+     "offsetMilliseconds": 80,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "card:",
+     "offsetMilliseconds": 340,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 1240,
+     "durationMilliseconds": 1180
+    },
+    {
+     "text": "Image",
+     "offsetMilliseconds": 2600,
+     "durationMilliseconds": 680
+    },
+    {
+     "text": "2.7",
+     "offsetMilliseconds": 3280,
+     "durationMilliseconds": 1000
+    },
+    {
+     "text": "Flash.",
+     "offsetMilliseconds": 4280,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "Here",
+     "offsetMilliseconds": 5660,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 5920,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "price",
+     "offsetMilliseconds": 6040,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "line",
+     "offsetMilliseconds": 6320,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "doesn't",
+     "offsetMilliseconds": 6560,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "give",
+     "offsetMilliseconds": 6820,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 6980,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "number.",
+     "offsetMilliseconds": 7060,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "It",
+     "offsetMilliseconds": 7920,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "says",
+     "offsetMilliseconds": 8060,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "pricing",
+     "offsetMilliseconds": 8340,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 8760,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "based",
+     "offsetMilliseconds": 8880,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "on",
+     "offsetMilliseconds": 9160,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "deployment",
+     "offsetMilliseconds": 9280,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "type",
+     "offsetMilliseconds": 9740,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 10140,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "tokens",
+     "offsetMilliseconds": 10280,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "used.",
+     "offsetMilliseconds": 10780,
+     "durationMilliseconds": 460
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 11920,
+   "durationMilliseconds": 5119,
+   "text": "So we read the token count from each response and do the math once we have the current rate.",
+   "words": [
+    {
+     "text": "So",
+     "offsetMilliseconds": 11920,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 12060,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "read",
+     "offsetMilliseconds": 12200,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 12400,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "token",
+     "offsetMilliseconds": 12540,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "count",
+     "offsetMilliseconds": 12920,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "from",
+     "offsetMilliseconds": 13240,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "each",
+     "offsetMilliseconds": 13460,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "response",
+     "offsetMilliseconds": 13680,
+     "durationMilliseconds": 679
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 14700,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "do",
+     "offsetMilliseconds": 14860,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 15020,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "math",
+     "offsetMilliseconds": 15120,
+     "durationMilliseconds": 459
+    },
+    {
+     "text": "once",
+     "offsetMilliseconds": 15580,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 15820,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "have",
+     "offsetMilliseconds": 15940,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 16220,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "current",
+     "offsetMilliseconds": 16340,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "rate.",
+     "offsetMilliseconds": 16700,
+     "durationMilliseconds": 339
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 17740,
+   "durationMilliseconds": 8809,
+   "text": "The card also caps output at 4,194,304 pixels in total, which is 2048 by 2048.",
+   "words": [
+    {
+     "text": "The",
+     "offsetMilliseconds": 17740,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "card",
+     "offsetMilliseconds": 17880,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "also",
+     "offsetMilliseconds": 18280,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "caps",
+     "offsetMilliseconds": 18600,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "output",
+     "offsetMilliseconds": 19000,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "at",
+     "offsetMilliseconds": 19580,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "4,194,304",
+     "offsetMilliseconds": 19849,
+     "durationMilliseconds": 2879
+    },
+    {
+     "text": "pixels",
+     "offsetMilliseconds": 22729,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 23229,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "total,",
+     "offsetMilliseconds": 23349,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "which",
+     "offsetMilliseconds": 23989,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 24189,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "2048",
+     "offsetMilliseconds": 24369,
+     "durationMilliseconds": 780
+    },
+    {
+     "text": "by",
+     "offsetMilliseconds": 25309,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "2048.",
+     "offsetMilliseconds": 25609,
+     "durationMilliseconds": 940
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 27209,
+   "durationMilliseconds": 7779,
+   "text": "Language matters too. English is the primary language, and text rendering inside images is optimized for English.",
+   "words": [
+    {
+     "text": "Language",
+     "offsetMilliseconds": 27209,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "matters",
+     "offsetMilliseconds": 27829,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "too.",
+     "offsetMilliseconds": 28289,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "English",
+     "offsetMilliseconds": 29189,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 29729,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 29929,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "primary",
+     "offsetMilliseconds": 30009,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "language,",
+     "offsetMilliseconds": 30629,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 31509,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "text",
+     "offsetMilliseconds": 31729,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "rendering",
+     "offsetMilliseconds": 32109,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "inside",
+     "offsetMilliseconds": 32549,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "images",
+     "offsetMilliseconds": 32929,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 33509,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "optimized",
+     "offsetMilliseconds": 33729,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 34349,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "English.",
+     "offsetMilliseconds": 34469,
+     "durationMilliseconds": 519
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 35689,
+   "durationMilliseconds": 3349,
+   "text": "And look at the life cycle label. This one is a preview.",
+   "words": [
+    {
+     "text": "And",
+     "offsetMilliseconds": 35689,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "look",
+     "offsetMilliseconds": 35849,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "at",
+     "offsetMilliseconds": 36009,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 36089,
+     "durationMilliseconds": 59
+    },
+    {
+     "text": "life",
+     "offsetMilliseconds": 36149,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "cycle",
+     "offsetMilliseconds": 36458,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "label.",
+     "offsetMilliseconds": 36798,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "This",
+     "offsetMilliseconds": 37758,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "one",
+     "offsetMilliseconds": 38018,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 38318,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 38498,
+     "durationMilliseconds": 39
+    },
+    {
+     "text": "preview.",
+     "offsetMilliseconds": 38538,
+     "durationMilliseconds": 500
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 39758,
+   "durationMilliseconds": 7840,
+   "text": "Here's my favorite part. Under known limitations, the card says the provider has not supplied this information.",
+   "words": [
+    {
+     "text": "Here's",
+     "offsetMilliseconds": 39758,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "my",
+     "offsetMilliseconds": 40018,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "favorite",
+     "offsetMilliseconds": 40178,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "part.",
+     "offsetMilliseconds": 40618,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "Under",
+     "offsetMilliseconds": 42938,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "known",
+     "offsetMilliseconds": 43198,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "limitations,",
+     "offsetMilliseconds": 43498,
+     "durationMilliseconds": 880
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 44798,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "card",
+     "offsetMilliseconds": 44878,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "says",
+     "offsetMilliseconds": 45198,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 45378,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "provider",
+     "offsetMilliseconds": 45458,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "has",
+     "offsetMilliseconds": 45838,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "not",
+     "offsetMilliseconds": 46038,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "supplied",
+     "offsetMilliseconds": 46358,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "this",
+     "offsetMilliseconds": 46798,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "information.",
+     "offsetMilliseconds": 46958,
+     "durationMilliseconds": 640
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 48318,
+   "durationMilliseconds": 7620,
+   "text": "When a card is silent, that's our cue to test it ourselves. So we keep the images simple, and we don't ask for any text in them.",
+   "words": [
+    {
+     "text": "When",
+     "offsetMilliseconds": 48318,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 48478,
+     "durationMilliseconds": 40
+    },
+    {
+     "text": "card",
+     "offsetMilliseconds": 48518,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 48818,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "silent,",
+     "offsetMilliseconds": 48918,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "that's",
+     "offsetMilliseconds": 49678,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "our",
+     "offsetMilliseconds": 49938,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "cue",
+     "offsetMilliseconds": 50078,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 50498,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "test",
+     "offsetMilliseconds": 50598,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 50938,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "ourselves.",
+     "offsetMilliseconds": 51038,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "So",
+     "offsetMilliseconds": 52218,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 52378,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "keep",
+     "offsetMilliseconds": 52498,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 52738,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "images",
+     "offsetMilliseconds": 52898,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "simple,",
+     "offsetMilliseconds": 53258,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 54018,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 54158,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "don't",
+     "offsetMilliseconds": 54258,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "ask",
+     "offsetMilliseconds": 54538,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 54858,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "any",
+     "offsetMilliseconds": 55018,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "text",
+     "offsetMilliseconds": 55198,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 55578,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "them.",
+     "offsetMilliseconds": 55718,
+     "durationMilliseconds": 220
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  }
+ ]
+}

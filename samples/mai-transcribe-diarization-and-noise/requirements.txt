@@ -1,5 +1,6 @@
-azure-ai-transcription
-azure-identity
+azure-identity>=1.19.0
+numpy
 pandas
 python-dotenv
+requests
 soundfile

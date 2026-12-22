@@ -1,0 +1,129 @@
+# Speaker notes for a 5-minute walkthrough of 06 · Ready for launch?
+# Build the deck:  .venv/bin/python .github/skills/notebook-walkthrough/scripts/build_deck.py assets/walkthroughs/06-ready-for-launch.yaml
+# Run the notebook in replay mode first, so the deck shows saved outputs.
+notebook: ../../06-ready-for-launch.ipynb
+title: "06 · Ready for launch?"
+minutes: 5
+skip: ["## 6.3", "## 6.12", "## 6.13", "## 6.14"]
+
+title_notes: |
+  It's the night before launch. We check every claim the launch kit makes, quickly,
+  and send only the doubtful ones to a person. Everything here is saved from a real run.
+
+closing_notes: |
+  Thanks for watching. Scan the code to get the workshop. Every notebook runs in replay mode, so you can
+  follow along without Azure. When you're done, the teardown script deletes what setup made.
+
+slides:
+  - cells: ["## 6.1"]
+    notes: |
+      Notebooks one to five made posters, audio, a storefront and a film. Legal wants a go or no-go on every word.
+      We use Microsoft Decision 1.1, a model built to judge, not to write.
+
+  - cells: ["## 6.2"]
+    notes: |
+      A chat model answers in words. A decision model takes some input, the state, and a few typed questions,
+      and answers each with a number. Yes or no, pick one, or a score.
+
+  - cells: ["06-when"]
+    notes: |
+      Use it to classify, check, route and guard. Not to write, and never as the only decision-maker.
+
+  - cells: ["## 6.4", {cell: "06-settings", show: output}, "### One call, to see its shape"]
+    notes: |
+      Setup reads the settings, and two helpers wrap the two models. Then one request, one question of each type.
+
+  - title: "6.4 One call, to see its shape"
+    cells: [{cell: "06-first-call", show: output}]
+    notes: |
+      The reply took 0.55 seconds, with 3 tokens out. Every answer is a number,
+      and code can compare a number with a threshold. It can't do that with a paragraph.
+
+  - cells: ["## 6.5"]
+    notes: |
+      First, plain code collects every sentence a customer will see or hear. We also plant three wrong claims.
+      If a check misses one, we can't trust it with real ones.
+
+  - cells: [{cell: "06-gather", show: output}, {cell: "06-gather-look", fragment: true}]
+    notes: |
+      Thirty-three sentences, three planted, and six pieces of media. The list only has what we gave it,
+      so keep gathering complete.
+
+  - cells: ["## 6.6"]
+    notes: |
+      Each sentence goes in with the product facts, and four questions in one request.
+      Note the label cannot tell: without it, doubtful cases are forced into a wrong yes or no.
+
+  - cells: [{cell: "06-truth", show: output}]
+    notes: |
+      Thirty-three checks in 2.5 seconds. Three of the four colors are contradicted: the manual only lists green.
+      The planted ones: sleeps six and $199, contradicted. Fully waterproof: supported, at 50 percent,
+      because the manual says water-resistant, and also "Waterproof: Yes". The check is only as good as its source.
+
+  - cells: ["## 6.7"]
+    notes: |
+      So brand rules become typed questions too: never say waterproof, use the catalog price, label AI content.
+      Code checks prices as well.
+
+  - cells: [{cell: "06-brand", reveal: output, max_lines: 7}]
+    notes: |
+      The brand rule catches waterproof at 99 percent. Model and code agree $199 is wrong.
+      The launch film and the store announcement have no AI label. Nobody planted those: they're real gaps.
+
+  - cells: ["### 6.7.1"]
+    notes: |
+      Those sentences are the words we asked the image model to draw. But a picture can show words nobody asked for.
+      So we send the ads themselves, as pictures, with the same rules.
+
+  - cells: [{cell: "06-pictures", show: output}]
+    notes: |
+      Three ads in 2.3 seconds. The final ad says weatherproof, at 99 percent: small print the image model
+      added on its own. Only reading the picture caught it.
+
+  - cells: ["## 6.8"]
+    notes: |
+      Plain code turns the answers into three queues: fix, a person checks, or ready.
+      Pick the threshold from the cost of a mistake.
+
+  - cells: [{cell: "06-route", show: output}]
+    notes: |
+      Nine to fix: three colors, the three planted claims, two missing AI labels, and the final ad. One for a person.
+      A person reads one doubtful line, not every line.
+
+  - cells: ["## 6.9"]
+    notes: |
+      Now the measurement. A chat model, gpt-6.2-sol, gets the same two questions, the same sentences, and the same facts.
+
+  - cells: [{cell: "06-compare", show: output}]
+    notes: |
+      A median of 0.20 seconds a check, against 1.28: seven times faster here, not fifty. Four output tokens
+      against twenty-one. They agree on 30 of 33. Where they differ, the chat model said cannot tell,
+      and on the planted waterproof line that's the better answer.
+
+  - cells: [{cell: "06-compare-look"}]
+    notes: |
+      Thirty-three checks is a demo, not a benchmark. Our pick: the decision model checks,
+      a chat model drafts fixes, and a person reads the doubtful lines.
+
+  - cells: ["## 6.10"]
+    notes: |
+      Launch-day messages for TrailMate, the store's chatbot, get four questions: topic, urgency,
+      does it need a person, and is it trying to give the chatbot orders.
+
+  - cells: [{cell: "06-inbox", show: output}]
+    notes: |
+      Twelve sorted in 0.78 seconds, 11 as expected. Safety goes first, and both injections are blocked.
+      The miss: a returns question went to a person, at 58 percent.
+
+  - cells: [{cell: "06-inbox-look"}]
+    notes: |
+      A screen lowers the risk, but doesn't remove it. So TrailMate shouldn't be able to issue refunds at all.
+
+  - cells: ["## 6.11", {cell: "06-go", show: output}]
+    notes: |
+      All three planted claims caught. The verdict: no-go until six things are fixed: three colors the manual
+      doesn't list, AI labels on the store announcement and the film, and the weatherproof ad. Plus one line for a person.
+
+  - cells: [{cell: "06-go-look"}]
+    notes: |
+      Code made that call, from rules you can read. The model judges the small things; people own the decision.

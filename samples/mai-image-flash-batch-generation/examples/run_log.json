@@ -1,0 +1,199 @@
+{
+  "03-00": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 15.3,
+    "size": "1024×1024"
+  },
+  "03-01": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 12.4,
+    "size": "1024×768"
+  },
+  "03-02": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 12.5,
+    "size": "768×1024"
+  },
+  "03-03": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.1,
+    "size": "1024×768"
+  },
+  "03-04": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.9,
+    "size": "1024×1024"
+  },
+  "03-05": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.1,
+    "size": "768×1024"
+  },
+  "03-06": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.2,
+    "size": "1024×1024"
+  },
+  "03-07": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.1,
+    "size": "1024×768"
+  },
+  "03-batch-total": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 106.8
+  },
+  "04-timing-00": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.0,
+    "size": "1024×1024"
+  },
+  "04-timing-01": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.0,
+    "size": "1024×1024"
+  },
+  "04-timing-02": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.0,
+    "size": "1024×1024"
+  },
+  "04-timing-03": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 15.0,
+    "size": "1024×1024"
+  },
+  "05-product-shot-flash": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 11.9,
+    "size": "1024×1024"
+  },
+  "05-product-shot-image": {
+    "model": "MAI-Image-2.7",
+    "seconds": 25.5,
+    "size": "1024×1024"
+  },
+  "05-fine-detail-flash": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.0,
+    "size": "1024×1024"
+  },
+  "05-fine-detail-image": {
+    "model": "MAI-Image-2.7",
+    "seconds": 28.7,
+    "size": "1024×1024"
+  },
+  "06-00": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 12.7,
+    "size": "1024×1024"
+  },
+  "06-02": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 12.8,
+    "size": "768×1024"
+  },
+  "06-03": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.1,
+    "size": "1024×768"
+  },
+  "06-01": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.3,
+    "size": "1024×768"
+  },
+  "06-05": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 12.7,
+    "size": "768×1024"
+  },
+  "06-04": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.0,
+    "size": "1024×1024"
+  },
+  "06-06": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.6,
+    "size": "1024×1024"
+  },
+  "06-07": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 12.8,
+    "size": "1024×768"
+  },
+  "06-batch-total": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 56.6,
+    "workers": 4
+  },
+  "07-03-minimal_studio": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 16.4,
+    "size": "1536×2048"
+  },
+  "07-04-luxury_wardrobe": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 18.3,
+    "size": "1536×2048"
+  },
+  "07-05-hotel_suite": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 19.3,
+    "size": "1536×2048"
+  },
+  "07-06-stone_townhouse": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 19.1,
+    "size": "1536×2048"
+  },
+  "07-02-fashion_boutique": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 19.0,
+    "size": "1536×2048"
+  },
+  "07-01-paris_apartment": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 19.3,
+    "size": "1536×2048"
+  },
+  "07-batch-total": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 81.8
+  },
+  "08-03-midnight_ops": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.2,
+    "size": "1024×1024"
+  },
+  "08-04-calm_minimal": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.5,
+    "size": "1024×1024"
+  },
+  "08-01-precision_lab": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.7,
+    "size": "1024×1024"
+  },
+  "08-05-analog_digital": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 13.6,
+    "size": "1024×1024"
+  },
+  "08-02-warm_startup": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 12.8,
+    "size": "1024×1024"
+  },
+  "08-06-quiet_luxury": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 14.5,
+    "size": "1024×1024"
+  },
+  "08-batch-total": {
+    "model": "MAI-Image-2.7-Flash",
+    "seconds": 59.5
+  }
+}

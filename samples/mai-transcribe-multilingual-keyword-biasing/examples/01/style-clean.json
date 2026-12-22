@@ -1,0 +1,34 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.44,
+  "clip": "filler words for verbatim.mp3",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5",
+      "modelOptions": {
+        "transcribeStyle": "clean"
+      }
+    },
+    "locales": [
+      "en-US"
+    ]
+  },
+  "reply": {
+    "durationMilliseconds": 44210,
+    "combinedPhrases": [
+      {
+        "text": "Hello, I am Bethany, and I wanted to share an idea about a DevOps on-call agent. See, this DevOps on-call agent is something I have been thinking about because we have so many on-call agents who work and need to figure out really, really, really quickly what the problem is and a way to fix the problem, to diagnose and fix, and there's always a gap between the diagnosing and the fixing."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 44210,
+        "text": "Hello, I am Bethany, and I wanted to share an idea about a DevOps on-call agent. See, this DevOps on-call agent is something I have been thinking about because we have so many on-call agents who work and need to figure out really, really, really quickly what the problem is and a way to fix the problem, to diagnose and fix, and there's always a gap between the diagnosing and the fixing.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

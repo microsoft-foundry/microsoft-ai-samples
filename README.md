@@ -2,13 +2,13 @@
 
 <p align="center">
   <a href="https://microsoft.ai/models/mai-image-2-7/"><img src="https://img.shields.io/badge/MAI_Image-2.7-F06B5C?style=flat-square" alt="MAI Image 2.7" /></a>&nbsp;&nbsp;
-  <a href="https://microsoft.ai/models/mai-voice-2/"><img src="https://img.shields.io/badge/MAI_Voice-2.1-5FA463?style=flat-square" alt="MAI Voice 2.1" /></a>&nbsp;&nbsp;
-  <a href="https://microsoft.ai/models/mai-transcribe-2/"><img src="https://img.shields.io/badge/MAI_Transcribe-2-9B7FD4?style=flat-square" alt="MAI Transcribe 2" /></a>&nbsp;&nbsp;
-  <a href="https://microsoft.ai/models/mai-realtime-1/"><img src="https://img.shields.io/badge/MAI_Realtime-1-3FB8AF?style=flat-square" alt="MAI Realtime 1" /></a>&nbsp;&nbsp;
+  <a href="https://microsoft.ai/models/mai-voice-2-1/"><img src="https://img.shields.io/badge/MAI_Voice-2.1-5FA463?style=flat-square" alt="MAI Voice 2.1" /></a>&nbsp;&nbsp;
+  <a href="https://microsoft.ai/news/mai-transcribe-2-5/"><img src="https://img.shields.io/badge/MAI_Transcribe-2.5-9B7FD4?style=flat-square" alt="MAI Transcribe 2.5" /></a>&nbsp;&nbsp;
   <a href="https://microsoft.ai/models/mai-code-2/"><img src="https://img.shields.io/badge/MAI_Code-2-72A7FF?style=flat-square" alt="MAI Code 2" /></a>&nbsp;&nbsp;
-  <a href="https://microsoft.ai/models/mai-cyber-2-flash/"><img src="https://img.shields.io/badge/MAI_Cyber-2_Flash-E8A0BF?style=flat-square" alt="MAI Cyber 2 Flash" /></a>&nbsp;&nbsp;
-  <a href="https://microsoft.ai/models/mai-thinking-1/"><img src="https://img.shields.io/badge/MAI_Thinking-1-F2B33D?style=flat-square" alt="MAI Thinking 1" /></a>
+  <a href="https://ai.azure.com/catalog/models/Microsoft-Decision-1.1"><img src="https://img.shields.io/badge/Microsoft_Decision-1.1-8C9BAB?style=flat-square" alt="Microsoft Decision 1.1" /></a>
 </p>
+
+<p align="center"><sub>Latest versions as of December 2026. Image, Voice, Transcribe and Decision run in <a href="https://ai.azure.com/catalog/models?publisher=microsoft">Microsoft Foundry</a>; Code in GitHub Copilot.</sub></p>
 
 ---
 
@@ -18,63 +18,118 @@ Code samples and reusable assets to help you build with **Microsoft AI (MAI) mod
 
 Explore practical developer scenarios through runnable code, notebooks, and hands-on workshops. Each sample calls a MAI model deployment to demonstrate model capabilities, with step-by-step setup instructions you can follow, learn from, and adapt for your own projects.
 
+<br/>
+
 ## Featured samples and workshops
 
 | Type | Name | What you'll build | MAI models |
 | --- | --- | --- | --- |
-| Sample | [Sketch to campaign](samples/mai-image-sketch-to-product/) | Product concepts, campaign scenes and branded social posts generated from sketches | MAI Image 2.7 Flash, MAI Image 2.7 |
-| Workshop | [Multimodal Product Launch](workshops/mai-multimodal-product-launch/) | A launch kit for a retail product: posters and ads, a radio spot, checked transcripts, and a new storefront | MAI-Image-2.6, MAI Voice 2.1, MAI Transcribe 2, MAI Code Flash |
-| Sample | [Text to speech with MAI-Voice](samples/mai-voice-text-to-speech/) | A podcast opening generated from a script, with voices, speaking styles and SSML | MAI Voice 2.1, MAI Voice 2.1 Flash |
-| Sample | [Speech to text with MAI-Transcribe](samples/mai-transcribe-speech-to-text/) | A podcast transcript with speaker diarization, word timestamps and keyword hints | MAI Transcribe 2 |
-| Sample | [Multi-model podcast studio](samples/multi-model-podcast-studio/) | Narrated, source-checked decks and podcasts generated from model release announcements | MAI Voice 2.1, MAI-Image-2.6, MAI-Image-2.6-Flash, MAI Transcribe 2 (+ Microsoft-Decision-1, GPT-6 Sol) |
-| Dataset | [Contoso Retail](data/contoso-retail/) | Shared product catalog (20 products, manuals, photos) for retail scenarios | — |
+| Sample | [Sketch to campaign](samples/mai-image-sketch-to-product/README.md) | Product concepts, campaign scenes and branded social posts generated from sketches | MAI Image 2.7 Flash, MAI Image 2.7 |
+| Workshop | [Multimodal Multi-model Product Launch](workshops/mai-multimodal-product-launch/README.md) | A launch kit for a retail product: posters and ads, a radio spot, checked transcripts, a new storefront, a captioned launch film and a go/no-go check of every claim | MAI Image 2.7, MAI Image 2.7 Flash, MAI Voice 2.1, MAI Transcribe 2.5, MAI Code 2 Flash (in GitHub Copilot), Microsoft Decision 1.1 (+ LTX 2.5 Fast video from fal) |
+| Sample | [Text to speech with MAI-Voice](samples/mai-voice-text-to-speech/README.md) | A podcast opening generated from a script, with voices, speaking styles and SSML | MAI Voice 2.1, MAI Voice 2.1 Flash |
+| Sample | [Speech to text with MAI-Transcribe](samples/mai-transcribe-speech-to-text/README.md) | A podcast transcript with speaker diarization, word timestamps and keyword hints | MAI Transcribe 2 |
+| Sample | [Multi-model podcast studio](samples/multi-model-podcast-studio/README.md) | Narrated, source-checked decks and podcasts generated from model release announcements | MAI Voice 2.1, MAI Image 2.7, MAI Image 2.7 Flash, MAI Transcribe 2 (+ Microsoft Decision 1.1, GPT-6 Sol) |
+| Dataset | [Contoso Retail](data/contoso-retail/README.md) | Shared product catalog (20 products, manuals, photos) for retail scenarios | — |
+| | | | |
 
 Find the rest of the catalog in [`samples/`](samples/), [`workshops/`](workshops/), and [`data/`](data/). More notebooks and workshops will be added as they become available.
 
+<br/>
+
 ## Repository structure
 
-Content is organized into three top-level locations:
+Content is organized into these top-level folders:
 
-```text
-.
-├── workshops/   # End-to-end workshops
-├── samples/     # Notebook samples
-└── data/        # Scenario-specific data
-```
-
-| Folder | What it contains | Status |
+| Folder | Contents | Count |
 | --- | --- | --- |
-| [`workshops/`](workshops/) | End-to-end, hands-on learning paths that take you from setup to a working solution, with guided exercises. Each workshop lives in its own subfolder with a README, `requirements.txt` and `infra/` for its Azure resources. | 1 workshop |
-| [`samples/`](samples/) | Self-contained Jupyter notebooks for exploring MAI models and focused, practical use cases. | 10 samples |
-| [`data/`](data/) | Sample datasets and input files used by specific scenarios. Data is grouped by scenario so workshops and notebooks can share it. | 1 dataset |
+| [`workshops/`](workshops/) | End-to-end, hands-on learning paths that take you from setup to a working solution, with guided exercises. Each workshop lives in its own subfolder with a README, `requirements.txt` and `infra/` for its Azure resources. | 1 |
+| [`samples/`](samples/) | Self-contained Jupyter notebooks for exploring MAI models using focused, practical use cases. | 10  |
+| [`data/`](data/) | Sample datasets and input files used by specific scenarios. Data is grouped by scenario so workshops and notebooks can share it. | 1 |
+| [`assets/`](assets/) | Holds images and other files used by repository documentation. | 1 |
+| | | |
 
-The [`assets/`](assets/) folder holds images and other files used by repository documentation. The [`.devcontainer/`](.devcontainer/) sets up Python, Node.js, the Azure CLI and the Azure Developer CLI, and installs every workshop's requirements into a shared `.venv`.
+<br/>
 
-## Access MAI models
+## Accessing MAI models
 
 **Use MAI in your coding workflow through GitHub Copilot, or integrate MAI into your application through Microsoft Foundry, Azure Speech, or OpenRouter.**
 
 | Developer goal | Where | How to access |
 | --- | --- | --- |
 | Code with MAI | [GitHub Copilot](https://docs.github.com/en/copilot/reference/ai-models/supported-models) | Select an available MAI coding model ([MAI Code 2](https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf) or [MAI Code 2 Flash](https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf)) in Copilot's model picker. Availability depends on your plan, Copilot surface, and organization policies. |
-| Build an app on Azure | [Microsoft Foundry](https://ai.azure.com/) / [Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) | Use your Azure subscription to set up a supported model or service, authenticate, and call its API. Start with the [reasoning](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking), [image](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image), or [voice](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) guide. |
+| Build an app on Azure | [Microsoft Foundry](https://ai.azure.com/) / [Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) | Use your Azure subscription to set up a supported model or service, authenticate, and call its API. Start with the [image](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image) or [voice](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) guide. |
 | Build an app through a unified third-party API | [OpenRouter](https://openrouter.ai/microsoft/) | Create an OpenRouter API key, choose a listed MAI model ID, and follow that model's API guide. |
 
 > Model availability, pricing, and data-handling terms vary by platform. **Copilot access does not provide an API key for your application**, and not every MAI model is available on every platform. Check the linked documentation for current models, regions, preview restrictions, and any additional access requirements.
 
+<br/>
+
 ## Getting started
 
-1. **Open the repo in GitHub Codespaces or a VS Code dev container** to get every tool preinstalled.
-2. **Choose a notebook in [`samples/`](samples/) or a workshop in [`workshops/`](workshops/)** that matches what you want to build.
-3. **Follow its README** to install prerequisites and dependencies.
-4. **Configure model access** using your own credentials and the environment variables documented by that sample.
-5. **Run, explore, and adapt** the code for your own project.
+The repository includes a [dev container](.devcontainer/) with everything the samples need: Python 3.12, Node.js, the Azure CLI, the Azure Developer CLI, FFmpeg, and the Jupyter, Python and GitHub Copilot extensions. It installs every sample's and workshop's packages into one shared `.venv`. This is the recommended way to start.
 
-Requirements, supported models, endpoint configuration, and environment variable names will be documented per sample. Access to a model deployment is required; any usage charges depend on your endpoint provider and account.
+### 1. Open the repository in a dev container
+
+**In the cloud, with GitHub Codespaces (recommended):**
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/microsoft-foundry/microsoft-ai-samples)
+
+1. Select the badge above, or on the repository page select **Code** → **Codespaces** → **Create codespace on main**.
+2. Wait for setup to finish. The first start takes a few minutes while it installs the tools and packages; you'll see `==> Versions` in the terminal when it's done.
+
+**On your own machine:** install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and the VS Code [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension. Clone this repository, open it in VS Code, and select **Reopen in Container** when prompted.
+
+### 2. Sign in to Azure
+
+The samples are **keyless**: they sign in with your Azure account, not API keys. In the terminal:
+
+```bash
+az login --use-device-code
+az account show --query name -o tsv      # check you're on the right subscription
+az account set --subscription "<name>"   # switch, if you need to
+```
+
+You'll need the **Foundry User** role on the Microsoft Foundry resource you use. Sign-in lasts for the session: if a cell later fails with a sign-in error, run `az login` again.
+
+### 3. Pick a starting point
+
+| If you want to… | Start here |
+| --- | --- |
+| Learn the MAI models end to end, with a story | The [Multimodal Multi-model Product Launch](workshops/mai-multimodal-product-launch/README.md) workshop. Set `DEMO_MODE=replay` to view outputs from a saved run, or `DEMO_MODE=live` to run it against live model deployments |
+| Try one model or feature | A sample in [`samples/`](samples/) |
+| Code with MAI | GitHub Copilot in VS Code: choose MAI Code 2 or MAI Code 2 Flash in the model picker (see [Accessing MAI models](#accessing-mai-models)) |
+
+### 4. Set up the models it uses
+
+Each sample's README lists the model deployments it needs.
+
+- **For the workshop:** change to the workshop folder, then run the setup script:
+
+  ```bash
+  cd workshops/mai-multimodal-product-launch
+  bash infra/setup.sh
+  ```
+
+  It creates the Foundry resource and deployments, and writes `.env` in that folder. Already have a Foundry resource? Point the script at it and nothing is created; see the [workshop's README](workshops/mai-multimodal-product-launch/README.md#run-it-live).
+- **For a sample:** deploy the models in the [Foundry portal](https://ai.azure.com), then copy `.env.example` to `.env` in the sample's folder and fill in your project endpoint and deployment names.
+
+`.env` holds only endpoints and deployment names, never keys, and Git ignores it.
+
+### 5. Run a notebook
+
+1. Open the notebook and select the **`.venv`** kernel (Python 3.12) if VS Code asks for one.
+2. Read the **Before you begin** section, then run the cells in order with **Shift + Enter**.
+3. Each notebook starts with a question, shows a run, and tells you what to look for. Change the prompts and try your own data.
+
+### 6. Clean up
+
+Model calls are billed to your Azure subscription. When you're done, delete the resources you created (the workshop has `bash infra/teardown.sh`), and **stop your codespace** from [github.com/codespaces](https://github.com/codespaces) so it doesn't use your Codespaces hours.
+
+Requirements, supported models, endpoint configuration, and environment variable names are documented per sample.
 
 ## Model access and credentials
 
-Samples connect to MAI model deployments through publicly available endpoints. You supply your own credentials through environment variables.
+Samples connect to MAI model deployments through publicly available endpoints, and sign in with Microsoft Entra ID through your `az login` session (`DefaultAzureCredential`). `.env` files hold only endpoints and deployment names.
 
 - Never put credentials directly in source code or notebooks.
 - Never commit secrets, local credential files, or notebook outputs containing sensitive information.

@@ -98,10 +98,74 @@ def block_units(n_title: int, n_sub: int, eyebrow: bool) -> float:
     return units + (SUB_GAP + SUB_LH * (n_sub - 1) if n_sub else 0)
 
 
+def svg_open(w: int, h: int, alt: str, extra_defs: str = "") -> list[str]:
+    return [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{alt}">',
+        f"  <title>{alt}</title>",
+        "  <defs>",
+        '    <filter id="grain" x="0" y="0" width="100%" height="100%">',
+        '      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>',
+        '      <feColorMatrix values="0 0 0 0 0.36  0 0 0 0 0.32  0 0 0 0 0.29  0 0 0 0.05 0"/>',
+        "    </filter>",
+        extra_defs,
+        "  </defs>",
+    ]
+
+
+def build_strip(spec: dict, spec_dir: Path) -> tuple[str, list[str]]:
+    """A short signpost banner (about 1600 x 240): one-line title, one-line subtitle, small art, accent rule."""
+    w, h = int(spec["width"]), int(spec["height"])
+    u = h / 240 * float(spec.get("scale", 1))
+    t = THEMES[spec.get("background", "light")]
+    art = load_art(spec.get("art"), spec_dir)
+    title = " ".join(spec["title"]) if isinstance(spec["title"], list) else spec["title"]
+    sub = spec.get("subtitle")
+    sub = " ".join(sub) if isinstance(sub, list) else sub
+    mx, radius, bar = 64 * u, 16 * u, 6 * u
+    art_size = 0.8 * h if art else 0
+    art_cx = w - mx - art_size / 2
+    col = (art_cx - art_size / 2 - 32 * u if art else w - mx) - mx
+    warnings = []
+    if text_width(title, 76 * u, "serif") > col:
+        warnings.append(f"title may overflow: {title!r}")
+    if sub and text_width(sub, 30 * u, "italic") > col:
+        warnings.append(f"subtitle may overflow: {sub!r}")
+    alt = escape(spec.get("alt") or title + (f": {sub}" if sub else ""), {'"': "&quot;"})
+    gradient = (f'    <linearGradient id="strip-rule" x1="0" x2="1"><stop offset="0" stop-color="{P["rose"]}"/>'
+                f'<stop offset="0.6" stop-color="{P["apricot"]}"/><stop offset="1" stop-color="{P["lilac"]}"/></linearGradient>\n'
+                f'    <clipPath id="strip-clip"><rect width="{w}" height="{h}" rx="{radius:g}"/></clipPath>')
+    parts = svg_open(w, h, alt, gradient)
+    parts.append(f'  <g clip-path="url(#strip-clip)">')
+    parts.append(f'    <rect width="{w}" height="{h}" fill="{t["bg"]}"/>')
+    if art:
+        viewbox, inner = art
+        parts.append(
+            f'    <svg x="{art_cx - art_size / 2:g}" y="{(h - bar - art_size) / 2:g}" width="{art_size:g}" height="{art_size:g}" '
+            f'viewBox="{viewbox}" preserveAspectRatio="xMidYMid meet">{inner}</svg>'
+        )
+    title_y = (100 if sub else 138) * u
+    parts.append(f'    <text x="{mx:g}" y="{title_y:g}" font-family="{SERIF}" font-size="{76 * u:g}" '
+                 f'letter-spacing="{-1 * u:g}" fill="{t["title"]}">{escape(title)}</text>')
+    if sub:
+        parts.append(f'    <text x="{mx:g}" y="{166 * u:g}" font-family="{SERIF}" font-style="italic" '
+                     f'font-size="{30 * u:g}" fill="{t["subtitle"]}">{escape(sub)}</text>')
+    parts.append(f'    <rect y="{h - bar:g}" width="{w}" height="{bar:g}" fill="url(#strip-rule)"/>')
+    if spec.get("grain", True):
+        parts.append(f'    <rect width="{w}" height="{h}" filter="url(#grain)"/>')
+    parts.append("  </g>")
+    if spec.get("frame", True):
+        parts.append(f'  <rect x="{u:g}" y="{u:g}" width="{w - 2 * u:g}" height="{h - 2 * u:g}" rx="{radius:g}" '
+                     f'fill="none" stroke="{t["frame"]}" stroke-opacity="{t["frame_opacity"]}" stroke-width="{2 * u:g}"/>')
+    parts.append("</svg>\n")
+    return "\n".join(parts), warnings
+
+
 def build(spec: dict, spec_dir: Path) -> tuple[str, list[str]]:
     w, h = int(spec["width"]), int(spec["height"])
     if w <= 0 or h <= 0:
         sys.exit("width and height must be positive integers")
+    if spec.get("layout", "strip" if w >= 4 * h else "poster") == "strip":
+        return build_strip(spec, spec_dir)
     theme = THEMES[spec.get("background", "light")]
     art = load_art(spec.get("art"), spec_dir)
     eyebrow, footer = spec.get("eyebrow"), spec.get("footer")

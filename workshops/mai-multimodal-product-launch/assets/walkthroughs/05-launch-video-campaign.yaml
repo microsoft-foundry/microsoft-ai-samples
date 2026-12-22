@@ -1,0 +1,98 @@
+# Speaker notes for a 5-minute walkthrough of 05 · Make the launch film.
+# Build the deck:  .venv/bin/python .github/skills/notebook-walkthrough/scripts/build_deck.py assets/walkthroughs/05-launch-video-campaign.yaml
+# Run the notebook in replay mode first, so the deck shows saved outputs.
+notebook: ../../05-launch-video-campaign.ipynb
+title: "05 · Make the launch film"
+minutes: 5
+skip: ["## 5.2", "## 5.11", "## 5.12"]
+
+title_notes: |
+  In this notebook we take the launch pictures we already made and turn them into a ten-second teaser,
+  with a voice and captions. No film crew. Everything you'll see is saved from a real run,
+  so nothing here is waiting on a model.
+
+closing_notes: |
+  Thanks for watching. Scan the code to get the workshop. Every notebook runs in replay mode, so you can
+  follow along without Azure. Next, in notebook six, we check everything the launch kit says before it goes out.
+
+slides:
+  - cells: ["## 5.1"]
+    notes: |
+      The social team asks for one more thing: a short teaser for launch day, with captions, because most people
+      watch with the sound off. Look at the table. Five steps, and each one uses the model that's best at that job.
+      That's the point of this notebook: no single model makes a film.
+
+  - cells: ["## 5.3"]
+    notes: |
+      One thing before we start. The video model comes from fal, not Microsoft. You call it through Foundry with
+      your Azure sign-in, but your picture and prompt go to fal, under fal's terms. Check that with your
+      customer before you use their data.
+
+  - cells: ["## 5.4", {cell: "57f76fec", show: output}]
+    notes: |
+      Setup is one cell for settings and one for helpers. The settings come from the .env file, so there are no
+      names or keys in the code. Each helper wraps one model and saves what it makes, which is how replay works.
+
+  - cells: ["## 5.5"]
+    notes: |
+      The teaser has two shots: the campsite at midday, then the tent at dusk. Both pictures already exist from
+      notebook one. For midday we use the edited one, with the new price on the sign.
+
+  - cells: [{cell: "c7f9c2c2", reveal: output}, {cell: "7c0a16c2", fragment: true}]
+    notes: |
+      Each shot is three things: the still, a camera prompt, and one line of narration.
+      Notice the prompts only ask for motion that's already implied: a rainfly in the breeze, a flickering lantern.
+      Video models are good at moving a scene, and bad at adding things that aren't there.
+
+  - cells: ["## 5.6"]
+    notes: |
+      Video takes time, so the API works like a queue. We send the still and the prompt, get a ticket back,
+      and check its status until it says completed. We ask for six seconds, the shortest it makes, and turn its
+      own sound off.
+
+  - cells: [{cell: "b15e2d99", reveal: output}, {cell: "1057a276", fragment: true}]
+    notes: |
+      About 55 seconds per clip. Press play, then scan the frames beside it and watch the product: is the rainfly still
+      orange, is the logo still there? Details drift in the last frames, and text goes first. That's why we
+      keep words out of the video and put them in captions.
+
+  - cells: ["## 5.7", {cell: "22ec6875", show: output}]
+    notes: |
+      Now the voice: Harper on MAI Voice 2.1, the same voice as the store announcement. Each line has to finish
+      before its five-second shot ends. Both fit. If one didn't, we'd shorten the words, not speed up the voice.
+
+  - cells: ["## 5.8"]
+    notes: |
+      Captions. We don't type them or time them by hand. We join the two lines into one track and send it to
+      MAI Transcribe 2.5 with word timestamps turned on, plus the product names as hints.
+
+  - cells: [{cell: "5c09bcad", reveal: output, max_lines: 12}, {cell: "2003bf46", fragment: true}]
+    notes: |
+      Every word comes back with its start time, so we group them into short lines and write an SRT file.
+      Look at the price: the voice said "two hundred fifty dollars", and the caption wrote 250 with a dollar sign.
+      Captions show what the model heard. Decide which you want, and check one by hand.
+
+  - cells: ["## 5.9"]
+    notes: |
+      The last step uses no model at all. FFmpeg trims and joins the clips, adds the voice, burns in the
+      captions, and puts the transparent price sticker from notebook one on the last shot.
+
+  - cells: [{cell: "ccf5a016", reveal: output, max_lines: 12}, {cell: "66b06877", fragment: true}]
+    notes: |
+      Here's the film. Ten seconds, under one megabyte. Watch for three things: captions in time with the voice,
+      the sticker sitting cleanly with no box around it, and each line ending before the cut.
+
+  - cells: ["## 5.10", {cell: "b3b40fa1", reveal: output}]
+    notes: |
+      Where did the time go? Video took about 112 of the 130 seconds. Voice and captions took a few seconds each.
+      So if you need to speed this up, video is the only step worth looking at.
+
+  - cells: [{cell: "ce4f2370"}]
+    notes: |
+      Here's the pattern to take away: each model does the part it's best at, a person checks between steps,
+      and plain code joins them up. You can swap the video model without touching anything else.
+
+  - cells: ["## 5.13"]
+    notes: |
+      That's the teaser: two clips, two voice lines, one transcription, and one FFmpeg command. Video is the
+      expensive part, so check its price before you scale up.

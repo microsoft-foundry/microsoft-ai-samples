@@ -1,8 +1,8 @@
-azure-ai-transcription
-azure-identity
+azure-identity>=1.19.0
 jiwer
 matplotlib
 numpy
 pandas
 python-dotenv
+requests
 soundfile
