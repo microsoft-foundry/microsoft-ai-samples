@@ -87,8 +87,8 @@ slides:
 
   - cells: [{cell: "06-route", show: output}]
     notes: |
-      Nine to fix: three colors, the three planted claims, two missing AI labels, and the final ad. One for a person.
-      A person reads one doubtful line, not every line.
+      Nine to fix: three colors, the three planted claims, two missing AI labels, and the final ad. Two for a person:
+      a doubtful line, and the four-seasons ad the model wasn't sure about. A person reads those, not every line.
 
   - cells: ["## 6.9"]
     notes: |
@@ -122,7 +122,7 @@ slides:
   - cells: ["## 6.11", {cell: "06-go", show: output}]
     notes: |
       All three planted claims caught. The verdict: no-go until six things are fixed: three colors the manual
-      doesn't list, AI labels on the store announcement and the film, and the weatherproof ad. Plus one line for a person.
+      doesn't list, AI labels on the store announcement and the film, and the weatherproof ad. Plus two for a person.
 
   - cells: [{cell: "06-go-look"}]
     notes: |

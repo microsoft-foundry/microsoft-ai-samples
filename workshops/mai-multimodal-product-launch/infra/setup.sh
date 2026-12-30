@@ -139,6 +139,7 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
     set_env MODEL_TRANSCRIBE_STREAMING "$STREAMING"
     echo "    ✅ Live captions (03, section 3.10) will use $STREAMING"
   else
+    set_env MODEL_TRANSCRIBE_STREAMING ""  # Clear a name left over from another resource
     echo "    ℹ️  No $STREAMING_MODEL deployment, so section 3.10 (live captions) will skip."
   fi
   VIDEO="$(az cognitiveservices account deployment list --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" \
@@ -147,6 +148,7 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
     set_env MODEL_VIDEO "$VIDEO"
     echo "    ✅ The launch film (05) will use $VIDEO"
   else
+    set_env MODEL_VIDEO ""
     echo "    ℹ️  No Fal-LTX-2.5-Fast deployment, so 05 (the launch film) can only replay. Deploy it in the Foundry portal to run it live."
   fi
   DECISION="$(az cognitiveservices account deployment list --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" \
@@ -155,6 +157,7 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
     set_env MODEL_DECISION "$DECISION"
     echo "    ✅ The launch check (06) will use $DECISION"
   else
+    set_env MODEL_DECISION ""
     echo "    ℹ️  No Microsoft-Decision-1.1 deployment, so 06 (ready for launch?) can only replay. Deploy it in the Foundry portal to run it live."
   fi
   CHAT="$(az cognitiveservices account deployment list --name "$ACCOUNT" --resource-group "$RESOURCE_GROUP" \
@@ -163,6 +166,7 @@ if [[ -n "${FOUNDRY_ACCOUNT_NAME:-}" ]]; then
     set_env MODEL_CHAT "$CHAT"
     echo "    ✅ The latency comparison in 06 will use $CHAT"
   else
+    set_env MODEL_CHAT ""  # Empty tells 06 to skip the comparison
     echo "    ℹ️  No ${MODEL_CHAT:-gpt-6.2-sol} deployment, so 06 skips its latency comparison. Set MODEL_CHAT to another chat deployment to add it."
   fi
   echo

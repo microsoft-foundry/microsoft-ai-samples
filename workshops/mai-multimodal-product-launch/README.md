@@ -158,12 +158,12 @@ Running this as an instructor-led workshop, or recording a short video? Each not
 **Present a deck:**
 
 1. You must be running in a devcontainer or virtual environment with Python enabled.
-1. **Serve this folder,** so the deck can load its banners and cards. From the repo root:
+1. **Serve the repository,** so the deck can load its banners, cards and the shared product pictures in `data/`. From the repo root:
 
    ```bash
-   python -m http.server 8000 -d workshops/mai-multimodal-product-launch
+   python -m http.server 8000
    ```
-1. **Open the deck** in Chrome or Edge, for example http://localhost:8000/assets/walkthroughs/05-launch-video-campaign.html. In Codespaces, open port 8000 from the **Ports** tab. The deck loads reveal.js from the web, so you need an internet connection.
+1. **Open the deck** in Chrome or Edge, for example http://localhost:8000/workshops/mai-multimodal-product-launch/assets/walkthroughs/05-launch-video-campaign.html. In Codespaces, open port 8000 from the **Ports** tab. The deck loads reveal.js from the web, so you need an internet connection.
 1. **Turn on speaker notes:** press **S** and allow the pop-up. The speaker view shows the current slide, the next one, your notes and a timer. Keep it on your screen, and share or record the slides window.
 1. **Present.** **→** or **Space** moves on. On code slides, the code shows first and its output appears on the next press. **F** goes full screen, **Esc** shows every slide, and **B** blanks the screen.
 

@@ -109,11 +109,14 @@ commit**, in a browser or with a headless one, and fix slides that shrink too fa
 
 ## 3. Present
 
+Serve the repository root, not just the notebook's folder: decks can link to shared files
+outside it, such as pictures in `data/`.
+
 ```bash
-python -m http.server 8000 -d <folder>
+python -m http.server 8000
 ```
 
-Open `http://localhost:8000/assets/walkthroughs/<name>.html` in Chrome or Edge. Press **S** for
+Open `http://localhost:8000/<folder>/assets/walkthroughs/<name>.html` in Chrome or Edge. Press **S** for
 the speaker view (current and next slide, notes, timer), **F** for full screen, **→** or **Space**
 to move on, **Esc** for the overview, **B** to blank the screen. Record only the slides window.
 
