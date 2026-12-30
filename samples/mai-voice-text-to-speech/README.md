@@ -52,7 +52,7 @@ saved outputs, embedded audio, credentials, or personal profile IDs.
 ## Learn more
 
 - [Official MAI voices guide](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices)
-- [MAI Voice 2.1 model page](https://microsoft.ai/models/mai-voice-2-1/)
+- [MAI Voice 2.1 model page](https://microsoft.ai/models/mai-voice-2/)
 - [Azure Speech regions](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/regions?tabs=tts)
 - [Speech pricing](https://azure.microsoft.com/en-us/pricing/details/speech/)
 - [Personal voice and access requirements](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/personal-voice-overview)

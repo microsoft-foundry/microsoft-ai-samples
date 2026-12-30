@@ -495,7 +495,7 @@ making their limits, operational dependencies, and consent obligations visible.
 
 [guide]: https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices
 [launch]: https://microsoft.ai/news/our-first-streaming-transcription-model/
-[product]: https://microsoft.ai/models/mai-voice-2-1/
+[product]: https://microsoft.ai/models/mai-voice-2/
 [card]: https://microsoft.ai/pdf/MAI-Voice-2.1-Model-Card-Memo.pdf
 [flashcard]: https://microsoft.ai/pdf/MAI-Voice-2.1-Flash-Model-Card-Memo.pdf
 [voice1]: https://microsoft.ai/news/two-new-in-house-models/

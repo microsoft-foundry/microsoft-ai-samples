@@ -40,7 +40,7 @@ A voice is a persona plus a model, such as `en-US-Ethan:MAI-Voice-2.1`. Each per
 ## References
 
 - [MAI voices in Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices): voices, styles, locales, SSML controls, and preview status.
-- [MAI-Voice-2.1 at Microsoft AI](https://microsoft.ai/models/mai-voice-2-1/): what the model is for and how it was built.
+- [MAI-Voice-2.1 at Microsoft AI](https://microsoft.ai/models/mai-voice-2/): what the model is for and how it was built.
 - [Introducing MAI-Voice-2](https://microsoft.ai/news/mai-voice-2/): the earlier release, with language and code-switching examples.
 - [Speech synthesis with the Speech SDK](https://learn.microsoft.com/azure/ai-services/speech-service/get-started-text-to-speech): SDK set-up, audio output, and result handling.
 - [Azure Speech SDK samples](https://github.com/Azure-Samples/cognitive-services-speech-sdk): more examples across languages.
