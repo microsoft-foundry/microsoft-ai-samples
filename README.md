@@ -46,7 +46,7 @@ Learn to build with Microsoft AI (MAI) models through runnable notebooks and a h
 
 ## Workshop
 
-| Workshop | What you'll build | Models |
+|  | What you'll build | Models |
 | --- | --- | --- |
 | [Multimodal Multi-model Product Launch](workshops/mai-multimodal-product-launch/README.md) | A launch kit for a camping tent: posters and ads, a radio spot, checked transcripts, a new storefront, a captioned 10-second launch film, and a go/no-go check of every claim | MAI Image 2.7 and Flash, MAI Voice 2.1 and Flash, MAI Transcribe 2.5 and 2 Streaming, MAI Code 2 Flash in GitHub Copilot, Microsoft Decision 1.1, plus LTX 2.5 Fast video from fal (a third-party model) |
 
@@ -95,39 +95,52 @@ Samples with ▶️ have a replay mode that lets you learn from pre-generated ou
 | You want to… | Where | How |
 | --- | --- | --- |
 | Code with MAI | [GitHub Copilot](https://docs.github.com/en/copilot/reference/ai-models/supported-models) | Choose [MAI Code 2 or MAI Code 2 Flash](https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf) in Copilot's model picker. Availability depends on your plan and your organization's policies |
-| Build an app on Azure | [Microsoft Foundry](https://ai.azure.com/) and [Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) | Deploy a model in your Azure subscription, sign in, and call its API. Start with the [image](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image) or [voice](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) guide. **This is what the samples here use** |
-| Build an app through a third-party API | [OpenRouter](https://openrouter.ai/microsoft/) | Create an OpenRouter API key, choose an MAI model, and follow that model's guide |
+| Build AI with Azure | [Microsoft Foundry](https://ai.azure.com/) and [Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) | Deploy the relevant AI models in your Azure subscription, sign in, and call their APIs. Start with the [image](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image) or [voice](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) guide. **This is what the samples here use** |
+| Build AI with 3rd Party | [OpenRouter](https://openrouter.ai/microsoft/) | Create an OpenRouter API key, choose an MAI model, and follow that model's guide |
 
-> Models, prices, regions and data-handling terms differ by platform, and not every model is on every platform. **Copilot access doesn't give you an API key for your own app.** Check each platform's documentation before you rely on it.
+> Models, prices, regions and data handling differ by platform and model capability. Not every model is available on every platform: check the platform's documentation for the latest pricing and API specifications.
 
 <br/>
 
 ## Getting started
 
-### 1. Open the repository in a dev container
+Four steps. Open each one when you get to it: you only need steps 1 and 2 to start learning.
 
-The repository has a [dev container](.devcontainer/) with everything the notebooks need: Python 3.12, Node.js, the Azure CLI, FFmpeg, and the Jupyter and GitHub Copilot extensions. It installs every package into one shared `.venv`.
+<details open>
+<summary><b>1️⃣ Dev environment</b> · recommended: open the repository in a dev container</summary>
+
+<br/>
+
+The [dev container](.devcontainer/) has everything the notebooks need: Python 3.12, Node.js, the Azure CLI, FFmpeg, and the Jupyter and GitHub Copilot extensions. It installs every package into one shared `.venv`.
 
 **In the cloud, with GitHub Codespaces (recommended):**
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/microsoft-foundry/microsoft-ai-samples)
 
 1. Select the badge above, or on the repository page select **Code** → **Codespaces** → **Create codespace on main**.
-2. Wait for setup to finish. The first start takes a few minutes; you'll see `==> Versions` in the terminal when it's done.
+2. Wait for setup to finish. You'll see `==> Versions` in the terminal when it's done.
 
 **On your own machine:** install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and the VS Code [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension. Clone this repository, open it in VS Code, and select **Reopen in Container** when asked.
 
-### 2. Read a notebook in replay mode
+</details>
 
-No Azure needed.
+<details>
+<summary><b>2️⃣ Replay</b> · walk through the notebooks without Azure</summary>
+
+<br/>
+
+Replay works in the workshop and in the samples marked ▶️ above. It needs no `.env` file, no sign-in and no Azure subscription.
 
 1. Open a notebook, for example the workshop's `00-set-the-stage.ipynb`.
 2. Select the **`.venv`** kernel (Python 3.12) if VS Code asks for one.
-3. Run the cells in order with **Shift + Enter**. Results marked **🔁 … (from examples/)** are saved from a real run.
+3. Run the cells in order with **Shift + Enter**. Results marked **🔁 … (from examples/)** come from a real, saved run.
 
-### 3. Run it live
+</details>
 
-When you want to call the models yourself:
+<details>
+<summary><b>3️⃣ Run live</b> · set up the infrastructure and <code>.env</code> first</summary>
+
+<br/>
 
 1. **Sign in to Azure.** The workshop and the replay-mode samples are **keyless**: they use your Azure sign-in, not API keys.
 
@@ -145,11 +158,21 @@ When you want to call the models yourself:
 
    `.env` holds endpoints and deployment names. Git ignores it.
 
-3. **Switch to live mode:** set `DEMO_MODE=live` in `.env`, or `DEMO_MODE = "live"` in the notebook's mode cell. Live results are saved in the notebook's `output/` folder, which Git ignores.
+3. **Switch to live mode.** Set `DEMO_MODE=live` in `.env` to switch every notebook in that folder, or set `DEMO_MODE = "live"` in one notebook's mode cell to switch just that notebook. **The notebook's mode cell always wins over `.env`**, so leave it as `None` if you want `.env` to decide. Live results are saved in the notebook's `output/` folder, which Git ignores.
 
-### 4. Clean up
+</details>
 
-Live model calls are billed to your Azure subscription. When you're done, delete the resources you created (the workshop has `bash infra/teardown.sh`; don't run it on a shared resource group), and **stop your codespace** at [github.com/codespaces](https://github.com/codespaces) so it doesn't use your Codespaces hours.
+<details>
+<summary><b>4️⃣ Clean up</b> · tear down the infrastructure to stop the costs</summary>
+
+<br/>
+
+Live model calls are billed to your Azure subscription. When you're done:
+
+- Delete the resources you created. The workshop has `bash infra/teardown.sh`; don't run it on a shared resource group.
+- **Stop your codespace** at [github.com/codespaces](https://github.com/codespaces), so it doesn't use your Codespaces hours.
+
+</details>
 
 <br/>
 
@@ -165,25 +188,17 @@ This repository contains **sample code and documentation only**. It doesn't incl
 
 ## Resources
 
-- More Foundry model samples: [model-releases](https://aka.ms/model-releases), where several of these samples first appeared
-- MAI models: [microsoft.ai/models](https://microsoft.ai/models/)
-- MAI in the Microsoft Ignite keynote: [watch the segment](https://www.youtube.com/watch?v=ZR4v1c4CClc&t=5697s)
-- MAI model release thread: [read the thread](https://x.com/MicrosoftAI/status/2122778863235178806)
+| Looking for… | Go to | What you'll find |
+| --- | --- | --- |
+| **MAI website** | [microsoft.ai](https://microsoft.ai/models/) | Every MAI model, with benchmarks |
+| **MAI on Foundry** | [Foundry catalog](https://ai.azure.com/catalog/models?publisher=microsoft) | Model cards, pricing, deployment |
+| **MAI samples** | [This repo](https://aka.ms/mai-samples) · [Model Releases](https://aka.ms/model-releases) | Notebooks and workshops |
+| **MAI at Ignite** | [Keynote](https://www.youtube.com/watch?v=ZR4v1c4CClc&t=5697s) · [Thread](https://x.com/MicrosoftAI/status/2122778863235178806) | The launch announcements |
+| **MAI docs** | [Overview](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai) · [Image](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image) · [Voice](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) · [Transcribe](https://learn.microsoft.com/azure/ai-services/speech-service/mai-transcribe) · [Decision](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision) | How-to guides on Learn |
 
-## Project status
+## Support, community and license
 
-Samples are updated as new MAI models are released. Open work is tracked in the repository's [issues](https://github.com/microsoft-foundry/microsoft-ai-samples/issues).
-
-## Maintainers
-
-Maintained by **Microsoft Developer Relations** in partnership with the **Microsoft AI (MAI) team**, and hosted in the [Microsoft Foundry GitHub organization](https://github.com/microsoft-foundry).
-
-## Support and community
-
-See [Support](SUPPORT.md) for help with the samples. Report security vulnerabilities privately using the instructions in [Security](SECURITY.md), not through public issues.
-
-This project has adopted the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
-
-## License
-
-The sample code and documentation in this repository are licensed under the [MIT License](LICENSE). The license does not grant access to MAI models or change the terms of your configured model endpoint.
+- **Get help:** see [Support](SUPPORT.md) for help with the samples.
+- **Report a security issue:** follow the private process in [Security](SECURITY.md), not public issues.
+- **Code of conduct:** this project follows the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
+- **License:** the code and documentation are under the [MIT License](LICENSE). It doesn't grant access to MAI models or change your model endpoint's terms.
