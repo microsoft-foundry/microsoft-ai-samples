@@ -1,0 +1,75 @@
+{
+  "defaults": {
+    "width": 1600,
+    "height": 240,
+    "background": "light"
+  },
+  "banners": [
+    {
+      "out": "samples/mai-image-compare-model-family/images/mai-image-family-walkthrough.svg",
+      "art": "image-formats",
+      "title": "Compare the model family",
+      "subtitle": "Which MAI image model fits each job?"
+    },
+    {
+      "out": "samples/mai-image-flash-batch-generation/images/mai-image-flash.svg",
+      "art": "image-formats",
+      "title": "Images at volume",
+      "subtitle": "Which MAI image model should we reach for at volume?"
+    },
+    {
+      "out": "samples/mai-image-generate-and-edit/images/mai-image.svg",
+      "art": "image-formats",
+      "title": "Generate and edit",
+      "subtitle": "How do you draw and edit pictures with a MAI image model?"
+    },
+    {
+      "out": "samples/mai-image-portraits-and-text/images/mai-image-portraits-and-text.svg",
+      "art": "image-formats",
+      "title": "Portraits and text",
+      "subtitle": "How well do MAI image models handle faces and words on pictures?"
+    },
+    {
+      "out": "samples/mai-transcribe-diarization-and-noise/images/mai-transcribe.svg",
+      "art": "speech-to-transcript",
+      "title": "Speakers and noise",
+      "subtitle": "Can MAI Transcribe tell speakers apart in noisy audio?"
+    },
+    {
+      "out": "samples/mai-transcribe-multilingual-keyword-biasing/images/mai-transcribe-keywords.svg",
+      "art": "speech-to-transcript",
+      "title": "Keywords in any language",
+      "subtitle": "Can MAI Transcribe get product names right in many languages?"
+    },
+    {
+      "out": "samples/mai-transcribe-multilingual-keyword-biasing/images/mai-transcribe-noise-benchmark.svg",
+      "art": "speech-to-transcript",
+      "title": "Noise benchmark",
+      "subtitle": "How fast and how accurate is it when the audio gets noisy?"
+    },
+    {
+      "out": "samples/mai-voice-expressive-multilingual-speech/images/01-direct-expressive-delivery.svg",
+      "art": "microphone",
+      "title": "Direct the delivery",
+      "subtitle": "How do you steer the style of a MAI voice?"
+    },
+    {
+      "out": "samples/mai-voice-expressive-multilingual-speech/images/02-test-multilingual-long-form.svg",
+      "art": "microphone",
+      "title": "Many languages, long form",
+      "subtitle": "Can one MAI voice narrate long scripts in many languages?"
+    },
+    {
+      "out": "samples/multi-model-podcast-studio/assets/01-primer-podcast-model-cards.svg",
+      "art": "open-book",
+      "title": "Read the model card",
+      "subtitle": "What do we check on a model card before we build with it?"
+    },
+    {
+      "out": "samples/multi-model-podcast-studio/assets/02-release-notes-radio.svg",
+      "art": "multimodal-samples",
+      "title": "Release notes radio",
+      "subtitle": "Can a release announcement become a narrated deck we'd trust?"
+    }
+  ]
+}

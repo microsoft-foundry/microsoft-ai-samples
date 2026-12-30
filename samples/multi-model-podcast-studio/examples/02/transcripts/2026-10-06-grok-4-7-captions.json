@@ -1,0 +1,1174 @@
+{
+ "durationMilliseconds": 105580,
+ "combinedPhrases": [
+  {
+   "text": "Grok 4.7 is now generally available in Microsoft Foundry models. The release gives developers and enterprises another model to consider for complex technical and knowledge-intensive applications. It is designed for advanced reasoning, long-horizon problem-solving, software engineering, and agentic workflows. Developers can deploy it and evaluate how it performs in their own scenarios. Grok 4.7 was developed for work that goes beyond a single chat exchange. Its training focuses on reasoning, software engineering, technical domains, productivity workflows, and agentic environments. The model is designed to plan and execute extended tasks, with training and evaluation spanning coding, hardware design, and computer-aided design generation. Those are the kinds of tasks worth testing against your needs. Developers can deploy Grok 4.7 in Microsoft Foundry through global standard or US Data Zone standard deployments. To connect it to an application or agent, they can use the familiar chat completions and responses APIs. The integration supports tool calling and streaming, while authentication can use Microsoft Entra ID or API keys. Developers can then evaluate the model in their own scenarios. Before adopting the model, evaluate it against your own scenarios and compare it with other foundation models in Foundry. Teams can also use Foundry tools for observability, evaluation, and responsible AI practices. The announcement says support for up to 500K context is planned from launch, so check its availability rather than assuming that capacity is already supported."
+  }
+ ],
+ "phrases": [
+  {
+   "offsetMilliseconds": 0,
+   "durationMilliseconds": 105575,
+   "text": "Grok 4.7 is now generally available in Microsoft Foundry models. The release gives developers and enterprises another model to consider for complex technical and knowledge-intensive applications. It is designed for advanced reasoning, long-horizon problem-solving, software engineering, and agentic workflows. Developers can deploy it and evaluate how it performs in their own scenarios. Grok 4.7 was developed for work that goes beyond a single chat exchange. Its training focuses on reasoning, software engineering, technical domains, productivity workflows, and agentic environments. The model is designed to plan and execute extended tasks, with training and evaluation spanning coding, hardware design, and computer-aided design generation. Those are the kinds of tasks worth testing against your needs. Developers can deploy Grok 4.7 in Microsoft Foundry through global standard or US Data Zone standard deployments. To connect it to an application or agent, they can use the familiar chat completions and responses APIs. The integration supports tool calling and streaming, while authentication can use Microsoft Entra ID or API keys. Developers can then evaluate the model in their own scenarios. Before adopting the model, evaluate it against your own scenarios and compare it with other foundation models in Foundry. Teams can also use Foundry tools for observability, evaluation, and responsible AI practices. The announcement says support for up to 500K context is planned from launch, so check its availability rather than assuming that capacity is already supported.",
+   "words": [
+    {
+     "text": "Grok",
+     "offsetMilliseconds": 80,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "4.7",
+     "offsetMilliseconds": 480,
+     "durationMilliseconds": 1000
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 1480,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "now",
+     "offsetMilliseconds": 1640,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "generally",
+     "offsetMilliseconds": 1860,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "available",
+     "offsetMilliseconds": 2400,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 2940,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 3060,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "Foundry",
+     "offsetMilliseconds": 3700,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "models.",
+     "offsetMilliseconds": 4120,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 4980,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "release",
+     "offsetMilliseconds": 5080,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "gives",
+     "offsetMilliseconds": 5500,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "developers",
+     "offsetMilliseconds": 5760,
+     "durationMilliseconds": 660
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 6420,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "enterprises",
+     "offsetMilliseconds": 6600,
+     "durationMilliseconds": 779
+    },
+    {
+     "text": "another",
+     "offsetMilliseconds": 7380,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 7800,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 8180,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "consider",
+     "offsetMilliseconds": 8260,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 8800,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "complex",
+     "offsetMilliseconds": 8980,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "technical",
+     "offsetMilliseconds": 9580,
+     "durationMilliseconds": 660
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 10360,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "knowledge-intensive",
+     "offsetMilliseconds": 10500,
+     "durationMilliseconds": 939
+    },
+    {
+     "text": "applications.",
+     "offsetMilliseconds": 11440,
+     "durationMilliseconds": 900
+    },
+    {
+     "text": "It",
+     "offsetMilliseconds": 12840,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 12980,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "designed",
+     "offsetMilliseconds": 13100,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 13620,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "advanced",
+     "offsetMilliseconds": 13840,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "reasoning,",
+     "offsetMilliseconds": 14340,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "long-horizon",
+     "offsetMilliseconds": 15200,
+     "durationMilliseconds": 839
+    },
+    {
+     "text": "problem-solving,",
+     "offsetMilliseconds": 16040,
+     "durationMilliseconds": 980
+    },
+    {
+     "text": "software",
+     "offsetMilliseconds": 17140,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "engineering,",
+     "offsetMilliseconds": 17640,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 18360,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "agentic",
+     "offsetMilliseconds": 18520,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "workflows.",
+     "offsetMilliseconds": 19040,
+     "durationMilliseconds": 679
+    },
+    {
+     "text": "Developers",
+     "offsetMilliseconds": 20180,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 20720,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "deploy",
+     "offsetMilliseconds": 20940,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 21400,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 21600,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "evaluate",
+     "offsetMilliseconds": 21720,
+     "durationMilliseconds": 660
+    },
+    {
+     "text": "how",
+     "offsetMilliseconds": 22380,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 22620,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "performs",
+     "offsetMilliseconds": 22735,
+     "durationMilliseconds": 699
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 23655,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "their",
+     "offsetMilliseconds": 23775,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "own",
+     "offsetMilliseconds": 23975,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "scenarios.",
+     "offsetMilliseconds": 24215,
+     "durationMilliseconds": 780
+    },
+    {
+     "text": "Grok",
+     "offsetMilliseconds": 26155,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "4.7",
+     "offsetMilliseconds": 26555,
+     "durationMilliseconds": 759
+    },
+    {
+     "text": "was",
+     "offsetMilliseconds": 27315,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "developed",
+     "offsetMilliseconds": 27495,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 27975,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "work",
+     "offsetMilliseconds": 28115,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 28455,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "goes",
+     "offsetMilliseconds": 28635,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "beyond",
+     "offsetMilliseconds": 28895,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 29375,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "single",
+     "offsetMilliseconds": 29495,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "chat",
+     "offsetMilliseconds": 29935,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "exchange.",
+     "offsetMilliseconds": 30255,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "Its",
+     "offsetMilliseconds": 31315,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "training",
+     "offsetMilliseconds": 31535,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "focuses",
+     "offsetMilliseconds": 31915,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "on",
+     "offsetMilliseconds": 32435,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "reasoning,",
+     "offsetMilliseconds": 32615,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "software",
+     "offsetMilliseconds": 33455,
+     "durationMilliseconds": 479
+    },
+    {
+     "text": "engineering,",
+     "offsetMilliseconds": 33935,
+     "durationMilliseconds": 600
+    },
+    {
+     "text": "technical",
+     "offsetMilliseconds": 34775,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "domains,",
+     "offsetMilliseconds": 35235,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "productivity",
+     "offsetMilliseconds": 36015,
+     "durationMilliseconds": 659
+    },
+    {
+     "text": "workflows,",
+     "offsetMilliseconds": 36675,
+     "durationMilliseconds": 700
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 37555,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "agentic",
+     "offsetMilliseconds": 37715,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "environments.",
+     "offsetMilliseconds": 38215,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 39575,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 39675,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 40075,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "designed",
+     "offsetMilliseconds": 40215,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 40655,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "plan",
+     "offsetMilliseconds": 40775,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 41295,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "execute",
+     "offsetMilliseconds": 41615,
+     "durationMilliseconds": 579
+    },
+    {
+     "text": "extended",
+     "offsetMilliseconds": 42195,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "tasks,",
+     "offsetMilliseconds": 42810,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 43590,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "training",
+     "offsetMilliseconds": 43850,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 44410,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "evaluation",
+     "offsetMilliseconds": 44590,
+     "durationMilliseconds": 880
+    },
+    {
+     "text": "spanning",
+     "offsetMilliseconds": 45470,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "coding,",
+     "offsetMilliseconds": 45910,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "hardware",
+     "offsetMilliseconds": 46570,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "design,",
+     "offsetMilliseconds": 47010,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 47690,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "computer-aided",
+     "offsetMilliseconds": 47870,
+     "durationMilliseconds": 839
+    },
+    {
+     "text": "design",
+     "offsetMilliseconds": 48710,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "generation.",
+     "offsetMilliseconds": 49210,
+     "durationMilliseconds": 660
+    },
+    {
+     "text": "Those",
+     "offsetMilliseconds": 50550,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "are",
+     "offsetMilliseconds": 50790,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 50890,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "kinds",
+     "offsetMilliseconds": 51010,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "of",
+     "offsetMilliseconds": 51310,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "tasks",
+     "offsetMilliseconds": 51430,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "worth",
+     "offsetMilliseconds": 51950,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "testing",
+     "offsetMilliseconds": 52310,
+     "durationMilliseconds": 580
+    },
+    {
+     "text": "against",
+     "offsetMilliseconds": 52890,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "your",
+     "offsetMilliseconds": 53330,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "needs.",
+     "offsetMilliseconds": 53610,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "Developers",
+     "offsetMilliseconds": 55270,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 55890,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "deploy",
+     "offsetMilliseconds": 56110,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "Grok",
+     "offsetMilliseconds": 56510,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "4.7",
+     "offsetMilliseconds": 56950,
+     "durationMilliseconds": 860
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 58010,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 58170,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "Foundry",
+     "offsetMilliseconds": 58770,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "through",
+     "offsetMilliseconds": 59430,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "global",
+     "offsetMilliseconds": 59710,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "standard",
+     "offsetMilliseconds": 60070,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "or",
+     "offsetMilliseconds": 60630,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "US",
+     "offsetMilliseconds": 60830,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "Data",
+     "offsetMilliseconds": 61190,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "Zone",
+     "offsetMilliseconds": 61510,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "standard",
+     "offsetMilliseconds": 61830,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "deployments.",
+     "offsetMilliseconds": 62250,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "To",
+     "offsetMilliseconds": 63565,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "connect",
+     "offsetMilliseconds": 63685,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 64065,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 64205,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "an",
+     "offsetMilliseconds": 64345,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "application",
+     "offsetMilliseconds": 64485,
+     "durationMilliseconds": 700
+    },
+    {
+     "text": "or",
+     "offsetMilliseconds": 65185,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "agent,",
+     "offsetMilliseconds": 65365,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "they",
+     "offsetMilliseconds": 66045,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 66185,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "use",
+     "offsetMilliseconds": 66365,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 66585,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "familiar",
+     "offsetMilliseconds": 66705,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "chat",
+     "offsetMilliseconds": 67245,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "completions",
+     "offsetMilliseconds": 67545,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 68145,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "responses",
+     "offsetMilliseconds": 68285,
+     "durationMilliseconds": 700
+    },
+    {
+     "text": "APIs.",
+     "offsetMilliseconds": 68985,
+     "durationMilliseconds": 659
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 70305,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "integration",
+     "offsetMilliseconds": 70465,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "supports",
+     "offsetMilliseconds": 71005,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "tool",
+     "offsetMilliseconds": 71485,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "calling",
+     "offsetMilliseconds": 71765,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 72145,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "streaming,",
+     "offsetMilliseconds": 72285,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "while",
+     "offsetMilliseconds": 73085,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "authentication",
+     "offsetMilliseconds": 73365,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 74085,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "use",
+     "offsetMilliseconds": 74225,
+     "durationMilliseconds": 180
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 74405,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "Entra",
+     "offsetMilliseconds": 75025,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "ID",
+     "offsetMilliseconds": 75385,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "or",
+     "offsetMilliseconds": 75785,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "API",
+     "offsetMilliseconds": 75985,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "keys.",
+     "offsetMilliseconds": 76505,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "Developers",
+     "offsetMilliseconds": 77545,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 78085,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "then",
+     "offsetMilliseconds": 78325,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "evaluate",
+     "offsetMilliseconds": 78545,
+     "durationMilliseconds": 579
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 79125,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 79205,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 79805,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "their",
+     "offsetMilliseconds": 79945,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "own",
+     "offsetMilliseconds": 80145,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "scenarios.",
+     "offsetMilliseconds": 80405,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "Before",
+     "offsetMilliseconds": 82325,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "adopting",
+     "offsetMilliseconds": 82705,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 83145,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "model,",
+     "offsetMilliseconds": 83225,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "evaluate",
+     "offsetMilliseconds": 83920,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 84560,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "against",
+     "offsetMilliseconds": 84700,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "your",
+     "offsetMilliseconds": 85060,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "own",
+     "offsetMilliseconds": 85220,
+     "durationMilliseconds": 199
+    },
+    {
+     "text": "scenarios",
+     "offsetMilliseconds": 85420,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 86240,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "compare",
+     "offsetMilliseconds": 86400,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 86800,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 86920,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "other",
+     "offsetMilliseconds": 87320,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "foundation",
+     "offsetMilliseconds": 87640,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "models",
+     "offsetMilliseconds": 88180,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 88540,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "Foundry.",
+     "offsetMilliseconds": 88660,
+     "durationMilliseconds": 479
+    },
+    {
+     "text": "Teams",
+     "offsetMilliseconds": 89860,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 90220,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "also",
+     "offsetMilliseconds": 90400,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "use",
+     "offsetMilliseconds": 90700,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "Foundry",
+     "offsetMilliseconds": 90940,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "tools",
+     "offsetMilliseconds": 91320,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 91660,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "observability,",
+     "offsetMilliseconds": 91820,
+     "durationMilliseconds": 840
+    },
+    {
+     "text": "evaluation,",
+     "offsetMilliseconds": 92820,
+     "durationMilliseconds": 799
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 93820,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "responsible",
+     "offsetMilliseconds": 94020,
+     "durationMilliseconds": 679
+    },
+    {
+     "text": "AI",
+     "offsetMilliseconds": 94700,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "practices.",
+     "offsetMilliseconds": 95020,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 96460,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "announcement",
+     "offsetMilliseconds": 96600,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "says",
+     "offsetMilliseconds": 97080,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "support",
+     "offsetMilliseconds": 97300,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 97720,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "up",
+     "offsetMilliseconds": 97900,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 98060,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "500K",
+     "offsetMilliseconds": 98300,
+     "durationMilliseconds": 719
+    },
+    {
+     "text": "context",
+     "offsetMilliseconds": 99020,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 99660,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "planned",
+     "offsetMilliseconds": 99800,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "from",
+     "offsetMilliseconds": 100160,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "launch,",
+     "offsetMilliseconds": 100320,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "so",
+     "offsetMilliseconds": 101020,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "check",
+     "offsetMilliseconds": 101220,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "its",
+     "offsetMilliseconds": 101540,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "availability",
+     "offsetMilliseconds": 101700,
+     "durationMilliseconds": 880
+    },
+    {
+     "text": "rather",
+     "offsetMilliseconds": 102580,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "than",
+     "offsetMilliseconds": 102860,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "assuming",
+     "offsetMilliseconds": 103040,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 103440,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "capacity",
+     "offsetMilliseconds": 103600,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 104200,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "already",
+     "offsetMilliseconds": 104320,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "supported.",
+     "offsetMilliseconds": 104680,
+     "durationMilliseconds": 540
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  }
+ ]
+}

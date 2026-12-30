@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-10-12",
+  "retrieved": "2026-12-18",
   "note": "Short quotations from the public model cards, kept so the episode can cite them. Read the live card for the current text.",
   "cards": {
     "voice": {
@@ -23,13 +23,13 @@
       }
     },
     "transcribe": {
-      "name": "MAI-Transcribe-2",
-      "url": "https://ai.azure.com/catalog/models/MAI-Transcribe-2",
+      "name": "MAI-Transcribe-2.5",
+      "url": "https://ai.azure.com/catalog/models/MAI-Transcribe-2.5",
       "excerpts": {
-        "t1": "Word-level timestamps: precise timing for every word, enabling alignment, search, and editing workflows.",
-        "t2": "Keyword biasing to handle domain specific terminology, abbreviations or disambiguating terms.",
+        "t1": "Word-level timestamps with precise timing for every word, enabling alignment, search, and editing workflows.",
+        "t2": "Keyword biasing supports up to 10,000 words to help recognize domain-specific terminology, abbreviations, and ambiguous terms.",
         "t3": "`clean` removes disfluencies for readable captions, notes, and published transcripts.",
-        "t4": "Early-bird pricing of $0.10 per hour of audio.",
+        "t4": "$0.10 per hour of audio.",
         "t5": "WAV, MP3, FLAC\nMax file size: 300 MB / 2 hours."
       },
       "excerpt_context": {
@@ -41,11 +41,11 @@
       }
     },
     "image": {
-      "name": "MAI-Image-2.6-Flash",
-      "url": "https://ai.azure.com/catalog/models/MAI-Image-2.6-Flash",
+      "name": "MAI-Image-2.7-Flash",
+      "url": "https://ai.azure.com/catalog/models/MAI-Image-2.7-Flash",
       "excerpts": {
         "i1": "Pricing is based on a number of factors, including deployment type and tokens used.",
-        "i2": "Maximum total pixel count: 2,359,296 (equivalent to 1536×1536).",
+        "i2": "Maximum total pixel count: 4,194,304 (equivalent to 2048 * 2048).",
         "i3": "English (primary). The model processes prompts in English. Text rendering within images is optimized for English.",
         "i4": "The provider has not supplied this information.",
         "i5": "Lifecycle Preview"

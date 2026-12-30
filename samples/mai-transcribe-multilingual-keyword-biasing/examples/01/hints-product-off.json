@@ -1,0 +1,31 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 0.87,
+  "clip": "product names - support call.mp3",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    },
+    "locales": [
+      "en-US"
+    ]
+  },
+  "reply": {
+    "durationMilliseconds": 12550,
+    "combinedPhrases": [
+      {
+        "text": "Hi, this is Priya from Zava Support. Your Trailmaster Pro boots ship today with the Glideknit insoles. If the AeroFlex laces feel tight, reply to ticket ZV4471 and we'll swap them."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 12550,
+        "text": "Hi, this is Priya from Zava Support. Your Trailmaster Pro boots ship today with the Glideknit insoles. If the AeroFlex laces feel tight, reply to ticket ZV4471 and we'll swap them.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

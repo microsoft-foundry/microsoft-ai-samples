@@ -1,0 +1,124 @@
+/* Copyright (c) Microsoft Corporation. Licensed under the MIT License. */
+/* MAI-inspired presenter theme: parchment, walnut, teal; large type that reads at 1080p. */
+:root {
+  --parchment: #FEF9ED; --bone: #F5F0E4; --linen: #CEC7BC; --walnut: #5D524B;
+  --cedar: #72675B; --teal: #2E4D4D; --rose: #8C5462; --apricot: #FBD3BE; --lilac: #666583;
+  --serif: "Source Serif 4", Lora, Georgia, serif;
+  --mono: "Red Hat Mono", Menlo, Consolas, monospace;
+}
+html, body, .reveal, .reveal-viewport { background: var(--parchment) !important; }
+.reveal { color: var(--walnut); font-family: var(--serif); font-size: 26px; }
+.reveal .slides { text-align: left; }
+.reveal .slides section { padding: 8px 28px; box-sizing: border-box; }
+
+/* Fixed slide header: the same gradient rule and title position on every slide */
+.reveal .wt-header { margin: 18px 0 20px; }
+.reveal .wt-rule {
+  height: 6px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--rose), var(--apricot) 50%, var(--lilac));
+}
+.reveal .wt-title {
+  font-family: var(--serif); font-size: 1.45em; font-weight: 600; color: var(--walnut);
+  margin-top: 16px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.reveal h1, .reveal h2, .reveal h3 {
+  font-family: var(--serif); color: var(--walnut); text-transform: none;
+  letter-spacing: 0; font-weight: 600; text-shadow: none; margin: 0.2em 0 0.4em;
+}
+.reveal h1 { font-size: 1.9em; }
+.reveal h2 { font-size: 1.45em; border-bottom: 3px solid var(--rose); padding-bottom: 0.15em; display: inline-block; }
+.reveal h3 { font-size: 1.1em; color: var(--cedar); }
+.reveal p, .reveal li { line-height: 1.4; }
+.reveal a { color: var(--rose); }
+.reveal strong { color: var(--teal); }
+.reveal blockquote {
+  width: auto; margin: 0.5em 0; padding: 0.4em 0.8em; font-style: normal;
+  background: var(--bone); border-left: 5px solid var(--apricot); box-shadow: none;
+}
+.reveal hr { border: 0; border-top: 2px solid var(--linen); }
+.reveal img { border: 0; box-shadow: none; background: none; margin: 0.2em 0; }
+.reveal table { font-size: 0.72em; border-collapse: collapse; margin: 0.4em 0; }
+.reveal table th { background: var(--bone); color: var(--walnut); }
+.reveal table th, .reveal table td { border: 1px solid var(--linen); padding: 0.25em 0.6em; text-align: left; }
+.reveal code { font-family: var(--mono); color: var(--teal); background: var(--bone); padding: 0 0.2em; border-radius: 3px; }
+
+/* Notebook cells */
+.reveal .jp-Cell, .reveal .jp-Notebook { background: transparent; }
+.reveal .jp-InputArea-editor, .reveal .highlight, .reveal div.input_area {
+  background: #FFFDF6 !important; border: 1px solid var(--linen) !important; border-left: 5px solid var(--teal) !important;
+  border-radius: 6px;
+}
+.reveal .highlight pre, .reveal .jp-InputArea pre {
+  font-family: var(--mono); font-size: 0.62em; line-height: 1.45; margin: 0; padding: 0.6em 0.8em;
+  box-shadow: none; width: 100%; max-height: none; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.reveal .jp-OutputArea-output pre, .reveal .output_area pre {
+  font-family: var(--mono); font-size: 0.6em; line-height: 1.4; color: var(--walnut);
+  background: var(--bone); border-radius: 6px; padding: 0.5em 0.8em; box-shadow: none; margin: 0.3em 0;
+}
+.reveal .jp-OutputArea-output { background: transparent; }
+.reveal video, .reveal audio { max-width: 100%; }
+.reveal .slide-number { background: transparent; color: var(--cedar); font-family: var(--mono); }
+.reveal .progress { color: var(--rose); }
+.reveal .controls { color: var(--rose); }
+
+/* Title and thank-you slides */
+.reveal .wt-cover, .reveal .wt-thanks {
+  height: 680px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+}
+.reveal .wt-eyebrow {
+  font-family: var(--mono); font-size: 0.62em; letter-spacing: 0.18em; text-transform: uppercase; color: var(--cedar);
+}
+.reveal .wt-cover-banner { width: 100%; max-width: 1180px; margin: 22px 0 !important; border-radius: 8px; }
+.reveal .wt-cover-title { font-size: 2.2em; font-weight: 600; margin: 22px 0; }
+.reveal .wt-cover-question { font-size: 1.15em; font-style: italic; color: var(--walnut); max-width: 980px; line-height: 1.35; }
+.reveal .wt-cover-meta {
+  margin-top: 26px; font-family: var(--mono); font-size: 0.58em; color: var(--cedar);
+  padding: 6px 16px; border: 1px solid var(--linen); border-radius: 999px;
+}
+.reveal .wt-thanks-title {
+  font-size: 3em; font-weight: 600; line-height: 1.1; padding-bottom: 0.1em;
+  background: linear-gradient(90deg, var(--rose), #C98A6E 45%, var(--lilac));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.reveal .wt-thanks-body { display: flex; align-items: center; gap: 48px; margin-top: 36px; text-align: left; }
+.reveal .wt-qr {
+  width: 250px; height: 250px; margin: 0 !important; padding: 10px; background: var(--parchment) !important;
+  border: 1px solid var(--linen) !important; border-radius: 12px;
+}
+.reveal .wt-thanks-lead { font-size: 1.3em; font-weight: 600; }
+.reveal .wt-thanks-url { font-family: var(--mono); font-size: 0.72em; color: var(--teal); margin: 10px 0 18px; }
+.reveal .wt-thanks-hint { font-size: 0.8em; color: var(--cedar); font-style: italic; }
+.reveal .wt-thanks-next {
+  margin-top: 22px; font-size: 0.8em; display: inline-block; padding: 6px 16px;
+  border-left: 5px solid var(--apricot); background: var(--bone); border-radius: 4px;
+}
+/* The title and thank-you slides never show the slide number or a header */
+.reveal .wt-special .jp-Cell { padding: 0; }
+
+/* Motion, kept light: the opening and closing slides settle in, one element after another */
+@keyframes wt-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes wt-bloom { from { opacity: 0; transform: scale(0.96); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes wt-sweep { from { background-position: 100% 0; } to { background-position: 0 0; } }
+.reveal section.present .wt-cover > *, .reveal section.present .wt-thanks-text > * {
+  animation: wt-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.reveal section.present .wt-cover > :nth-child(2) { animation-delay: 0.15s; }
+.reveal section.present .wt-cover > :nth-child(3) { animation-delay: 0.45s; }
+.reveal section.present .wt-cover > :nth-child(4) { animation-delay: 0.7s; }
+.reveal section.present .wt-thanks-title {
+  background-size: 200% 100%;
+  animation: wt-bloom 0.8s ease-out both, wt-sweep 2.4s ease-in-out 0.4s both;
+}
+.reveal section.present .wt-qr { animation: wt-bloom 0.8s ease-out 0.35s both; }
+.reveal section.present .wt-thanks-text > :nth-child(2) { animation-delay: 0.55s; }
+.reveal section.present .wt-thanks-text > :nth-child(3) { animation-delay: 0.7s; }
+.reveal section.present .wt-thanks-text > :nth-child(4) { animation-delay: 0.85s; }
+.reveal section.present .wt-thanks-text > :first-child { animation-delay: 0.45s; }
+/* The header's title eases in when the section changes; the rule never moves */
+.reveal section.present .wt-title { animation: wt-rise 0.45s ease-out both; }
+.reveal .fragment.fade-up { transition-duration: 0.45s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal * { animation: none !important; transition: none !important; }
+}

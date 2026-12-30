@@ -1,0 +1,28 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 0.94,
+  "clip": "07-radio-fr",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    }
+  },
+  "reply": {
+    "durationMilliseconds": 18530,
+    "combinedPhrases": [
+      {
+        "text": "De la pluie annoncée ? Qu'elle vienne ! La Trailmaster X4 d'Outdoor Living accueille 4 personnes, tient debout toute seule et inclut son double toit. Votre maison partout pour 250 dollars. En vente chez Contoso Outdoors."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 18530,
+        "text": "De la pluie annoncée ? Qu'elle vienne ! La Trailmaster X4 d'Outdoor Living accueille 4 personnes, tient debout toute seule et inclut son double toit. Votre maison partout pour 250 dollars. En vente chez Contoso Outdoors.",
+        "locale": "fr",
+        "confidence": 0
+      }
+    ]
+  }
+}

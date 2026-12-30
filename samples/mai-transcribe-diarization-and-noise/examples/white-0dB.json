@@ -1,0 +1,31 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.97,
+  "clip": "white_0dB.wav",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    },
+    "locales": [
+      "en-US"
+    ]
+  },
+  "reply": {
+    "durationMilliseconds": 49820,
+    "combinedPhrases": [
+      {
+        "text": "Hello, I am building an on-call agent for DevOps, and the idea is to get engineers gigged in, when... Okay, hear me out. When engineers are paid for incidents, they technically spend like 10 to 20 minutes understanding your context, checking dashboards, logs, flows, and related alerts before they can start diagnosing. What if you had an agent that automates that triage process and, yeah, does a blind, um, execution of something?"
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 49820,
+        "text": "Hello, I am building an on-call agent for DevOps, and the idea is to get engineers gigged in, when... Okay, hear me out. When engineers are paid for incidents, they technically spend like 10 to 20 minutes understanding your context, checking dashboards, logs, flows, and related alerts before they can start diagnosing. What if you had an agent that automates that triage process and, yeah, does a blind, um, execution of something?",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

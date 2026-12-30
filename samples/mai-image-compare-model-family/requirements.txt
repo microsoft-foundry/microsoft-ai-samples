@@ -1,4 +1,4 @@
-ipywidgets
+azure-identity>=1.19.0
 pillow
 python-dotenv
 requests

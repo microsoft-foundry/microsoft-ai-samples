@@ -1,0 +1,37 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 0.98,
+  "clip": "06-store-bundle",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    },
+    "phraseList": {
+      "phrases": [
+        "TrailMaster X4",
+        "OutdoorLiving",
+        "Contoso Outdoors",
+        "rainfly",
+        "guy lines"
+      ]
+    }
+  },
+  "reply": {
+    "durationMilliseconds": 20350,
+    "combinedPhrases": [
+      {
+        "text": "Attention, campers! TrailMaster X4 launch weekend starts now. Pick up the TrailMaster X4 tent for $250, the Cozy Night sleeping bag for $100, the Power Burner camping stove for $100, and the Trek Ready hiking boots for $140. Ask our team about the launch bundle."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 20350,
+        "text": "Attention, campers! TrailMaster X4 launch weekend starts now. Pick up the TrailMaster X4 tent for $250, the Cozy Night sleeping bag for $100, the Power Burner camping stove for $100, and the Trek Ready hiking boots for $140. Ask our team about the launch bundle.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "model": "MAI-Transcribe-2-Streaming",
+  "clip": "06-store-bundle",
+  "audio_seconds": 20.35,
+  "events": [
+    {
+      "at": 0.42,
+      "kind": "intermediate",
+      "text": ""
+    },
+    {
+      "at": 0.68,
+      "kind": "intermediate",
+      "text": "Attention."
+    },
+    {
+      "at": 1.01,
+      "kind": "intermediate",
+      "text": "Attention, kids!"
+    },
+    {
+      "at": 1.11,
+      "kind": "intermediate",
+      "text": "Attention, campers!"
+    },
+    {
+      "at": 1.43,
+      "kind": "intermediate",
+      "text": "Attention, campers!"
+    },
+    {
+      "at": 1.63,
+      "kind": "intermediate",
+      "text": "Attention, campers!"
+    },
+    {
+      "at": 1.95,
+      "kind": "intermediate",
+      "text": "Attention, campers!"
+    },
+    {
+      "at": 2.15,
+      "kind": "intermediate",
+      "text": "Attention, campers! Trail"
+    },
+    {
+      "at": 2.46,
+      "kind": "intermediate",
+      "text": "Attention, campers! Trail Master"
+    },
+    {
+      "at": 2.65,
+      "kind": "delta",
+      "text": "Attention,"
+    },
+    {
+      "at": 2.65,
+      "kind": "intermediate",
+      "text": " campers! Trail Master"
+    },
+    {
+      "at": 2.95,
+      "kind": "delta",
+      "text": " campers!"
+    },
+    {
+      "at": 2.95,
+      "kind": "intermediate",
+      "text": " Trail Master X"
+    },
+    {
+      "at": 3.14,
+      "kind": "intermediate",
+      "text": " Trail Master X4"
+    },
+    {
+      "at": 3.47,
+      "kind": "intermediate",
+      "text": " Trail Master X4 launched"
+    },
+    {
+      "at": 3.65,
+      "kind": "intermediate",
+      "text": " Trail Master X4 launch"
+    },
+    {
+      "at": 3.96,
+      "kind": "intermediate",
+      "text": " Trail Master X4 launch weekend"
+    },
+    {
+      "at": 4.15,
+      "kind": "delta",
+      "text": " Trail"
+    },
+    {
+      "at": 4.16,
+      "kind": "intermediate",
+      "text": " Master X4 launch weekend starts"
+    },
+    {
+      "at": 4.47,
+      "kind": "delta",
+      "text": " Master"
+    },
+    {
+      "at": 4.47,
+      "kind": "intermediate",
+      "text": " X4 launch weekend starts"
+    },
+    {
+      "at": 4.74,
+      "kind": "intermediate",
+      "text": " X4 launch weekend starts now."
+    },
+    {
+      "at": 4.97,
+      "kind": "delta",
+      "text": " X"
+    },
+    {
+      "at": 4.97,
+      "kind": "intermediate",
+      "text": "4 launch weekend starts now."
+    },
+    {
+      "at": 5.19,
+      "kind": "delta",
+      "text": "4"
+    },
+    {
+      "at": 5.19,
+      "kind": "intermediate",
+      "text": " launch weekend starts now."
+    },
+    {
+      "at": 5.48,
+      "kind": "delta",
+      "text": " launch"
+    },
+    {
+      "at": 5.48,
+      "kind": "intermediate",
+      "text": " weekend starts now! Pick up"
+    },
+    {
+      "at": 5.66,
+      "kind": "intermediate",
+      "text": " weekend starts now. Pick up the"
+    },
+    {
+      "at": 5.96,
+      "kind": "delta",
+      "text": " weekend"
+    },
+    {
+      "at": 5.96,
+      "kind": "intermediate",
+      "text": " starts now! Pick up the Trail"
+    },
+    {
+      "at": 6.17,
+      "kind": "delta",
+      "text": " starts"
+    },
+    {
+      "at": 6.17,
+      "kind": "intermediate",
+      "text": " now! Pick up the Trail Master"
+    },
+    {
+      "at": 6.6,
+      "kind": "intermediate",
+      "text": " now. Pick up the Trail Master"
+    },
+    {
+      "at": 6.74,
+      "kind": "delta",
+      "text": " now."
+    },
+    {
+      "at": 6.75,
+      "kind": "intermediate",
+      "text": " Pick up the Trail Master X4"
+    },
+    {
+      "at": 6.96,
+      "kind": "intermediate",
+      "text": " Pick up the Trail Master X4"
+    },
+    {
+      "at": 7.16,
+      "kind": "intermediate",
+      "text": " Pick up the Trail Master X4"
+    },
+    {
+      "at": 7.53,
+      "kind": "delta",
+      "text": " Pick up"
+    },
+    {
+      "at": 7.53,
+      "kind": "intermediate",
+      "text": " the Trail Master X4 tent"
+    },
+    {
+      "at": 7.68,
+      "kind": "delta",
+      "text": " the"
+    },
+    {
+      "at": 7.68,
+      "kind": "intermediate",
+      "text": " Trail Master X4 tent for"
+    },
+    {
+      "at": 7.98,
+      "kind": "delta",
+      "text": " Trail"
+    },
+    {
+      "at": 7.98,
+      "kind": "intermediate",
+      "text": " Master X4 tent for $200"
+    },
+    {
+      "at": 8.17,
+      "kind": "delta",
+      "text": " Master"
+    },
+    {
+      "at": 8.17,
+      "kind": "intermediate",
+      "text": " X4 tent for $250."
+    },
+    {
+      "at": 8.48,
+      "kind": "intermediate",
+      "text": " X4 tent for $250."
+    },
+    {
+      "at": 8.67,
+      "kind": "delta",
+      "text": " X4"
+    },
+    {
+      "at": 8.68,
+      "kind": "intermediate",
+      "text": " tent for $250."
+    },
+    {
+      "at": 8.98,
+      "kind": "intermediate",
+      "text": " tent for $250,"
+    },
+    {
+      "at": 9.18,
+      "kind": "intermediate",
+      "text": " tent for $250,"
+    },
+    {
+      "at": 9.51,
+      "kind": "delta",
+      "text": " tent"
+    },
+    {
+      "at": 9.52,
+      "kind": "intermediate",
+      "text": " for $250, the"
+    },
+    {
+      "at": 9.72,
+      "kind": "delta",
+      "text": " for"
+    },
+    {
+      "at": 9.72,
+      "kind": "intermediate",
+      "text": " $250, the cozy"
+    },
+    {
+      "at": 10.04,
+      "kind": "delta",
+      "text": " $250"
+    },
+    {
+      "at": 10.04,
+      "kind": "intermediate",
+      "text": ", the cozy night"
+    },
+    {
+      "at": 10.22,
+      "kind": "delta",
+      "text": ","
+    },
+    {
+      "at": 10.23,
+      "kind": "intermediate",
+      "text": " the cozy night"
+    },
+    {
+      "at": 10.63,
+      "kind": "intermediate",
+      "text": " the cozy night sleeping"
+    },
+    {
+      "at": 10.79,
+      "kind": "intermediate",
+      "text": " the Cozy Night sleeping bag"
+    },
+    {
+      "at": 10.98,
+      "kind": "intermediate",
+      "text": " the Cozy Night sleeping bag for"
+    },
+    {
+      "at": 11.18,
+      "kind": "intermediate",
+      "text": " the Cozy Night sleeping bag for"
+    },
+    {
+      "at": 11.5,
+      "kind": "delta",
+      "text": " the"
+    },
+    {
+      "at": 11.5,
+      "kind": "intermediate",
+      "text": " Cozy Night sleeping bag for $100,"
+    },
+    {
+      "at": 11.69,
+      "kind": "delta",
+      "text": " Cozy"
+    },
+    {
+      "at": 11.69,
+      "kind": "intermediate",
+      "text": " Night sleeping bag for $100,"
+    },
+    {
+      "at": 12.01,
+      "kind": "delta",
+      "text": " Night"
+    },
+    {
+      "at": 12.01,
+      "kind": "intermediate",
+      "text": " sleeping bag for $100,"
+    },
+    {
+      "at": 12.21,
+      "kind": "intermediate",
+      "text": " sleeping bag for $100,"
+    },
+    {
+      "at": 12.52,
+      "kind": "delta",
+      "text": " sleeping"
+    },
+    {
+      "at": 12.52,
+      "kind": "intermediate",
+      "text": " bag for $100, the"
+    },
+    {
+      "at": 12.7,
+      "kind": "delta",
+      "text": " bag"
+    },
+    {
+      "at": 12.7,
+      "kind": "intermediate",
+      "text": " for $100, the"
+    },
+    {
+      "at": 13.01,
+      "kind": "delta",
+      "text": " for"
+    },
+    {
+      "at": 13.01,
+      "kind": "intermediate",
+      "text": " $100, the Power"
+    },
+    {
+      "at": 13.2,
+      "kind": "intermediate",
+      "text": " $100, the Power Burner"
+    },
+    {
+      "at": 13.53,
+      "kind": "delta",
+      "text": " $100,"
+    },
+    {
+      "at": 13.53,
+      "kind": "intermediate",
+      "text": " the Power Burner camp"
+    },
+    {
+      "at": 13.7,
+      "kind": "intermediate",
+      "text": " the Power Burner camping"
+    },
+    {
+      "at": 14.01,
+      "kind": "intermediate",
+      "text": " the Power Burner camping stove"
+    },
+    {
+      "at": 14.21,
+      "kind": "intermediate",
+      "text": " the Power Burner camping stove for"
+    },
+    {
+      "at": 14.53,
+      "kind": "delta",
+      "text": " the"
+    },
+    {
+      "at": 14.53,
+      "kind": "intermediate",
+      "text": " Power Burner camping stove for $100,"
+    },
+    {
+      "at": 14.72,
+      "kind": "intermediate",
+      "text": " Power Burner camping stove for $100,"
+    },
+    {
+      "at": 15.1,
+      "kind": "delta",
+      "text": " Power"
+    },
+    {
+      "at": 15.1,
+      "kind": "intermediate",
+      "text": " Burner camping stove for $100,"
+    },
+    {
+      "at": 15.23,
+      "kind": "delta",
+      "text": " Burner"
+    },
+    {
+      "at": 15.23,
+      "kind": "intermediate",
+      "text": " camping stove for $100,"
+    },
+    {
+      "at": 15.53,
+      "kind": "delta",
+      "text": " camping"
+    },
+    {
+      "at": 15.53,
+      "kind": "intermediate",
+      "text": " stove for $100, and the"
+    },
+    {
+      "at": 15.71,
+      "kind": "intermediate",
+      "text": " stove for $100, and the Trek"
+    },
+    {
+      "at": 16.03,
+      "kind": "delta",
+      "text": " stove"
+    },
+    {
+      "at": 16.03,
+      "kind": "intermediate",
+      "text": " for $100, and the Trek Red"
+    },
+    {
+      "at": 16.22,
+      "kind": "delta",
+      "text": " for"
+    },
+    {
+      "at": 16.22,
+      "kind": "intermediate",
+      "text": " $100, and the Trek Ready"
+    },
+    {
+      "at": 16.53,
+      "kind": "delta",
+      "text": " $100,"
+    },
+    {
+      "at": 16.54,
+      "kind": "intermediate",
+      "text": " and the Trek Ready hiking"
+    },
+    {
+      "at": 16.73,
+      "kind": "intermediate",
+      "text": " and the Trek Ready hiking boots"
+    },
+    {
+      "at": 17.03,
+      "kind": "intermediate",
+      "text": " and the Trek Ready hiking boots for $100."
+    },
+    {
+      "at": 17.23,
+      "kind": "intermediate",
+      "text": " and the Trek Ready hiking boots for $100."
+    },
+    {
+      "at": 17.56,
+      "kind": "delta",
+      "text": " and the"
+    },
+    {
+      "at": 17.56,
+      "kind": "intermediate",
+      "text": " Trek Ready hiking boots for $150."
+    },
+    {
+      "at": 17.73,
+      "kind": "delta",
+      "text": " Trek"
+    },
+    {
+      "at": 17.73,
+      "kind": "intermediate",
+      "text": " Ready hiking boots for $140."
+    },
+    {
+      "at": 18.03,
+      "kind": "delta",
+      "text": " Ready"
+    },
+    {
+      "at": 18.03,
+      "kind": "intermediate",
+      "text": " hiking boots for $140."
+    },
+    {
+      "at": 18.22,
+      "kind": "intermediate",
+      "text": " hiking boots for $140."
+    },
+    {
+      "at": 18.54,
+      "kind": "delta",
+      "text": " hiking"
+    },
+    {
+      "at": 18.54,
+      "kind": "intermediate",
+      "text": " boots for $140."
+    },
+    {
+      "at": 18.73,
+      "kind": "delta",
+      "text": " boots"
+    },
+    {
+      "at": 18.73,
+      "kind": "intermediate",
+      "text": " for $140."
+    },
+    {
+      "at": 19.03,
+      "kind": "delta",
+      "text": " for $140."
+    },
+    {
+      "at": 19.03,
+      "kind": "intermediate",
+      "text": ""
+    },
+    {
+      "at": 19.23,
+      "kind": "intermediate",
+      "text": " Ask our team"
+    },
+    {
+      "at": 19.55,
+      "kind": "intermediate",
+      "text": " Ask our team about the"
+    },
+    {
+      "at": 19.75,
+      "kind": "intermediate",
+      "text": " Ask our team about the launch."
+    },
+    {
+      "at": 20.19,
+      "kind": "intermediate",
+      "text": " Ask our team about the launch bundle."
+    },
+    {
+      "at": 20.36,
+      "kind": "intermediate",
+      "text": " Ask our team about the launch bundle."
+    },
+    {
+      "at": 20.55,
+      "kind": "intermediate",
+      "text": " Ask our team about the launch bundle."
+    },
+    {
+      "at": 20.63,
+      "kind": "delta",
+      "text": " Ask our team about the launch bundle."
+    },
+    {
+      "at": 20.64,
+      "kind": "completed",
+      "text": "Attention, campers! Trail Master X4 launch weekend starts now. Pick up the Trail Master X4 tent for $250, the Cozy Night sleeping bag for $100, the Power Burner camping stove for $100, and the Trek Ready hiking boots for $140. Ask our team about the launch bundle."
+    }
+  ]
+}

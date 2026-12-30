@@ -1,5 +1,5 @@
-azure-ai-transcription
-azure-cognitiveservices-speech
+azure-cognitiveservices-speech>=1.53.0
+azure-identity>=1.19.0
 matplotlib
 pandas
 pillow

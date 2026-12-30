@@ -1,0 +1,38 @@
+{
+  "diarized": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.67,
+    "clip": "normal - on call agent building.mp3",
+    "audio_seconds": 49.82
+  },
+  "style-verbatim": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.63,
+    "clip": "filler words for verbatim.mp3",
+    "audio_seconds": 44.21
+  },
+  "style-clean": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.35,
+    "clip": "filler words for verbatim.mp3",
+    "audio_seconds": 44.21
+  },
+  "white-20dB": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.74,
+    "clip": "white_20dB.wav",
+    "audio_seconds": 49.82
+  },
+  "white-10dB": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.68,
+    "clip": "white_10dB.wav",
+    "audio_seconds": 49.82
+  },
+  "white-0dB": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.97,
+    "clip": "white_0dB.wav",
+    "audio_seconds": 49.82
+  }
+}

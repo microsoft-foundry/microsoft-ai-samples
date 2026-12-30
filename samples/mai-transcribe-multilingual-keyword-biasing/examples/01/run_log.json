@@ -1,0 +1,86 @@
+{
+  "baseline-clean-mp3-auto": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.42,
+    "clip": "normal - on call agent building.mp3",
+    "audio_seconds": 49.82
+  },
+  "baseline-clean-mp3-en-US": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.27,
+    "clip": "normal - on call agent building.mp3",
+    "audio_seconds": 49.82
+  },
+  "baseline-clean-wav-en-US": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.6,
+    "clip": "normal - on call agent building.wav",
+    "audio_seconds": 49.82
+  },
+  "baseline-clean-flac-en-US": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.35,
+    "clip": "normal - on call agent building.flac",
+    "audio_seconds": 49.82
+  },
+  "baseline-noisy-mp3-auto": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.42,
+    "clip": "rainy weather and on call agent.mp3",
+    "audio_seconds": 42.65
+  },
+  "baseline-noisy-mp3-en-US": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.28,
+    "clip": "rainy weather and on call agent.mp3",
+    "audio_seconds": 42.65
+  },
+  "style-verbatim": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.4,
+    "clip": "filler words for verbatim.mp3",
+    "audio_seconds": 44.21
+  },
+  "style-clean": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.44,
+    "clip": "filler words for verbatim.mp3",
+    "audio_seconds": 44.21
+  },
+  "hints-product-off": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 0.87,
+    "clip": "product names - support call.mp3",
+    "audio_seconds": 12.55
+  },
+  "hints-product-on": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 0.79,
+    "clip": "product names - support call.mp3",
+    "audio_seconds": 12.55
+  },
+  "hints-rain-off": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.3,
+    "clip": "rain + specific content.mp3",
+    "audio_seconds": 53.94
+  },
+  "hints-rain-on": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.46,
+    "clip": "rain + specific content.mp3",
+    "audio_seconds": 53.94
+  },
+  "spanish-auto": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 1.09,
+    "clip": "Multilingual Speech Transcript - Spanish.mp3",
+    "audio_seconds": 30.38
+  },
+  "spanish-es-ES": {
+    "model": "MAI-Transcribe-2.5",
+    "seconds": 0.97,
+    "clip": "Multilingual Speech Transcript - Spanish.mp3",
+    "audio_seconds": 30.38
+  }
+}

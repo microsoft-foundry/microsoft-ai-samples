@@ -1,0 +1,820 @@
+{
+ "durationMilliseconds": 58160,
+ "combinedPhrases": [
+  {
+   "text": "The first thing I look for is limits. The voice card says each generation runs up to about 45 seconds, with longer audio handled by chunking. So we didn't hand it one long script. We split every host turn into short lines, and the notebook checks that each clip stays under that limit. The card lists the price as $22 per 1M characters, so we can count our characters and know the cost before we synthesize anything. And a caution. The card describes instant voice cloning from a short audio clip, and it says access requires Microsoft approval, and guardrails are in place to avoid misuse. So we only use the pre-built voices, Harper and Grant, and nothing in this episode is cloned. One more line I underline: synthetic voices can be misused for impersonation, misinformation, or deceptive content. That's why the player labels this audio as generated."
+  }
+ ],
+ "phrases": [
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 80,
+   "durationMilliseconds": 8920,
+   "text": "The first thing I look for is limits. The voice card says each generation runs up to about 45 seconds, with longer audio handled by chunking.",
+   "words": [
+    {
+     "text": "The",
+     "offsetMilliseconds": 80,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "first",
+     "offsetMilliseconds": 160,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "thing",
+     "offsetMilliseconds": 440,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "I",
+     "offsetMilliseconds": 600,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "look",
+     "offsetMilliseconds": 720,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 940,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 1160,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "limits.",
+     "offsetMilliseconds": 1380,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 2400,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "voice",
+     "offsetMilliseconds": 2520,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "card",
+     "offsetMilliseconds": 2800,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "says",
+     "offsetMilliseconds": 3060,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "each",
+     "offsetMilliseconds": 3440,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "generation",
+     "offsetMilliseconds": 3720,
+     "durationMilliseconds": 720
+    },
+    {
+     "text": "runs",
+     "offsetMilliseconds": 4440,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "up",
+     "offsetMilliseconds": 4780,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 4960,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "about",
+     "offsetMilliseconds": 5120,
+     "durationMilliseconds": 360
+    },
+    {
+     "text": "45",
+     "offsetMilliseconds": 5480,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "seconds,",
+     "offsetMilliseconds": 6000,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "with",
+     "offsetMilliseconds": 6820,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "longer",
+     "offsetMilliseconds": 7040,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "audio",
+     "offsetMilliseconds": 7460,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "handled",
+     "offsetMilliseconds": 7940,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "by",
+     "offsetMilliseconds": 8340,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "chunking.",
+     "offsetMilliseconds": 8520,
+     "durationMilliseconds": 480
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 9720,
+   "durationMilliseconds": 8639,
+   "text": "So we didn't hand it one long script. We split every host turn into short lines, and the notebook checks that each clip stays under that limit.",
+   "words": [
+    {
+     "text": "So",
+     "offsetMilliseconds": 9720,
+     "durationMilliseconds": 139
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 9860,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "didn't",
+     "offsetMilliseconds": 10000,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "hand",
+     "offsetMilliseconds": 10240,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 10500,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "one",
+     "offsetMilliseconds": 10660,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "long",
+     "offsetMilliseconds": 10920,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "script.",
+     "offsetMilliseconds": 11200,
+     "durationMilliseconds": 459
+    },
+    {
+     "text": "We",
+     "offsetMilliseconds": 12300,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "split",
+     "offsetMilliseconds": 12460,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "every",
+     "offsetMilliseconds": 12900,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "host",
+     "offsetMilliseconds": 13220,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "turn",
+     "offsetMilliseconds": 13540,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "into",
+     "offsetMilliseconds": 13760,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "short",
+     "offsetMilliseconds": 13940,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "lines,",
+     "offsetMilliseconds": 14240,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 15120,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 15240,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "notebook",
+     "offsetMilliseconds": 15360,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "checks",
+     "offsetMilliseconds": 15780,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 16200,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "each",
+     "offsetMilliseconds": 16420,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "clip",
+     "offsetMilliseconds": 16700,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "stays",
+     "offsetMilliseconds": 17040,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "under",
+     "offsetMilliseconds": 17600,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 17880,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "limit.",
+     "offsetMilliseconds": 18080,
+     "durationMilliseconds": 279
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 19120,
+   "durationMilliseconds": 8341,
+   "text": "The card lists the price as $22 per 1M characters, so we can count our characters and know the cost before we synthesize anything.",
+   "words": [
+    {
+     "text": "The",
+     "offsetMilliseconds": 19120,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "card",
+     "offsetMilliseconds": 19260,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "lists",
+     "offsetMilliseconds": 19620,
+     "durationMilliseconds": 419
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 20041,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "price",
+     "offsetMilliseconds": 20121,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "as",
+     "offsetMilliseconds": 20581,
+     "durationMilliseconds": 260
+    },
+    {
+     "text": "$22",
+     "offsetMilliseconds": 20841,
+     "durationMilliseconds": 899
+    },
+    {
+     "text": "per",
+     "offsetMilliseconds": 21741,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "1M",
+     "offsetMilliseconds": 22041,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "characters,",
+     "offsetMilliseconds": 22381,
+     "durationMilliseconds": 579
+    },
+    {
+     "text": "so",
+     "offsetMilliseconds": 23241,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 23401,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 23521,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "count",
+     "offsetMilliseconds": 23701,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "our",
+     "offsetMilliseconds": 23981,
+     "durationMilliseconds": 99
+    },
+    {
+     "text": "characters",
+     "offsetMilliseconds": 24081,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 24701,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "know",
+     "offsetMilliseconds": 24861,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 25021,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "cost",
+     "offsetMilliseconds": 25121,
+     "durationMilliseconds": 579
+    },
+    {
+     "text": "before",
+     "offsetMilliseconds": 25821,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 26221,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "synthesize",
+     "offsetMilliseconds": 26361,
+     "durationMilliseconds": 639
+    },
+    {
+     "text": "anything.",
+     "offsetMilliseconds": 27001,
+     "durationMilliseconds": 460
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 28201,
+   "durationMilliseconds": 11321,
+   "text": "And a caution. The card describes instant voice cloning from a short audio clip, and it says access requires Microsoft approval, and guardrails are in place to avoid misuse.",
+   "words": [
+    {
+     "text": "And",
+     "offsetMilliseconds": 28201,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 28501,
+     "durationMilliseconds": 80
+    },
+    {
+     "text": "caution.",
+     "offsetMilliseconds": 28581,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 30061,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "card",
+     "offsetMilliseconds": 30161,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "describes",
+     "offsetMilliseconds": 30441,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "instant",
+     "offsetMilliseconds": 31061,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "voice",
+     "offsetMilliseconds": 31521,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "cloning",
+     "offsetMilliseconds": 31861,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "from",
+     "offsetMilliseconds": 32301,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 32521,
+     "durationMilliseconds": 59
+    },
+    {
+     "text": "short",
+     "offsetMilliseconds": 32581,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "audio",
+     "offsetMilliseconds": 32961,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "clip,",
+     "offsetMilliseconds": 33301,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 34201,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 34321,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "says",
+     "offsetMilliseconds": 34441,
+     "durationMilliseconds": 380
+    },
+    {
+     "text": "access",
+     "offsetMilliseconds": 34821,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "requires",
+     "offsetMilliseconds": 35341,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "Microsoft",
+     "offsetMilliseconds": 35841,
+     "durationMilliseconds": 620
+    },
+    {
+     "text": "approval,",
+     "offsetMilliseconds": 36461,
+     "durationMilliseconds": 559
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 37281,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "guardrails",
+     "offsetMilliseconds": 37441,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "are",
+     "offsetMilliseconds": 37982,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 38082,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "place",
+     "offsetMilliseconds": 38182,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 38542,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "avoid",
+     "offsetMilliseconds": 38642,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "misuse.",
+     "offsetMilliseconds": 38942,
+     "durationMilliseconds": 579
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 40222,
+   "durationMilliseconds": 5460,
+   "text": "So we only use the pre-built voices, Harper and Grant, and nothing in this episode is cloned.",
+   "words": [
+    {
+     "text": "So",
+     "offsetMilliseconds": 40222,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 40342,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "only",
+     "offsetMilliseconds": 40522,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "use",
+     "offsetMilliseconds": 40782,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 41082,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "pre-built",
+     "offsetMilliseconds": 41182,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "voices,",
+     "offsetMilliseconds": 41642,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "Harper",
+     "offsetMilliseconds": 42282,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 42682,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "Grant,",
+     "offsetMilliseconds": 42842,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 43502,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "nothing",
+     "offsetMilliseconds": 43722,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "in",
+     "offsetMilliseconds": 44182,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "this",
+     "offsetMilliseconds": 44362,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "episode",
+     "offsetMilliseconds": 44602,
+     "durationMilliseconds": 479
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 45082,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "cloned.",
+     "offsetMilliseconds": 45222,
+     "durationMilliseconds": 460
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 46402,
+   "durationMilliseconds": 7939,
+   "text": "One more line I underline: synthetic voices can be misused for impersonation, misinformation, or deceptive content.",
+   "words": [
+    {
+     "text": "One",
+     "offsetMilliseconds": 46402,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "more",
+     "offsetMilliseconds": 46602,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "line",
+     "offsetMilliseconds": 46762,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "I",
+     "offsetMilliseconds": 47022,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "underline:",
+     "offsetMilliseconds": 47162,
+     "durationMilliseconds": 619
+    },
+    {
+     "text": "synthetic",
+     "offsetMilliseconds": 48162,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "voices",
+     "offsetMilliseconds": 48642,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 49102,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "be",
+     "offsetMilliseconds": 49282,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "misused",
+     "offsetMilliseconds": 49382,
+     "durationMilliseconds": 660
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 50042,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "impersonation,",
+     "offsetMilliseconds": 50202,
+     "durationMilliseconds": 1060
+    },
+    {
+     "text": "misinformation,",
+     "offsetMilliseconds": 51402,
+     "durationMilliseconds": 1039
+    },
+    {
+     "text": "or",
+     "offsetMilliseconds": 52742,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "deceptive",
+     "offsetMilliseconds": 52922,
+     "durationMilliseconds": 700
+    },
+    {
+     "text": "content.",
+     "offsetMilliseconds": 53622,
+     "durationMilliseconds": 719
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 55162,
+   "durationMilliseconds": 2640,
+   "text": "That's why the player labels this audio as generated.",
+   "words": [
+    {
+     "text": "That's",
+     "offsetMilliseconds": 55162,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "why",
+     "offsetMilliseconds": 55402,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 55562,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "player",
+     "offsetMilliseconds": 55642,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "labels",
+     "offsetMilliseconds": 55982,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "this",
+     "offsetMilliseconds": 56422,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "audio",
+     "offsetMilliseconds": 56622,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "as",
+     "offsetMilliseconds": 56962,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "generated.",
+     "offsetMilliseconds": 57102,
+     "durationMilliseconds": 699
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  }
+ ]
+}

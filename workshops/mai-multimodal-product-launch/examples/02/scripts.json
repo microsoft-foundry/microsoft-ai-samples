@@ -1,0 +1,138 @@
+{
+  "05-radio-en": {
+    "text": "Rain in the forecast? Bring it. The TrailMaster X4 from OutdoorLiving sleeps four, stands up on its own, and comes with its own rainfly. Home, anywhere, for $250. Find it at Contoso Outdoors.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "06-mood-narrator": {
+    "text": "Welcome to Contoso Outdoors. The TrailMaster X4 is back, and it's ready for your next trip.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "06-mood-excited": {
+    "text": "Welcome to Contoso Outdoors. The TrailMaster X4 is back, and it's ready for your next trip.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "06-mood-customer_call_center": {
+    "text": "Welcome to Contoso Outdoors. The TrailMaster X4 is back, and it's ready for your next trip.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "06-store-bundle": {
+    "text": "Attention, campers! TrailMaster X4 launch weekend starts now. Pick up the TrailMaster X4 Tent for $250, the CozyNights Sleeping Bag for $100, the PowerBurner Camping Stove for $100, and the TrekReady Hiking Boots for $140. Ask our team about the launch bundle.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "07-radio-es": {
+    "text": "¿Lluvia en el pronóstico? Que venga. La TrailMaster X4 de OutdoorLiving es para cuatro personas, se sostiene sola y trae su propio doble techo. Tu casa, en cualquier lugar, por 250 dólares. Encuéntrala en Contoso Outdoors.",
+    "lang": "es-MX",
+    "voice": "es-MX-Valeria",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "07-radio-fr": {
+    "text": "De la pluie annoncée ? Qu'elle vienne. La TrailMaster X4 d'OutdoorLiving accueille quatre personnes, tient debout toute seule et inclut son double toit. Votre maison, partout, pour 250 dollars. En vente chez Contoso Outdoors.",
+    "lang": "fr-FR",
+    "voice": "fr-FR-Soleil",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "08-warmup-hero": {
+    "text": "Yes. The TrailMaster X4 comes with a rainfly, stakes, guy lines and a carry bag.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "08-hotline-hero-1": {
+    "text": "Yes. The TrailMaster X4 comes with a rainfly, stakes, guy lines and a carry bag.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "08-hotline-hero-2": {
+    "text": "Yes. The TrailMaster X4 comes with a rainfly, stakes, guy lines and a carry bag.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "08-hotline-hero-3": {
+    "text": "Yes. The TrailMaster X4 comes with a rainfly, stakes, guy lines and a carry bag.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "08-warmup-flash": {
+    "text": "Yes. The TrailMaster X4 comes with a rainfly, stakes, guy lines and a carry bag.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1-Flash",
+    "turns": []
+  },
+  "08-hotline-flash-1": {
+    "text": "Yes. The TrailMaster X4 comes with a rainfly, stakes, guy lines and a carry bag.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1-Flash",
+    "turns": []
+  },
+  "08-hotline-flash-2": {
+    "text": "Yes. The TrailMaster X4 comes with a rainfly, stakes, guy lines and a carry bag.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1-Flash",
+    "turns": []
+  },
+  "08-hotline-flash-3": {
+    "text": "Yes. The TrailMaster X4 comes with a rainfly, stakes, guy lines and a carry bag.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1-Flash",
+    "turns": []
+  },
+  "09-setup-guide": {
+    "text": "Step 1: Selecting a Suitable Location. Find a level and clear area for pitching the tent. Remove any sharp objects or debris that could damage the tent floor. Step 2: Unpacking and Organizing Components. Lay out all the tent components on the ground. Familiarize yourself with each part, including the tent body, poles, rainfly, stakes, and guy lines. Step 3: Assembling the Tent Poles. Connect the tent poles according to their designated color codes or numbering. Slide the connected poles through the pole sleeves or attach them to the tent body clips. Step 4: Setting up the Tent Body. Begin at one end and raise the tent body by pushing up the poles. Ensure that the tent body is evenly stretched and centered. Secure the tent body to the ground using stakes and guy lines as needed. Step 5: Attaching the Rainfly (if applicable). If your tent includes a rainfly, spread it over the tent body. Attach the rainfly to the tent corners and secure it with the provided buckles or clips. Adjust the tension of the rainfly to ensure proper airflow and weather protection. Step 6: Securing the Tent. Stake down the tent corners and guy out the guy lines for additional stability. Adjust the tension of the guy lines to provide optimal stability and wind resistance.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": []
+  },
+  "10-support-call": {
+    "text": "Hi. Can I use the TrailMaster X4 in winter? Good question. The TrailMaster X4 is designed for 3-season use, and may not be suitable for extreme winter conditions with heavy snow and freezing temperatures. Okay. And is there a warranty? Yes. The TrailMaster X4 comes with a 2-year limited warranty against manufacturing defects.",
+    "lang": "en-US",
+    "voice": "en-US-Harper",
+    "model": "MAI-Voice-2.1",
+    "turns": [
+      [
+        "customer",
+        "Hi. Can I use the TrailMaster X4 in winter?"
+      ],
+      [
+        "agent",
+        "Good question. The TrailMaster X4 is designed for 3-season use, and may not be suitable for extreme winter conditions with heavy snow and freezing temperatures."
+      ],
+      [
+        "customer",
+        "Okay. And is there a warranty?"
+      ],
+      [
+        "agent",
+        "Yes. The TrailMaster X4 comes with a 2-year limited warranty against manufacturing defects."
+      ]
+    ]
+  }
+}

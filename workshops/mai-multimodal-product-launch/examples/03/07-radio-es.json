@@ -1,0 +1,28 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.01,
+  "clip": "07-radio-es",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    }
+  },
+  "reply": {
+    "durationMilliseconds": 20329,
+    "combinedPhrases": [
+      {
+        "text": "¿Lluvia en el pronóstico? Que venga. La Trailmaster X4 de Outdoor Living es para 4 personas, se sostiene sola y trae su propio doble techo. Tu casa, en cualquier lugar, por 250 dólares. Encuéntrala en Contoso Outdoors."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 20329,
+        "text": "¿Lluvia en el pronóstico? Que venga. La Trailmaster X4 de Outdoor Living es para 4 personas, se sostiene sola y trae su propio doble techo. Tu casa, en cualquier lugar, por 250 dólares. Encuéntrala en Contoso Outdoors.",
+        "locale": "es",
+        "confidence": 0
+      }
+    ]
+  }
+}

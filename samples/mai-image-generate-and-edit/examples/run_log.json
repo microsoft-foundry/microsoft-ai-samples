@@ -1,0 +1,42 @@
+{
+  "01-mug-studio": {
+    "model": "MAI-Image-2.7",
+    "seconds": 25.9,
+    "size": "1024×1024"
+  },
+  "02-square": {
+    "model": "MAI-Image-2.7",
+    "seconds": 29.4,
+    "size": "1024×1024"
+  },
+  "02-landscape": {
+    "model": "MAI-Image-2.7",
+    "seconds": 41.4,
+    "size": "2048×1536"
+  },
+  "02-portrait": {
+    "model": "MAI-Image-2.7",
+    "seconds": 42.8,
+    "size": "1536×2048"
+  },
+  "03-auto-shape": {
+    "model": "MAI-Image-2.7",
+    "seconds": 35.8,
+    "size": "1672×2508"
+  },
+  "04-mug-edited": {
+    "model": "MAI-Image-2.7",
+    "seconds": 19.7,
+    "size": "1024×1024"
+  },
+  "05-car2-edited": {
+    "model": "MAI-Image-2.7",
+    "seconds": 23.9,
+    "size": "768×1360"
+  },
+  "05-cluttered-room-edited": {
+    "model": "MAI-Image-2.7",
+    "seconds": 26.2,
+    "size": "1024×1024"
+  }
+}

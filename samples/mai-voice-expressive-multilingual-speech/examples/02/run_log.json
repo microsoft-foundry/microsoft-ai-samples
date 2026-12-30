@@ -1,0 +1,101 @@
+{
+  "01-gallery-01-en-US": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 2.17,
+    "total": 2.29,
+    "audio_seconds": 3.84,
+    "text": "Welcome. Your museum tour begins in the central gallery.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\">Welcome. Your museum tour begins in the central gallery.</voice></speak>"
+  },
+  "01-gallery-02-es-MX": {
+    "voice": "es-MX-Valeria:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.68,
+    "total": 1.85,
+    "audio_seconds": 4.94,
+    "text": "Bienvenidos. Su recorrido por el museo comienza en la galería central.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"es-MX\"><voice name=\"es-MX-Valeria:MAI-Voice-2.1\">Bienvenidos. Su recorrido por el museo comienza en la galería central.</voice></speak>"
+  },
+  "01-gallery-03-fr-FR": {
+    "voice": "fr-FR-Soleil:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.66,
+    "total": 1.87,
+    "audio_seconds": 5.56,
+    "text": "Bienvenue. Votre visite du musée commence dans la galerie centrale.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"fr-FR\"><voice name=\"fr-FR-Soleil:MAI-Voice-2.1\">Bienvenue. Votre visite du musée commence dans la galerie centrale.</voice></speak>"
+  },
+  "01-gallery-04-de-DE": {
+    "voice": "de-DE-Mia:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.63,
+    "total": 1.82,
+    "audio_seconds": 5.68,
+    "text": "Willkommen. Ihr Museumsrundgang beginnt in der zentralen Galerie.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"de-DE\"><voice name=\"de-DE-Mia:MAI-Voice-2.1\">Willkommen. Ihr Museumsrundgang beginnt in der zentralen Galerie.</voice></speak>"
+  },
+  "01-gallery-05-hi-IN": {
+    "voice": "hi-IN-Kavya:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.91,
+    "total": 2.12,
+    "audio_seconds": 5.71,
+    "text": "स्वागत है। आपका संग्रहालय भ्रमण केंद्रीय दीर्घा से शुरू होता है।",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"hi-IN\"><voice name=\"hi-IN-Kavya:MAI-Voice-2.1\">स्वागत है। आपका संग्रहालय भ्रमण केंद्रीय दीर्घा से शुरू होता है।</voice></speak>"
+  },
+  "02-code-switch-hi-en": {
+    "voice": "hi-IN-Dhruv:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.73,
+    "total": 1.96,
+    "audio_seconds": 6.29,
+    "text": "आज की workshop में हम responsible AI के तीन practical checks सीखेंगे।",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"hi-IN\"><voice name=\"hi-IN-Dhruv:MAI-Voice-2.1\">आज की workshop में हम responsible AI के तीन practical checks सीखेंगे।</voice></speak>"
+  },
+  "02-code-switch-es-en": {
+    "voice": "es-MX-Valeria:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.6,
+    "total": 1.75,
+    "audio_seconds": 4.43,
+    "text": "La reunión empieza a las nueve, so please bring the final design notes.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"es-MX\"><voice name=\"es-MX-Valeria:MAI-Voice-2.1\">La reunión empieza a las nueve, so please bring the final design notes.</voice></speak>"
+  },
+  "03-narration-01": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.58,
+    "total": 1.79,
+    "audio_seconds": 5.6,
+    "text": "At dawn, the field station woke to the sound of rain moving across the roof.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\">At dawn, the field station woke to the sound of rain moving across the roof.</voice></speak>"
+  },
+  "03-narration-02": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.64,
+    "total": 1.86,
+    "audio_seconds": 5.68,
+    "text": "The overnight sensors had captured an unusual temperature shift along the wetlands.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\">The overnight sensors had captured an unusual temperature shift along the wetlands.</voice></speak>"
+  },
+  "03-narration-03": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.65,
+    "total": 1.86,
+    "audio_seconds": 7.66,
+    "text": "Before collecting new samples, the team compared the readings with the previous week and marked two locations for inspection.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\">Before collecting new samples, the team compared the readings with the previous week and marked two locations for inspection.</voice></speak>"
+  },
+  "03-narration-04": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.95,
+    "total": 2.16,
+    "audio_seconds": 5.26,
+    "text": "By noon, the weather had cleared, and the revised map was ready for the next survey crew.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\">By noon, the weather had cleared, and the revised map was ready for the next survey crew.</voice></speak>"
+  }
+}

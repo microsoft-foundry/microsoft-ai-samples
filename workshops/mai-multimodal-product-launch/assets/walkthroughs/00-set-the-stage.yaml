@@ -1,0 +1,65 @@
+# Speaker notes for a 3-minute walkthrough of 00 · One tent, one launch.
+# Build the deck:  .venv/bin/python .github/skills/notebook-walkthrough/scripts/build_deck.py assets/walkthroughs/00-set-the-stage.yaml
+# Run the notebook in replay mode first, so the deck shows saved outputs.
+notebook: ../../00-set-the-stage.ipynb
+title: "00 · One tent, one launch"
+minutes: 3
+skip: ["## 0.8"]
+
+title_notes: |
+  This is the start of the workshop. One made-up company, one tent, one launch.
+  In three minutes you'll see the story, which model does which job, and how to follow along without Azure.
+
+closing_notes: |
+  Thanks for watching. Scan the code to get the workshop. Every notebook runs in replay mode, so you can
+  read the saved results first. Next, in notebook one, we draw the TrailMaster X4.
+
+slides:
+  - cells: ["## 0.1"]
+    notes: |
+      Contoso Outdoors sells camping gear, and it's relaunching one tent, the TrailMaster X4.
+      These facts come from the product manual we use all through the workshop.
+      Look at the note at the bottom. The manual says water-resistant, then a few lines later, waterproof.
+      An ad should promise the weaker claim, so we say water-resistant, with a rainfly. Remember that one.
+      It comes back at the very end.
+
+  - cells: ["## 0.2"]
+    notes: |
+      A launch is many small jobs, and each job needs a different kind of model.
+      Pictures, voice, transcription, code, a short film, and a final check of every claim.
+      The notebooks follow one story in order, and each builds on the one before.
+      One model here isn't from Microsoft: the video model in notebook five comes from fal, through Foundry.
+
+  - cells: ["## 0.3"]
+    notes: |
+      Most MAI models come in two versions: standard, and Flash, which is faster and cheaper.
+      The question we keep asking is which jobs really need the big one.
+      We don't take this table on trust. Each notebook runs both on the same job, and you decide.
+
+  - cells: ["## 0.4"]
+    notes: |
+      This is the web team's napkin sketch of the new store. Box four is where the support chatbot will live.
+      Try reading every word. Some are hard. A model has the same trouble,
+      so in notebook four we ask it to say what it couldn't read, instead of guessing.
+
+  - cells: ["## 0.5"]
+    notes: |
+      You don't need Azure to start. Notebooks one and four come pre-run, so you can read their results for free.
+      Running live means one setup script, then switching the mode to live.
+      The live times here are estimates.
+
+  - cells: ["## 0.6", {cell: "00-007", show: output}]
+    notes: |
+      This cell doesn't call Azure. It checks which settings exist, and never prints their values.
+      On this machine nothing is deployed, so every live run shows a warning,
+      but most notebooks still have saved results to read.
+
+  - cells: [{cell: "00-008"}]
+    notes: |
+      Here's what to check in that output. And note the honest limit:
+      a tick only means a setting is there, not that your sign-in works. The first live cell is the real test.
+
+  - cells: ["## 0.7"]
+    notes: |
+      Last, the ground rules. Show, don't tell. Judge each result with a checklist. Expect your run to differ from ours.
+      Name what went wrong. Check what's still in preview. And tell people when a voice or a picture was made by AI.

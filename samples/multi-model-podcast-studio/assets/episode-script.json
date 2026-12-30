@@ -37,7 +37,7 @@
           "host": "harper",
           "style": null,
           "cites": [],
-          "text": "That's right. MAI-Voice-2.1 is speaking, MAI-Transcribe-2 will check our words, and MAI-Image-2.6-Flash drew the pictures."
+          "text": "That's right. MAI-Voice-2.1 is speaking, MAI-Transcribe-2.5 will check our words, and MAI-Image-2.7-Flash drew the pictures."
         },
         {
           "id": "s0l4",
@@ -123,7 +123,7 @@
           "host": "harper",
           "style": null,
           "cites": [],
-          "text": "Second card, MAI-Transcribe-2. The question here is what we can ask it to return."
+          "text": "Second card, MAI-Transcribe-2.5. The question here is what we can ask it to return."
         },
         {
           "id": "s2l2",
@@ -148,7 +148,7 @@
           "cites": [
             "transcribe.t2"
           ],
-          "text": "It also supports keyword biasing for domain-specific terms."
+          "text": "It also supports keyword biasing, up to 10,000 words, for domain-specific terms."
         },
         {
           "id": "s2l5",
@@ -173,14 +173,14 @@
           "cites": [
             "transcribe.t4"
           ],
-          "text": "Watch the price line, though. It says early-bird pricing of $0.10 per hour of audio."
+          "text": "Now the price line. It says $0.10 per hour of audio."
         },
         {
           "id": "s2l8",
           "host": "grant",
           "style": null,
           "cites": [],
-          "text": "Early-bird suggests it may change, so we check before budgeting."
+          "text": "Prices can change, so we check the pricing page before budgeting."
         },
         {
           "id": "s2l9",
@@ -205,7 +205,7 @@
           "cites": [
             "image.i1"
           ],
-          "text": "Third card, MAI-Image-2.6-Flash. Here the price line doesn't give a number. It says pricing is based on deployment type and tokens used."
+          "text": "Third card, MAI-Image-2.7-Flash. Here the price line doesn't give a number. It says pricing is based on deployment type and tokens used."
         },
         {
           "id": "s3l2",
@@ -221,7 +221,7 @@
           "cites": [
             "image.i2"
           ],
-          "text": "The card also caps output at 2,359,296 pixels, which is 1536 by 1536."
+          "text": "The card also caps output at 4,194,304 pixels in total, which is 2048 by 2048."
         },
         {
           "id": "s3l4",

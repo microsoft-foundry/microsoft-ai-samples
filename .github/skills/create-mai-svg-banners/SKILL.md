@@ -19,14 +19,20 @@ typography, and layout rules; this one turns them into code.
 | [scripts/make_banner.py](./scripts/make_banner.py) | Generator. Python standard library only |
 | [art/](./art/) | Reusable illustrations, each a standalone 680 × 680 SVG |
 | [examples/repo-readme.json](./examples/repo-readme.json) | Sample: the repository README banner, restyled. Output: [art/examples/repo-readme-banner.svg](./art/examples/repo-readme-banner.svg) |
-| [examples/workshop-mai-multimodal-product-launch.json](./examples/workshop-mai-multimodal-product-launch.json) | The six workshop notebook banners |
+| [examples/workshop-mai-multimodal-product-launch.json](./examples/workshop-mai-multimodal-product-launch.json) | The six workshop notebook banners (strips) |
+| [examples/release-samples.json](./examples/release-samples.json) | The release sample notebook banners (strips) |
 
 ## 1. Gather the brief
 
 Use what the user already gave; ask only for what's missing:
 
-- **Size:** width × height in pixels. Width ≥ height gives a side-by-side layout (text left,
-  art right). Taller than wide gives a stacked layout (text on top, art below).
+- **Size:** width × height in pixels. Three layouts follow from the shape:
+  - **Strip** (at least 4 × as wide as tall, typically **1600 × 240**): a signpost for the top of a
+    notebook. One-line title, one-line subtitle, small art on the right, an accent rule along the
+    bottom. Eyebrow and footer are ignored. **Use this for every notebook banner**, so the
+    notebook itself stays the focus.
+  - **Poster** (width ≥ height): side by side, text left and art right. For README headers and covers.
+  - **Stacked** (taller than wide): text on top, art below.
 - **Wording:** any of eyebrow label, title, subtitle, and footer. Use the user's exact
   strings, capitalization, and punctuation. Don't invent slogans, labels, or endorsements.
 - **Art:** a preset from [art/](./art/), a new illustration, or none.
@@ -40,9 +46,10 @@ One banner, or a `defaults` object plus a `banners` list. Each banner merges ove
 | --- | --- | --- |
 | `out` | yes | Output path, relative to `--out-dir` (default: the spec's folder) |
 | `width`, `height` | yes | Pixels |
-| `title` | yes | String (auto-wrapped) or list of lines (exact breaks) |
+| `title` | yes | String (auto-wrapped) or list of lines (exact breaks). Strips: one short line |
 | `subtitle` | no | String or list of lines; set in italic serif |
-| `eyebrow`, `footer` | no | Small monospace labels |
+| `eyebrow`, `footer` | no | Small monospace labels (poster and stacked only) |
+| `layout` | no | `strip` or `poster`. Defaults to `strip` when width ≥ 4 × height |
 | `art` | no | Preset name (for example `tent-lake`) or a path to an `.svg` |
 | `background` | no | `light` or `dark` |
 | `alt` | no | Accessible label. Defaults to eyebrow, title, and subtitle |

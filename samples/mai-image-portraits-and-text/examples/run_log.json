@@ -1,0 +1,17 @@
+{
+  "01-portrait": {
+    "model": "MAI-Image-2.7",
+    "seconds": 38.9,
+    "size": "768×1024"
+  },
+  "02-signage": {
+    "model": "MAI-Image-2.7",
+    "seconds": 26.1,
+    "size": "1024×768"
+  },
+  "03-scene": {
+    "model": "MAI-Image-2.7",
+    "seconds": 29.3,
+    "size": "1024×1024"
+  }
+}

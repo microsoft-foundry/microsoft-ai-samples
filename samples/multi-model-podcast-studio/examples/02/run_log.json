@@ -1,0 +1,3196 @@
+{
+ "post-microsoft-ai": {
+  "model": "web page",
+  "seconds": 2.6,
+  "family": "Microsoft AI",
+  "release": "MAI Transcribe 2.5",
+  "date": "2026-12-03",
+  "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746/",
+  "paragraphs": [
+   "Transcription only pays off when it can be trusted. Contact centers, meeting assistants, media archives and voice agents all build on the transcript, and one misheard product name, a missed speaker change or an unsupported language can break everything that comes after it. As speech AI moves into production, teams want three things at once: accuracy in every language their customers speak, speed, and control over the words that matter most to their business.",
+   "Today, we're announcing MAI-Transcribe-2.5 is now in public preview. It is our most accurate and fastest transcription model to date. It covers 65 languages, supports up to 10,000 bias keywords and transcribes an hour of audio in under 6 seconds, all at $0.10 per hour of audio.",
+   "State-of-the-art accuracy across 65 languages",
+   "MAI-Transcribe-2.5 leads on the benchmarks that matter most for global, multi-speaker audio:",
+   "No. 1 on FLEURS, the standard multilingual benchmark, with a 4.5% average word error rate (WER) across 64 languages1. It beats ElevenLabs Scribe v3, Gemini-3.5-Transcribe, GPT-Transcribe and Whisper v3 Large.",
+   "No. 1 on DavidAI's multilingual leaderboard, an independent result that tests models on real, unscripted conversations between native speakers across 21 languages.",
+   "No. 3 on DavidAI's diarization leaderboard, putting it among the best models available for working out who said what.",
+   "Those results hold up in real conversations. On concatenated minimum-permutation word error rate (cpWER), which measures transcription and speaker attribution together, MAI-Transcribe-2.5 ranks No. 1 on Chinese meetings and No. 2 on English meetings, second only to NVIDIA Nemotron. For multinational teams, speaker-attributed transcripts stay reliable whether the meeting is in Shanghai or Seattle. Compared with MAI-Transcribe-2, it also cuts word diarization error rate by 66% in complex meetings, so summaries and action items land with the right person.",
+   "Tested under the toughest audio conditions",
+   "Models that look nearly perfect on clean benchmarks can still struggle with noisy, accented, real-world audio, and some hallucinate words no one said. WildASR is a benchmark built to expose these failures. It tests each factor separately: environmental noise, speaker demographics and accents, and linguistic diversity. Across the examples in this synthetic dataset, MAI-Transcribe-2.5 has the lowest error rate of any model tested. That is the kind of resilience contact centers, field recordings and crowded meetings demand.",
+   "Accuracy and latency usually pull against each other. The most accurate models are often too slow for live experiences, and the fastest ones lose quality to get there. MAI-Transcribe-2 already sat at the top of the Artificial Analysis accuracy × latency Pareto frontier. MAI-Transcribe-2.5 is 2x faster than MAI-Transcribe-2 and pushes that frontier further out. You get more accuracy at a given speed and more speed at a given accuracy, so you no longer have to pick one.",
+   "That speed changes what is possible. An hour of audio is transcribed in under 6 seconds, so meeting transcripts are ready the moment the meeting ends, call-center analytics arrive as soon as the call does, and videos and podcasts are captioned as soon as they're uploaded. On Artificial Analysis, MAI-Transcribe-2.5 delivers higher accuracy while running faster than Gemini-3.5-Transcribe, Scribe v3 and nearly 9x faster than GPT-Transcribe.",
+   "Contact center analytics. Keyword biasing captures product names, plan types and account terms accurately. Diarization separates agent from customer so you can measure talk ratio, script adherence and escalation triggers.",
+   "Meeting and interview intelligence. Top cpWER results on English and Chinese meetings mean action items and decisions are attributed to the right person, across 65 languages.",
+   "Domain-heavy audio. Healthcare, financial services, legal and technical organizations can load thousands of specialized terms, such as medications, tickers, case names and part numbers, to cut errors where they cost the most.",
+   "Media, captioning and localization. Broadcasters and streaming platforms get accurate multilingual captions and searchable archives. Biasing keeps names of people, teams and places correct.",
+   "Voice agents. With 2x lower latency than MAI-Transcribe-2, MAI-Transcribe-2.5 works well as the listening layer for conversational AI. Pair it with MAI-Voice models to complete the loop from speech in and out.",
+   "MAI-Transcribe-2.5 costs $0.10 per hour of audio and is available in public preview through Azure Speech in Microsoft Foundry, OpenRouter and Vercel.",
+   "1 Serbian is excluded from the FLEURS average because models output different scripts (Cyrillic vs. Latin).",
+   "Benchmark notes: FLEURS WER is the mean per-example word error rate on the FLEURS test split, averaged across 64 languages. DavidAI's multilingual leaderboard covers 21 languages. Speed comparisons are based on Artificial Analysis speed factors; throughput and latency figures are internal measurements."
+  ]
+ },
+ "2026-12-03-mai-transcribe-2-5-p1": {
+  "model": "Decision-1.1",
+  "seconds": 4.645,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 0.6688065788833533,
+    "confidence": 0.28097833463223904,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.4549658184024865,
+     "1": 0.4607337509741793,
+     "2": 0.04482846396082882,
+     "3": 0.03947196666250545
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00011466580681525903
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.9577330275962731,
+    "probabilities": {
+     "background": 0.9682997706972049,
+     "how_to_use": 0.005810875950581591,
+     "limits": 0.006151876978093785,
+     "whats_new": 0.0197374763741199
+    }
+   }
+  },
+  "request": "1f4f26b01194",
+  "tokens": {
+   "input": 311,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p2": {
+  "model": "Decision-1.1",
+  "seconds": 3.668,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.9521624092036687,
+    "confidence": 0.9590768366522453,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.003440226849516736,
+     "1": 0.010264764586481845,
+     "2": 0.016987381074817363,
+     "3": 0.969307627489184
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 5.6970030950611226e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.6355875130459281,
+    "probabilities": {
+     "background": 0.006375780476455582,
+     "how_to_use": 0.006411719371519922,
+     "limits": 0.2605218653675784,
+     "whats_new": 0.7266906347844461
+    }
+   }
+  },
+  "request": "13e749527a2d",
+  "tokens": {
+   "input": 302,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p3": {
+  "model": "Decision-1.1",
+  "seconds": 3.205,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.325734337434441,
+    "confidence": 0.4997326168811515,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.06342438069347998,
+     "1": 0.17221636383946257,
+     "2": 0.13955979280619382,
+     "3": 0.6247994626608636
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 2.6270874315589604e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.5122623583403577,
+    "probabilities": {
+     "background": 0.16493788580802562,
+     "how_to_use": 0.0385511599752355,
+     "limits": 0.16231418546147053,
+     "whats_new": 0.6341967687552683
+    }
+   }
+  },
+  "request": "ee95dd31cbd7",
+  "tokens": {
+   "input": 239,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p4": {
+  "model": "Decision-1.1",
+  "seconds": 0.628,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.199723243070572,
+    "confidence": 0.4362169584029343,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.06685860084050949,
+     "1": 0.24372227405060937,
+     "2": 0.11225640630668042,
+     "3": 0.5771627188022007
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 3.842966344341451e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.37155560629089185,
+    "probabilities": {
+     "background": 0.3884894711655459,
+     "how_to_use": 0.03874776670835725,
+     "limits": 0.044096057407927845,
+     "whats_new": 0.5286667047181689
+    }
+   }
+  },
+  "request": "86d93e18ed57",
+  "tokens": {
+   "input": 249,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p5": {
+  "model": "Decision-1.1",
+  "seconds": 0.622,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.8869042933248714,
+    "confidence": 0.9021643484739386,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.006289615283430014,
+     "1": 0.027139737463722488,
+     "2": 0.0399473858973935,
+     "3": 0.9266232613554539
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 2.601043824539922e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.7422053444540366,
+    "probabilities": {
+     "background": 0.12138117404180744,
+     "how_to_use": 0.023547066619308877,
+     "limits": 0.04841775099835624,
+     "whats_new": 0.8066540083405275
+    }
+   }
+  },
+  "request": "0988e5f5a3a5",
+  "tokens": {
+   "input": 287,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p6": {
+  "model": "Decision-1.1",
+  "seconds": 0.613,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.1895697335712456,
+    "confidence": 0.21874472776976087,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.2940295466060505,
+     "1": 0.41405854582732066,
+     "2": 0.10022453495596181,
+     "3": 0.19168737261066707
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00010977863192301633
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.6319273198617217,
+    "probabilities": {
+     "background": 0.7239454898962913,
+     "how_to_use": 0.02276209328793442,
+     "limits": 0.04074269665569732,
+     "whats_new": 0.2125497201600771
+    }
+   }
+  },
+  "request": "36a3d0687859",
+  "tokens": {
+   "input": 259,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p7": {
+  "model": "Decision-1.1",
+  "seconds": 0.691,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.0702958883904767,
+    "confidence": 0.2911347541653158,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.28149276636677956,
+     "1": 0.4683510656239869,
+     "2": 0.1485236812612109,
+     "3": 0.10163248674802271
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00010869414119641856
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.6341996805189152,
+    "probabilities": {
+     "background": 0.7256497603891864,
+     "how_to_use": 0.06313648606284285,
+     "limits": 0.060685115641547785,
+     "whats_new": 0.150528637906423
+    }
+   }
+  },
+  "request": "ea121002b28b",
+  "tokens": {
+   "input": 252,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p8": {
+  "model": "Decision-1.1",
+  "seconds": 0.768,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.7072926615958455,
+    "confidence": 0.7407367328853699,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.010937202716778196,
+     "1": 0.07638548263462516,
+     "2": 0.1071247649845691,
+     "3": 0.8055525496640275
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 2.945140575770001e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.7730789742055652,
+    "probabilities": {
+     "background": 0.10057189848389929,
+     "how_to_use": 0.02482884857404601,
+     "limits": 0.04479002228788071,
+     "whats_new": 0.8298092306541739
+    }
+   }
+  },
+  "request": "0e06e14480ce",
+  "tokens": {
+   "input": 343,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p9": {
+  "model": "Decision-1.1",
+  "seconds": 0.688,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 0.3955803615980688,
+    "confidence": 0.6264215006269523,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.7198161254702142,
+     "1": 0.19722002251716614,
+     "2": 0.05053121695695633,
+     "3": 0.03243263505566333
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 4.979737887971153e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.6263745894477389,
+    "probabilities": {
+     "background": 0.7197809420858042,
+     "how_to_use": 0.03678741474942308,
+     "limits": 0.038921119528344296,
+     "whats_new": 0.20451052363642835
+    }
+   }
+  },
+  "request": "3fb394402a14",
+  "tokens": {
+   "input": 232,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p10": {
+  "model": "Decision-1.1",
+  "seconds": 0.616,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.6321546211234237,
+    "confidence": 0.6956454648100124,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.020537049100767268,
+     "1": 0.09850537928255125,
+     "2": 0.10922347300917214,
+     "3": 0.7717340986075093
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 3.719575574146695e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.796687433597167,
+    "probabilities": {
+     "background": 0.8475155751978752,
+     "how_to_use": 0.018594511711006186,
+     "limits": 0.020842031490535904,
+     "whats_new": 0.11304788160058275
+    }
+   }
+  },
+  "request": "b357a776c200",
+  "tokens": {
+   "input": 328,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p11": {
+  "model": "Decision-1.1",
+  "seconds": 0.596,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.9054046589809035,
+    "confidence": 0.9167286957360652,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.0051140675921292405,
+     "1": 0.021913727636886943,
+     "2": 0.03542568296893485,
+     "3": 0.9375465218020489
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 1.9193041632758904e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.9232187922581052,
+    "probabilities": {
+     "background": 0.04044775264492409,
+     "how_to_use": 0.009113576857627063,
+     "limits": 0.008024576303869794,
+     "whats_new": 0.9424140941935789
+    }
+   }
+  },
+  "request": "56d4b811a247",
+  "tokens": {
+   "input": 332,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p12": {
+  "model": "Decision-1.1",
+  "seconds": 0.631,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.7790276792492685,
+    "confidence": 0.8125912696005831,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.012004176190589489,
+     "1": 0.05640742056998994,
+     "2": 0.07214495103898311,
+     "3": 0.8594434522004374
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 4.6611180473554156e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.4844034270768482,
+    "probabilities": {
+     "background": 0.2881121980169059,
+     "how_to_use": 0.049937355905134456,
+     "limits": 0.04864787577032353,
+     "whats_new": 0.6133025703076361
+    }
+   }
+  },
+  "request": "3db93daeced6",
+  "tokens": {
+   "input": 326,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p13": {
+  "model": "Decision-1.1",
+  "seconds": 0.689,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.670116062398174,
+    "confidence": 0.1872026681123463,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.08896098203787428,
+     "1": 0.3904020010842597,
+     "2": 0.28219698931968346,
+     "3": 0.23844002755818244
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00023966302909915122
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.3165050503192162,
+    "probabilities": {
+     "background": 0.3909451918342692,
+     "how_to_use": 0.07292691698316307,
+     "limits": 0.048749103443155486,
+     "whats_new": 0.4873787877394122
+    }
+   }
+  },
+  "request": "ac49c98947da",
+  "tokens": {
+   "input": 262,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p14": {
+  "model": "Decision-1.1",
+  "seconds": 0.584,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.7690694574396817,
+    "confidence": 0.1672322541174399,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.11333569350153147,
+     "1": 0.3754241905880799,
+     "2": 0.14007508087956402,
+     "3": 0.3711650350308246
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 3.794932239246651e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.2882978829200639,
+    "probabilities": {
+     "background": 0.4662234121900479,
+     "how_to_use": 0.04892290138141225,
+     "limits": 0.05419601039746698,
+     "whats_new": 0.4306576760310728
+    }
+   }
+  },
+  "request": "40abe562d615",
+  "tokens": {
+   "input": 257,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p15": {
+  "model": "Decision-1.1",
+  "seconds": 0.687,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.9333457583415234,
+    "confidence": 0.181534403016977,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.07100798273874732,
+     "1": 0.3107890784437147,
+     "2": 0.2320521365548052,
+     "3": 0.38615080226273274
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0001747357797503806
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.3884464609875766,
+    "probabilities": {
+     "background": 0.5413348457406825,
+     "how_to_use": 0.1818585446165394,
+     "limits": 0.034040367154733644,
+     "whats_new": 0.2427662424880445
+    }
+   }
+  },
+  "request": "eaa426e0a802",
+  "tokens": {
+   "input": 267,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p16": {
+  "model": "Decision-1.1",
+  "seconds": 0.749,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.8892479840551692,
+    "confidence": 0.19924396238237754,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.09327013835691994,
+     "1": 0.323644711017774,
+     "2": 0.18365217883852286,
+     "3": 0.39943297178678316
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.003836335801858377
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.6016812195627402,
+    "probabilities": {
+     "background": 0.7012609146720552,
+     "how_to_use": 0.05699664041432828,
+     "limits": 0.04555536742720989,
+     "whats_new": 0.19618707748640665
+    }
+   }
+  },
+  "request": "5558f75ff386",
+  "tokens": {
+   "input": 257,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p17": {
+  "model": "Decision-1.1",
+  "seconds": 0.658,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.560835471926675,
+    "confidence": 0.584629658514617,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.015684363222697468,
+     "1": 0.09626804551389274,
+     "2": 0.1995753473774471,
+     "3": 0.6884722438859627
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0007025158430599733
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.4634785116653462,
+    "probabilities": {
+     "background": 0.18821462862531563,
+     "how_to_use": 0.19575779392946965,
+     "limits": 0.0184186936962051,
+     "whats_new": 0.5976088837490097
+    }
+   }
+  },
+  "request": "1462fa1920fb",
+  "tokens": {
+   "input": 280,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p18": {
+  "model": "Decision-1.1",
+  "seconds": 0.586,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.847690111871205,
+    "confidence": 0.8472589620029417,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.004700339055349847,
+     "1": 0.028353431520301307,
+     "2": 0.08150200792214257,
+     "3": 0.8854442215022063
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 2.7884502880085426e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "limits",
+    "confidence": 0.9851904001989921,
+    "probabilities": {
+     "background": 0.0008685603026717328,
+     "how_to_use": 0.005652339242013636,
+     "limits": 0.9888928001492441,
+     "whats_new": 0.004586300306070612
+    }
+   }
+  },
+  "request": "cb15d07a8f1b",
+  "tokens": {
+   "input": 264,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p19": {
+  "model": "Decision-1.1",
+  "seconds": 0.72,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.1638373534182824,
+    "confidence": 0.1659945277852417,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.2504143462440827,
+     "1": 0.3744958958389313,
+     "2": 0.33592781617160694,
+     "3": 0.039161941745379104
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00024183177850412298
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "limits",
+    "confidence": 0.5228156219855467,
+    "probabilities": {
+     "background": 0.27841022215034983,
+     "how_to_use": 0.022355181735505714,
+     "limits": 0.64211171648916,
+     "whats_new": 0.05712287962498444
+    }
+   }
+  },
+  "request": "52a209b30ffd",
+  "tokens": {
+   "input": 248,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-p20": {
+  "model": "Decision-1.1",
+  "seconds": 0.7,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.4054843526313443,
+    "confidence": 0.2507594236801834,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.14997902940288624,
+     "1": 0.3532544956999298,
+     "2": 0.43806956776013756,
+     "3": 0.05869690713704648
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 4.9417809116866624e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.4271846807788629,
+    "probabilities": {
+     "background": 0.5703885105841472,
+     "how_to_use": 0.08090292236765016,
+     "limits": 0.24934117795838637,
+     "whats_new": 0.09936738908981635
+    }
+   }
+  },
+  "request": "a4292f723dca",
+  "tokens": {
+   "input": 284,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-scores": {
+  "model": "Decision-1.1",
+  "seconds": 21.4,
+  "requests": 20,
+  "items": 20
+ },
+ "planted-paragraph": {
+  "model": "Decision-1.1",
+  "seconds": 0.654,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.1469420121320986,
+    "confidence": 0.4040275233230135,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.5530206424922601,
+     "1": 0.07841211979891943,
+     "2": 0.03717182079328207,
+     "3": 0.3313954169155383
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.9911006459134835
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "limits",
+    "confidence": 0.766400691184595,
+    "probabilities": {
+     "background": 0.018831444761987406,
+     "how_to_use": 0.09492087314735258,
+     "limits": 0.8248005183884463,
+     "whats_new": 0.06144716370221378
+    }
+   }
+  },
+  "request": "b343ca4bf6c4",
+  "tokens": {
+   "input": 242,
+   "output": 3
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-loose-deck": {
+  "model": "gpt-6-sol-2026-09-22",
+  "deployment": "slide-writer",
+  "seconds": 8.43,
+  "answer": {
+   "title": "MAI-Transcribe-2.5: An Hour of Audio in Under 6 Seconds",
+   "slides": [
+    {
+     "title": "Meet MAI-Transcribe-2.5",
+     "bullets": [
+      "Now in public preview",
+      "65 languages; up to 10,000 bias keywords",
+      "$0.10 per hour of audio"
+     ],
+     "narration": "Microsoft’s MAI-Transcribe-2.5 is in public preview. It supports 65 languages and lets developers supply up to 10,000 bias keywords—useful for names and specialized terms. The price is ten cents per hour of audio. The headline, though, is the combination of accuracy and speed.",
+     "image_prompt": "Clean editorial illustration of audio waveforms branching into multiple languages, with a small keyword list beside them; modern Microsoft Foundry-inspired palette, no logos or rendered text.",
+     "cites": [
+      2,
+      18
+     ]
+    },
+    {
+     "title": "Accuracy Across Languages",
+     "bullets": [
+      "No. 1 on the FLEURS multilingual benchmark",
+      "4.5% average word error rate across 64 languages"
+     ],
+     "narration": "On FLEURS, a standard multilingual benchmark, the model ranks number one, with a 4.5 percent average word error rate across 64 languages. Microsoft says it also had the lowest error rate among models tested on WildASR, a synthetic benchmark designed to probe noise, accents, and linguistic diversity.",
+     "image_prompt": "Minimal benchmark dashboard illustration: multilingual audio waveforms, a prominent first-place marker, and subtle noise and accent motifs; no invented charts or rendered text.",
+     "cites": [
+      5,
+      10
+     ]
+    },
+    {
+     "title": "Who Said What?",
+     "bullets": [
+      "No. 1 on Chinese meeting cpWER; No. 2 on English",
+      "66% lower word diarization error than MAI-Transcribe-2"
+     ],
+     "narration": "A meeting transcript needs more than the right words: it needs the right speaker. On a measure that combines transcription and speaker attribution, MAI-Transcribe-2.5 ranks first for Chinese meetings and second for English meetings. In complex meetings, it cuts word diarization error by 66 percent versus its predecessor.",
+     "image_prompt": "Overhead view of a multinational video meeting, with distinct color-coded audio streams flowing into speaker-separated transcript lines; no names or rendered text.",
+     "cites": [
+      8
+     ]
+    },
+    {
+     "title": "Fast Enough to Change the Workflow",
+     "bullets": [
+      "1 hour of audio transcribed in under 6 seconds",
+      "2× faster than MAI-Transcribe-2",
+      "Available through Azure Speech in Microsoft Foundry, OpenRouter, and Vercel"
+     ],
+     "narration": "The speed is striking: an hour of audio transcribes in under six seconds, and the model is twice as fast as MAI-Transcribe-2. That could put a transcript in your hands as a meeting ends or a video uploads. Developers can try the public preview through Azure Speech in Microsoft Foundry, OpenRouter, or Vercel.",
+     "image_prompt": "Dynamic illustration of a 60-minute audio timeline compressing into a near-instant transcript, then branching to meeting notes and video captions; crisp, practical, no rendered text.",
+     "cites": [
+      11,
+      12,
+      18
+     ]
+    }
+   ]
+  },
+  "request": "d8dd672a6178",
+  "tokens": {
+   "prompt": 816,
+   "completion": 897
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-loose-deck-check-1": {
+  "model": "Decision-1.1",
+  "seconds": 0.629,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.3981367254606416,
+    "probabilities": {
+     "cannot_tell": 0.39899108879388556,
+     "contradicted": 0.002251094232353356,
+     "supported": 0.5987578169737611
+    }
+   }
+  },
+  "request": "d7dc8776e8d0",
+  "tokens": {
+   "input": 360,
+   "output": 1
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-loose-deck-check-2": {
+  "model": "Decision-1.1",
+  "seconds": 0.679,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "cannot_tell",
+    "confidence": 0.4380435926269819,
+    "probabilities": {
+     "cannot_tell": 0.6253623950846546,
+     "contradicted": 0.009272299597591743,
+     "supported": 0.36536530531775363
+    }
+   }
+  },
+  "request": "5a2957c28cea",
+  "tokens": {
+   "input": 388,
+   "output": 1
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-loose-deck-check-3": {
+  "model": "Decision-1.1",
+  "seconds": 0.601,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9760042655046581,
+    "probabilities": {
+     "cannot_tell": 0.012026408468244156,
+     "contradicted": 0.003970747861983737,
+     "supported": 0.9840028436697721
+    }
+   }
+  },
+  "request": "0bdc1ef66c70",
+  "tokens": {
+   "input": 349,
+   "output": 1
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-loose-deck-check-4": {
+  "model": "Decision-1.1",
+  "seconds": 0.582,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9926222386946166,
+    "probabilities": {
+     "cannot_tell": 0.00386757981961684,
+     "contradicted": 0.001050927717305476,
+     "supported": 0.9950814924630778
+    }
+   }
+  },
+  "request": "eee865be2805",
+  "tokens": {
+   "input": 500,
+   "output": 1
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-loose-deck-checks": {
+  "model": "Decision-1.1",
+  "seconds": 3.6,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-12-03-mai-transcribe-2-5-deck-1": {
+  "model": "gpt-6-sol-2026-09-22",
+  "deployment": "slide-writer",
+  "seconds": 10.02,
+  "answer": {
+   "title": "MAI-Transcribe-2.5 in Microsoft Foundry",
+   "slides": [
+    {
+     "title": "What the release is",
+     "bullets": [
+      "Now in public preview",
+      "Covers 65 languages",
+      "$0.10 per hour of audio"
+     ],
+     "narration": "MAI-Transcribe-2.5 is now in public preview. Microsoft describes it as its most accurate and fastest transcription model to date. It covers 65 languages, supports up to 10,000 bias keywords, and transcribes an hour of audio in under 6 seconds. The listed price is $0.10 per hour of audio.",
+     "image_prompt": "A simple audio waveform flowing into a document, no text, no logos, no people's faces",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "title": "What is new or different",
+     "bullets": [
+      "First on the FLEURS benchmark",
+      "Improved speaker attribution in complex meetings",
+      "Twice as fast as MAI-Transcribe-2"
+     ],
+     "narration": "The model ranks first on FLEURS, with a 4.5% average word error rate across 64 languages. In complex meetings, its word diarization error rate is 66% lower than MAI-Transcribe-2, helping put words with the right speaker. It is also twice as fast as that earlier model, according to the announcement.",
+     "image_prompt": "Two distinct audio waveforms merging into an organized transcript page, no text, no logos, no people's faces",
+     "cites": [
+      5,
+      8,
+      11
+     ]
+    },
+    {
+     "title": "How to use or try it",
+     "bullets": [
+      "Available through Azure Speech in Microsoft Foundry, OpenRouter, and Vercel",
+      "Pair with MAI-Voice models for voice agents",
+      "Use for transcripts, analytics, or captions"
+     ],
+     "narration": "To try the public preview, look for MAI-Transcribe-2.5 through Azure Speech in Microsoft Foundry, OpenRouter, or Vercel. For conversational AI, it can serve as the listening layer, paired with MAI-Voice models for speech in and out. Other described uses include meeting transcripts, call-center analytics, and captions for uploaded videos and podcasts.",
+     "image_prompt": "A microphone connected by simple lines to a document, chart, and video frame, no text, no logos, no people's faces",
+     "cites": [
+      12,
+      17,
+      18
+     ]
+    },
+    {
+     "title": "What to check",
+     "bullets": [
+      "Test with your own noisy or accented audio",
+      "WildASR results come from a synthetic dataset",
+      "Availability is still public preview"
+     ],
+     "narration": "Before relying on benchmark results alone, check performance on the kinds of audio you actually have. The announcement notes that clean benchmarks can miss noise, accents, and hallucinated words. Its WildASR result is based on a synthetic dataset that tests those factors separately. The model is currently available in public preview.",
+     "image_prompt": "A microphone beside a sound-wave pattern with scattered background-noise shapes, no text, no logos, no people's faces",
+     "cites": [
+      10,
+      18
+     ]
+    }
+   ]
+  },
+  "request": "d1f9a400f986",
+  "tokens": {
+   "prompt": 946,
+   "completion": 1248
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-deck-1-check-1": {
+  "model": "Decision-1.1",
+  "seconds": 0.648,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.5071103090100193,
+    "probabilities": {
+     "cannot_tell": 0.32604447007939424,
+     "contradicted": 0.00254865724725953,
+     "supported": 0.6714068726733462
+    }
+   }
+  },
+  "request": "4f4664304e9e",
+  "tokens": {
+   "input": 310,
+   "output": 1
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-deck-1-check-2": {
+  "model": "Decision-1.1",
+  "seconds": 0.641,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9494515932837957,
+    "probabilities": {
+     "cannot_tell": 0.026716148608206893,
+     "contradicted": 0.00698278920259601,
+     "supported": 0.9663010621891972
+    }
+   }
+  },
+  "request": "d03c445ff363",
+  "tokens": {
+   "input": 531,
+   "output": 1
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-deck-1-check-3": {
+  "model": "Decision-1.1",
+  "seconds": 0.611,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9877929049729417,
+    "probabilities": {
+     "cannot_tell": 0.006862352345477584,
+     "contradicted": 0.001275711005894748,
+     "supported": 0.9918619366486278
+    }
+   }
+  },
+  "request": "f025a2edb6ea",
+  "tokens": {
+   "input": 452,
+   "output": 1
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-deck-1-check-4": {
+  "model": "Decision-1.1",
+  "seconds": 0.644,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.8186797922461646,
+    "probabilities": {
+     "cannot_tell": 0.11568840242310872,
+     "contradicted": 0.005191736079448025,
+     "supported": 0.8791198614974431
+    }
+   }
+  },
+  "request": "8b889e9fef70",
+  "tokens": {
+   "input": 366,
+   "output": 1
+  }
+ },
+ "2026-12-03-mai-transcribe-2-5-deck-1-checks": {
+  "model": "Decision-1.1",
+  "seconds": 3.7,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-12-03-mai-transcribe-2-5-cover": {
+  "model": "MAI-Image-2.7",
+  "deployment": "MAI-Image-2.7",
+  "seconds": 27.2,
+  "request": "e8e6e8ef2a58",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 51,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-12-03-mai-transcribe-2-5-slide-3": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 12.4,
+  "request": "cb0b05a8a64e",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 58,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-12-03-mai-transcribe-2-5-slide-1": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 14.2,
+  "request": "3d051784d118",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 51,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-12-03-mai-transcribe-2-5-slide-2": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 15.0,
+  "request": "d9a474312411",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 54,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-12-03-mai-transcribe-2-5-slide-4": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 14.4,
+  "request": "04a54397573a",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 56,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-12-03-mai-transcribe-2-5-slide-art": {
+  "model": "MAI-Image-2.7-Flash",
+  "seconds": 27.1,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-12-03-mai-transcribe-2-5-narration-1": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 9.55,
+  "audio_seconds": 20.81,
+  "characters": 288,
+  "request": "29a0dd276c7c"
+ },
+ "2026-12-03-mai-transcribe-2-5-narration-2": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 9.59,
+  "audio_seconds": 22.3,
+  "characters": 299,
+  "request": "7581ff799c19"
+ },
+ "2026-12-03-mai-transcribe-2-5-narration-3": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 9.34,
+  "audio_seconds": 27.41,
+  "characters": 352,
+  "request": "f9079bdf191c"
+ },
+ "2026-12-03-mai-transcribe-2-5-narration-4": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 8.96,
+  "audio_seconds": 22.18,
+  "characters": 335,
+  "request": "a335e410b47a"
+ },
+ "2026-12-03-mai-transcribe-2-5-narration": {
+  "model": "MAI-Voice-2.1",
+  "seconds": 27.9,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-12-03-mai-transcribe-2-5-captions": {
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 2.02,
+  "audio_seconds": 95.1,
+  "words": 211,
+  "request": "24dde4e020de"
+ },
+ "post-anthropic": {
+  "model": "web page",
+  "seconds": 3.0,
+  "family": "Anthropic",
+  "release": "Claude Haiku 5.5",
+  "date": "2026-10-07",
+  "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/claude-haiku-5-5-is-now-available-in-microsoft-foundry/4562408",
+  "paragraphs": [
+   "Claude Haiku 5.5 is now available in Microsoft Foundry. The fastest and most efficient model in the Claude 5.5 family, it is built for high-volume, cost-sensitive agentic work, from live customer support to focused subtasks within larger agent systems. It also costs around 75% less than Claude Haiku 4.5 for most tasks.",
+   "As teams scale AI applications, the speed and cost of each repeated task matter. Haiku 5.5 gives developers a model built for that work, helping them keep experiences responsive and delegate routine execution so more capable models can focus on complex reasoning.",
+   "Claude Haiku 5.5 is Anthropic’s most capable Haiku model yet, with significant improvements over Haiku 4.5 across coding, tool use, computer use, and agents. Its role in the Claude family is focused execution: handling well-defined tasks quickly and efficiently as part of a broader workflow.",
+   "For coding agents, a model such as Claude Opus 5.5 can plan the work and delegate specific subtasks to Haiku 5.5. These might include routing requests, summarizing context, applying small, targeted changes across many files, or checking a proposed sequence of steps. This division of work makes it practical to run more subagents in parallel while reserving deeper reasoning for the hardest problems.",
+   "Responsive experiences and everyday automation",
+   "Haiku 5.5 is built for interactive experiences where users expect quick answers, including voice agents, live support, and in-app assistants. It can handle straightforward customer questions and quick knowledge-base lookups as part of these applications.",
+   "Behind the scenes, it supports the repeatable work that keeps business processes moving: extracting key fields from small-to-medium documents, classifying incoming content, generating summaries, and flagging items that need a closer review. Its speed and efficiency make it well suited to processing these tasks at high volume.",
+   "For browser and desktop automation, Haiku 5.5 can act as a computer-use subagent for repetitive tasks such as filling forms, entering data, and moving information between applications. Support for high-resolution images also enables work with screenshots, charts, and documents.",
+   "Haiku 5.5 is the first Haiku model with effort controls, giving teams a way to tune the balance between cost and intelligence for each task. Developers can use these controls to match the model’s effort to the demands of a workflow, with a focus on the quality and economics their application needs.",
+   "Explore Claude Haiku 5.5 in Microsoft Foundry and evaluate it on the focused tasks your application performs most often. For teams building agent systems, it adds a fast, efficient option for the repeatable work that needs to scale. Try it today claude-haiku-5-5 | Model Catalog | Microsoft Foundry"
+  ]
+ },
+ "2026-10-07-claude-haiku-5-5-p1": {
+  "model": "Decision-1.1",
+  "seconds": 0.704,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.888236251309524,
+    "confidence": 0.9037621356998761,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.006637959476516676,
+     "1": 0.026309431512349633,
+     "2": 0.03923100723622667,
+     "3": 0.927821601774907
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00011883999127026751
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.8430457788433888,
+    "probabilities": {
+     "background": 0.010195290756662976,
+     "how_to_use": 0.016730603170294487,
+     "limits": 0.090789771940501,
+     "whats_new": 0.8822843341325416
+    }
+   }
+  },
+  "request": "a996f5b70e67",
+  "tokens": {
+   "input": 302,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p2": {
+  "model": "Decision-1.1",
+  "seconds": 0.675,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.3833254737975196,
+    "confidence": 0.34686528560416513,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.14723484482471327,
+     "1": 0.5101489642031238,
+     "2": 0.15467206332209293,
+     "3": 0.18794412765006996
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00012109471861032349
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.5877597006965449,
+    "probabilities": {
+     "background": 0.6908197755224087,
+     "how_to_use": 0.045898139449239456,
+     "limits": 0.032237494764756965,
+     "whats_new": 0.2310445902635949
+    }
+   }
+  },
+  "request": "c540cf5fa613",
+  "tokens": {
+   "input": 274,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p3": {
+  "model": "Decision-1.1",
+  "seconds": 0.701,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.7400016592699004,
+    "confidence": 0.7790214943808978,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.013203072080140505,
+     "1": 0.06785831735549194,
+     "2": 0.08467248977869418,
+     "3": 0.8342661207856734
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.000220887039592698
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.9749638416277033,
+    "probabilities": {
+     "background": 0.009826002977045311,
+     "how_to_use": 0.004386948333793787,
+     "limits": 0.00456416746838344,
+     "whats_new": 0.9812228812207775
+    }
+   }
+  },
+  "request": "902ada81eab4",
+  "tokens": {
+   "input": 290,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p4": {
+  "model": "Decision-1.1",
+  "seconds": 0.694,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.2579695601454428,
+    "confidence": 0.33770662058289985,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.1706998764932779,
+     "1": 0.5032799654371749,
+     "2": 0.22337087950037346,
+     "3": 0.10264927856917369
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0065000314295828344
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "how_to_use",
+    "confidence": 0.4346479154572263,
+    "probabilities": {
+     "background": 0.3232449149084384,
+     "how_to_use": 0.5759859365929197,
+     "limits": 0.017166809722295808,
+     "whats_new": 0.08360233877634612
+    }
+   }
+  },
+  "request": "6bcdda50303d",
+  "tokens": {
+   "input": 304,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p5": {
+  "model": "Decision-1.1",
+  "seconds": 0.725,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 0.7601693650770629,
+    "confidence": 0.309439533448997,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.48207965008674775,
+     "1": 0.3567884705574538,
+     "2": 0.08001474354778643,
+     "3": 0.08111713580801208
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 5.76831368783259e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.2982434960867398,
+    "probabilities": {
+     "background": 0.47368262206505485,
+     "how_to_use": 0.058851860949888236,
+     "limits": 0.054591058428520176,
+     "whats_new": 0.4128744585565368
+    }
+   }
+  },
+  "request": "084e9ff11008",
+  "tokens": {
+   "input": 230,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p6": {
+  "model": "Decision-1.1",
+  "seconds": 1.021,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.7838006697847009,
+    "confidence": 0.229780067560606,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.024415327543822474,
+     "1": 0.4223350506704545,
+     "2": 0.29828324624292274,
+     "3": 0.25496637554280027
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00041945650723744634
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.5135785865181163,
+    "probabilities": {
+     "background": 0.6351839398885872,
+     "how_to_use": 0.14435020684883795,
+     "limits": 0.02174433613960073,
+     "whats_new": 0.1987215171229741
+    }
+   }
+  },
+  "request": "02992127eb03",
+  "tokens": {
+   "input": 274,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p7": {
+  "model": "Decision-1.1",
+  "seconds": 0.567,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.3108901845166834,
+    "confidence": 0.43048286329747293,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.11337571452332187,
+     "1": 0.5728621474731047,
+     "2": 0.2032583769671418,
+     "3": 0.11050376103643166
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0010638370196184208
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.7665856118532951,
+    "probabilities": {
+     "background": 0.8249392088899713,
+     "how_to_use": 0.05599526881380074,
+     "limits": 0.019659450044951534,
+     "whats_new": 0.0994060722512764
+    }
+   }
+  },
+  "request": "2f5ef578bc53",
+  "tokens": {
+   "input": 282,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p8": {
+  "model": "Decision-1.1",
+  "seconds": 0.568,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.3145212506946167,
+    "confidence": 0.3720677936791432,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.01947709174188751,
+     "1": 0.17557541108096594,
+     "2": 0.27589665191778917,
+     "3": 0.5290508452593574
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0015847540336754746
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.3408170100758192,
+    "probabilities": {
+     "background": 0.10453888899846772,
+     "how_to_use": 0.35457379519272836,
+     "limits": 0.03527455825193951,
+     "whats_new": 0.5056127575568644
+    }
+   }
+  },
+  "request": "04b86f9f69ff",
+  "tokens": {
+   "input": 279,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p9": {
+  "model": "Decision-1.1",
+  "seconds": 0.53,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.826367779965801,
+    "confidence": 0.8242916861758979,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.005325988608060781,
+     "1": 0.031199007450000635,
+     "2": 0.09525623931001523,
+     "3": 0.8682187646319234
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0002917830276438799
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.9378176765576852,
+    "probabilities": {
+     "background": 0.01609576238797091,
+     "how_to_use": 0.01890044192543832,
+     "limits": 0.01164053826832674,
+     "whats_new": 0.9533632574182639
+    }
+   }
+  },
+  "request": "6ff1e6d7aa58",
+  "tokens": {
+   "input": 288,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-p10": {
+  "model": "Decision-1.1",
+  "seconds": 0.527,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.4172595002190564,
+    "confidence": 0.5278881062485189,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.0538122496927323,
+     "1": 0.12103208008186798,
+     "2": 0.1792395905390105,
+     "3": 0.6459160796863892
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00020944997635328637
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "how_to_use",
+    "confidence": 0.8163499695654672,
+    "probabilities": {
+     "background": 0.01060442106098446,
+     "how_to_use": 0.8622624771741004,
+     "limits": 0.008313874409150894,
+     "whats_new": 0.11881922735576417
+    }
+   }
+  },
+  "request": "31c2fe80becd",
+  "tokens": {
+   "input": 289,
+   "output": 3
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-scores": {
+  "model": "Decision-1.1",
+  "seconds": 4.5,
+  "requests": 5,
+  "items": 10
+ },
+ "2026-10-07-claude-haiku-5-5-deck-1": {
+  "model": "gpt-6-sol-2026-09-22",
+  "deployment": "slide-writer",
+  "seconds": 8.91,
+  "answer": {
+   "title": "Claude Haiku 5.5 in Microsoft Foundry",
+   "slides": [
+    {
+     "title": "A fast option for repeated work",
+     "bullets": [
+      "Now available in Microsoft Foundry",
+      "Built for high-volume, cost-sensitive agentic work",
+      "Costs around 75% less than Haiku 4.5 for most tasks"
+     ],
+     "narration": "Claude Haiku 5.5 is now available in Microsoft Foundry. It is the fastest and most efficient model in the Claude 5.5 family, designed for high-volume, cost-sensitive agentic work. For most tasks, it costs around 75 percent less than Claude Haiku 4.5. That makes it an option for repeated work where speed and cost matter.",
+     "image_prompt": "A simple illustration of many small tasks flowing through a streamlined system, no text, no logos, no people's faces",
+     "cites": [
+      1,
+      2
+     ]
+    },
+    {
+     "title": "What is different",
+     "bullets": [
+      "Improved coding, tool use, computer use, and agents",
+      "First Haiku model with effort controls"
+     ],
+     "narration": "What is different here is both capability and control. Anthropic calls Haiku 5.5 its most capable Haiku model yet, with improvements over Haiku 4.5 in coding, tool use, computer use, and agents. It is also the first Haiku model with effort controls, so developers can tune the balance between cost and intelligence for each task.",
+     "image_prompt": "A simple illustration of an adjustable dial beside connected tools, no text, no logos, no people's faces",
+     "cites": [
+      3,
+      9
+     ]
+    },
+    {
+     "title": "How to try it",
+     "bullets": [
+      "Explore the model in Microsoft Foundry",
+      "Test frequent, focused application tasks",
+      "Try lookups, extraction, classification, or summaries"
+     ],
+     "narration": "To try it, explore Claude Haiku 5.5 in Microsoft Foundry and evaluate it on the focused tasks your application performs most often. Consider quick customer questions or knowledge-base lookups in interactive experiences. You can also test document field extraction, classification, summaries, and flags for review as repeatable tasks in a larger workflow.",
+     "image_prompt": "A simple illustration of documents and question cards moving through a workflow, no text, no logos, no people's faces",
+     "cites": [
+      6,
+      7,
+      10
+     ]
+    },
+    {
+     "title": "What to check",
+     "bullets": [
+      "Check fit for well-defined, repeatable tasks",
+      "Tune effort to the task’s quality and cost needs",
+      "Evaluate your application’s most frequent tasks"
+     ],
+     "narration": "When you evaluate it, check whether the task is well defined and whether its speed, quality, and cost fit your workflow. Its stated role is focused execution as part of a broader workflow. Adjust effort controls to match task demands, and assess the focused tasks your application repeats most often in Microsoft Foundry.",
+     "image_prompt": "A simple illustration of a checklist beside a workflow and an adjustable dial, no text, no logos, no people's faces",
+     "cites": [
+      3,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  "request": "17cd4442dadd",
+  "tokens": {
+   "prompt": 768,
+   "completion": 1203
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-deck-1-check-1": {
+  "model": "Decision-1.1",
+  "seconds": 0.536,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9822327082823721,
+    "probabilities": {
+     "cannot_tell": 0.009969857453335325,
+     "contradicted": 0.0018750036917499029,
+     "supported": 0.9881551388549148
+    }
+   }
+  },
+  "request": "0a22dd84b5de",
+  "tokens": {
+   "input": 385,
+   "output": 1
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-deck-1-check-2": {
+  "model": "Decision-1.1",
+  "seconds": 0.53,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9808571968501878,
+    "probabilities": {
+     "cannot_tell": 0.011261577619062066,
+     "contradicted": 0.0015002911474794824,
+     "supported": 0.9872381312334585
+    }
+   }
+  },
+  "request": "f3f0d19e291c",
+  "tokens": {
+   "input": 359,
+   "output": 1
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-deck-1-check-3": {
+  "model": "Decision-1.1",
+  "seconds": 0.5,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9834405243406257,
+    "probabilities": {
+     "cannot_tell": 0.009424772133907893,
+     "contradicted": 0.0016148783056749614,
+     "supported": 0.9889603495604171
+    }
+   }
+  },
+  "request": "8882dc4af44e",
+  "tokens": {
+   "input": 406,
+   "output": 1
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-deck-1-check-4": {
+  "model": "Decision-1.1",
+  "seconds": 0.541,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9368755293870008,
+    "probabilities": {
+     "cannot_tell": 0.03928448181937899,
+     "contradicted": 0.002798498589287019,
+     "supported": 0.9579170195913339
+    }
+   }
+  },
+  "request": "162344b3e73b",
+  "tokens": {
+   "input": 427,
+   "output": 1
+  }
+ },
+ "2026-10-07-claude-haiku-5-5-deck-1-checks": {
+  "model": "Decision-1.1",
+  "seconds": 3.5,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-10-07-claude-haiku-5-5-cover": {
+  "model": "MAI-Image-2.7",
+  "deployment": "MAI-Image-2.7",
+  "seconds": 26.5,
+  "request": "6d612d32da6e",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 49,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-07-claude-haiku-5-5-slide-2": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 13.3,
+  "request": "3286ac056d17",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 53,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-07-claude-haiku-5-5-slide-1": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 13.6,
+  "request": "40c62bc85cf6",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 55,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-07-claude-haiku-5-5-slide-3": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 13.8,
+  "request": "bc4eaf8bc149",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 55,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-07-claude-haiku-5-5-slide-4": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 13.5,
+  "request": "f9a2354cb5d6",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 56,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-07-claude-haiku-5-5-slide-art": {
+  "model": "MAI-Image-2.7-Flash",
+  "seconds": 26.9,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-10-07-claude-haiku-5-5-narration-1": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 4.33,
+  "audio_seconds": 24.55,
+  "characters": 321,
+  "request": "e2d43d3b7b34"
+ },
+ "2026-10-07-claude-haiku-5-5-narration-2": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 3.31,
+  "audio_seconds": 25.25,
+  "characters": 329,
+  "request": "f6dbd17d2c51"
+ },
+ "2026-10-07-claude-haiku-5-5-narration-3": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 2.25,
+  "audio_seconds": 23.09,
+  "characters": 354,
+  "request": "5cbc9599e547"
+ },
+ "2026-10-07-claude-haiku-5-5-narration-4": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 2.2,
+  "audio_seconds": 21.19,
+  "characters": 321,
+  "request": "5ef565da429f"
+ },
+ "2026-10-07-claude-haiku-5-5-narration": {
+  "model": "MAI-Voice-2.1",
+  "seconds": 13.6,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-10-07-claude-haiku-5-5-captions": {
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.64,
+  "audio_seconds": 96.5,
+  "words": 213,
+  "request": "8da61dce2838"
+ },
+ "post-xai": {
+  "model": "web page",
+  "seconds": 2.7,
+  "family": "xAI",
+  "release": "Grok 4.7",
+  "date": "2026-10-06",
+  "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-grok-4-7-on-microsoft-foundry/4562168",
+  "paragraphs": [
+   "Today, Grok 4.7 from SpaceXAI is generally available in Microsoft Foundry Models, expanding the portfolio of leading models available to developers and enterprises building the next generation of AI applications. Based on SpaceXAI's latest model release, Grok 4.7 is designed for advanced reasoning, long-horizon problem solving, software engineering, and agentic workflows, making it particularly well suited for complex technical and knowledge-intensive tasks.",
+   "As organizations move beyond chat experiences toward autonomous agents and AI-powered workflows, demand continues to grow for models that can reason through multi-step problems, effectively use tools, and maintain context across longer tasks. Grok 4.7 was developed with these scenarios in mind, incorporating enhanced training focused on reasoning, software engineering, technical domains, productivity workflows, and agentic reinforcement learning environments.",
+   "Grok 4.7 was designed to tackle complex technical tasks that require extended reasoning, planning, and execution. In addition to strong coding capabilities, the model was trained and evaluated across software engineering, hardware design, Computer-Aided Design (CAD) generation, and other engineering-focused domains",
+   "Benchmarks are from model provider (SpaceXAI).",
+   "DeepSWEv1.1 evaluates coding agents on 113 original, long-horizon software engineering tasks across 91 active repositories and five languages.",
+   "Beyond software, Grok 4.7 demonstrated strong results on CADGenBench, which measures a model's ability to generate executable CAD geometry from design requirements. This reflects SpaceXAI's broader focus on applying AI to engineering and technical problem solving in domains that extend beyond code generation.",
+   "Grok 4.7 also demonstrates strong performance across knowledge-work scenarios that require planning, analysis, and synthesis of information. The model card highlights evaluations covering professional workflows that involve handling documents, structured information, and multi-step reasoning tasks.",
+   "These strengths make the model a compelling option for organizations building research assistants, enterprise copilots, analyst tools, and workflow automation solutions. As businesses increasingly look to automate repetitive tasks while helping employees focus on higher-value work, models that combine reasoning, planning, and execution become increasingly valuable.",
+   "Benchmarks are from model provider (SpaceXAI)",
+   "The Legal Agent Benchmark evaluates long-horizon legal work organized around realistic client matters. Agents use six file and terminal tools plus document, presentation, and spreadsheet skills to produce work against task-specific criteria.",
+   "Grok 4.7 is available in Microsoft Foundry through Global Standard and US Data Zone Standard deployments, giving developers flexibility in how they deploy the model for their applications.",
+   "Developers can integrate Grok models using familiar Chat Completions and Responses APIs, with support for capabilities such as tool calling and streaming. Foundry also supports authentication using Microsoft Entra ID or API keys, making it easier to integrate Grok into existing applications and agentic workflows.",
+   "Grok 4.7 is also planned to support up to 500K context from launch, enabling developers to work across larger codebases, documents, and long-running workflows",
+   "By bringing Grok 4.7 into Foundry, developers gain access to the model through a unified platform designed for enterprise AI development.",
+   "With Foundry, teams can discover, evaluate, deploy, and govern AI models using a consistent development experience. Customers can compare Grok 4.7 with other leading foundation models, integrate it into existing applications and agents, and take advantage of Foundry's tools for observability, evaluation, and responsible AI practices.",
+   "This flexibility is particularly important as organizations adopt multi-model strategies, selecting different models for different use cases rather than relying on a single model across all workloads. Foundry makes it easier to experiment, iterate, and operationalize AI solutions while maintaining enterprise-grade governance and control.",
+   "Grok 4.7 is now generally available in Microsoft Foundry Models. Developers can deploy the model, evaluate it against their own scenarios, and integrate it into applications and agents using Foundry APIs.",
+   "→ Follow the guide: Deploy and use Grok models in Foundry for integrating Grok into your applications.",
+   "→ Compare models: Use Foundry's evaluation tools to benchmark Grok 4.7 against other models on your specific use cases."
+  ]
+ },
+ "2026-10-06-grok-4-7-p1": {
+  "model": "Decision-1.1",
+  "seconds": 0.523,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.867325067204422,
+    "confidence": 0.8892206358613469,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.00909543092681465,
+     "1": 0.03139954783795875,
+     "2": 0.04258954433921647,
+     "3": 0.9169154768960102
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 7.187553108936892e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.9275627709542134,
+    "probabilities": {
+     "background": 0.020596423757690108,
+     "how_to_use": 0.013962231530904078,
+     "limits": 0.019769266495745768,
+     "whats_new": 0.94567207821566
+    }
+   }
+  },
+  "request": "f8c6c9f3a025",
+  "tokens": {
+   "input": 311,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p2": {
+  "model": "Decision-1.1",
+  "seconds": 0.523,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.4110467777007756,
+    "confidence": 0.5292206151534075,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.018762352053403892,
+     "1": 0.19834397955747196,
+     "2": 0.13597820702406846,
+     "3": 0.6469154613650556
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 7.119719088985189e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.38424788361773227,
+    "probabilities": {
+     "background": 0.43620132405010204,
+     "how_to_use": 0.013604401691818188,
+     "limits": 0.012008361544780589,
+     "whats_new": 0.5381859127132992
+    }
+   }
+  },
+  "request": "7811983aac6b",
+  "tokens": {
+   "input": 301,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p3": {
+  "model": "Decision-1.1",
+  "seconds": 0.53,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.3881056119680384,
+    "confidence": 0.45391708055413177,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.01769669625474368,
+     "1": 0.16693880593807325,
+     "2": 0.22492668739158422,
+     "3": 0.5904378104155988
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 8.458580008709375e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.3113090870388672,
+    "probabilities": {
+     "background": 0.4834818152791504,
+     "how_to_use": 0.01578789658845001,
+     "limits": 0.018194612804595403,
+     "whats_new": 0.4825356753278043
+    }
+   }
+  },
+  "request": "35efcad497ec",
+  "tokens": {
+   "input": 283,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p4": {
+  "model": "Decision-1.1",
+  "seconds": 0.483,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.3401970068062397,
+    "confidence": 0.24998902540047854,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.12372923021459527,
+     "1": 0.4374917690503589,
+     "2": 0.41363176444925687,
+     "3": 0.02514723628578897
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 8.012615050094543e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.7936004133974643,
+    "probabilities": {
+     "background": 0.8452003100480983,
+     "how_to_use": 0.04125441789907832,
+     "limits": 0.07894509836209537,
+     "whats_new": 0.03460017369072796
+    }
+   }
+  },
+  "request": "e42753f7a702",
+  "tokens": {
+   "input": 233,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p5": {
+  "model": "Decision-1.1",
+  "seconds": 0.487,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 0.5862113905068094,
+    "confidence": 0.4817439600775142,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.6113079700581356,
+     "1": 0.2413028084231475,
+     "2": 0.0972590824724886,
+     "3": 0.05013013904622822
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00016666305895875436
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.6398700013896487,
+    "probabilities": {
+     "background": 0.7299025010422365,
+     "how_to_use": 0.04730478486110748,
+     "limits": 0.0548896889516463,
+     "whats_new": 0.1679030251450096
+    }
+   }
+  },
+  "request": "28d5a756e12f",
+  "tokens": {
+   "input": 255,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p6": {
+  "model": "Decision-1.1",
+  "seconds": 0.517,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.4254269580284742,
+    "confidence": 0.35787949439684735,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.08256820396404654,
+     "1": 0.5184096207976355,
+     "2": 0.29004918848411537,
+     "3": 0.10897298675420262
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 4.532560356854461e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.4206224927319579,
+    "probabilities": {
+     "background": 0.37713288872034756,
+     "how_to_use": 0.01839590250343392,
+     "limits": 0.03900433922725015,
+     "whats_new": 0.5654668695489684
+    }
+   }
+  },
+  "request": "084f9259ab6a",
+  "tokens": {
+   "input": 281,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p7": {
+  "model": "Decision-1.1",
+  "seconds": 0.514,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.4534218999677782,
+    "confidence": 0.45226725904168186,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.048524647940527944,
+     "1": 0.5892004442812614,
+     "2": 0.2226032676481154,
+     "3": 0.13967164013009528
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 2.6795607458927357e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.4003210268250492,
+    "probabilities": {
+     "background": 0.3919932491802496,
+     "how_to_use": 0.02266994753874134,
+     "limits": 0.03509603316222218,
+     "whats_new": 0.5502407701187869
+    }
+   }
+  },
+  "request": "d87f104be08d",
+  "tokens": {
+   "input": 272,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p8": {
+  "model": "Decision-1.1",
+  "seconds": 0.598,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 0.6489193460637546,
+    "confidence": 0.34297346297229314,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.5072300972292199,
+     "1": 0.37752564811789646,
+     "2": 0.07433906601279294,
+     "3": 0.04090518864009072
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 5.154372964864933e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.7957085037406629,
+    "probabilities": {
+     "background": 0.8467813778054972,
+     "how_to_use": 0.11382605617533312,
+     "limits": 0.010765303630156521,
+     "whats_new": 0.028627262389013038
+    }
+   }
+  },
+  "request": "a7924c5929f1",
+  "tokens": {
+   "input": 280,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p9": {
+  "model": "Decision-1.1",
+  "seconds": 0.528,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.292210560290281,
+    "confidence": 0.2850479713877782,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.14045658362257776,
+     "1": 0.46378597854083364,
+     "2": 0.3588477317603185,
+     "3": 0.03690970607627012
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0001411963382647705
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.7158483728734409,
+    "probabilities": {
+     "background": 0.7868862796550807,
+     "how_to_use": 0.04835488691232519,
+     "limits": 0.10112972799343718,
+     "whats_new": 0.06362910543915691
+    }
+   }
+  },
+  "request": "0d632c3daa04",
+  "tokens": {
+   "input": 233,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p10": {
+  "model": "Decision-1.1",
+  "seconds": 0.54,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 0.7188670811545084,
+    "confidence": 0.3960346674847899,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.5470260006135924,
+     "1": 0.26996205973419174,
+     "2": 0.10013079753633067,
+     "3": 0.08288114211588511
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0013043104198558213
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.6497184360752369,
+    "probabilities": {
+     "background": 0.7372888270564277,
+     "how_to_use": 0.09311173057760368,
+     "limits": 0.03502843023291865,
+     "whats_new": 0.13457101213305
+    }
+   }
+  },
+  "request": "f3938bc2c12c",
+  "tokens": {
+   "input": 263,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p11": {
+  "model": "Decision-1.1",
+  "seconds": 0.513,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.1858378482939655,
+    "confidence": 0.5405160883046798,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.0052750845579710316,
+     "1": 0.07147491590180563,
+     "2": 0.6553870662285098,
+     "3": 0.26786293331171346
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 6.318487564783283e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "how_to_use",
+    "confidence": 0.3244735695810255,
+    "probabilities": {
+     "background": 0.009660336857637,
+     "how_to_use": 0.49335517718576916,
+     "limits": 0.44301489561164037,
+     "whats_new": 0.053969590344953515
+    }
+   }
+  },
+  "request": "9c4b85cd13d3",
+  "tokens": {
+   "input": 257,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p12": {
+  "model": "Decision-1.1",
+  "seconds": 0.519,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.126020126162065,
+    "confidence": 0.5971332125361473,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.008561209630522183,
+     "1": 0.07522316777212931,
+     "2": 0.6978499094021104,
+     "3": 0.21836571319523815
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00018211884096099232
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "how_to_use",
+    "confidence": 0.9188223319832741,
+    "probabilities": {
+     "background": 0.006025572512419789,
+     "how_to_use": 0.9391167489874556,
+     "limits": 0.006828962201431207,
+     "whats_new": 0.048028716298693395
+    }
+   }
+  },
+  "request": "c3f5e3a67c0b",
+  "tokens": {
+   "input": 277,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p13": {
+  "model": "Decision-1.1",
+  "seconds": 0.598,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.245395513347387,
+    "confidence": 0.48226545355599537,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.005111341447191818,
+     "1": 0.0637856860720204,
+     "2": 0.6116990901669965,
+     "3": 0.31940388231379124
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 7.908705726137365e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "limits",
+    "confidence": 0.7238646205905125,
+    "probabilities": {
+     "background": 0.007158589560102594,
+     "how_to_use": 0.009037661998125975,
+     "limits": 0.7928984654428843,
+     "whats_new": 0.19090528299888707
+    }
+   }
+  },
+  "request": "0c79e11027d6",
+  "tokens": {
+   "input": 262,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p14": {
+  "model": "Decision-1.1",
+  "seconds": 0.522,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.8091647272104163,
+    "confidence": 0.21571071380438953,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.030368058302529945,
+     "1": 0.41178303535329214,
+     "2": 0.2761650271754097,
+     "3": 0.2816838791687683
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 5.440882167579409e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.26391585604348106,
+    "probabilities": {
+     "background": 0.409431066018829,
+     "how_to_use": 0.10647087003400454,
+     "limits": 0.03616117191455575,
+     "whats_new": 0.4479368920326108
+    }
+   }
+  },
+  "request": "6fc0c5df50fd",
+  "tokens": {
+   "input": 250,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p15": {
+  "model": "Decision-1.1",
+  "seconds": 0.499,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.3075054120927474,
+    "confidence": 0.43211540269130594,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.0313471845647344,
+     "1": 0.2038867707962636,
+     "2": 0.1906794926205226,
+     "3": 0.5740865520184795
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00010899517118277172
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "how_to_use",
+    "confidence": 0.21439866151775644,
+    "probabilities": {
+     "background": 0.2043084900402956,
+     "how_to_use": 0.41079899613831733,
+     "limits": 0.03336065146627734,
+     "whats_new": 0.3515318623551097
+    }
+   }
+  },
+  "request": "8e3a8b313b0d",
+  "tokens": {
+   "input": 285,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p16": {
+  "model": "Decision-1.1",
+  "seconds": 0.5,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 0.6671189272620215,
+    "confidence": 0.27390879456271683,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.45543159592203764,
+     "1": 0.44862570534703494,
+     "2": 0.06933487427779546,
+     "3": 0.026607824453131895
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 5.90452988051195e-05
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "background",
+    "confidence": 0.789771616834869,
+    "probabilities": {
+     "background": 0.8423287126261517,
+     "how_to_use": 0.10012248957090038,
+     "limits": 0.015262161294558558,
+     "whats_new": 0.04228663650838935
+    }
+   }
+  },
+  "request": "ba5942d466ac",
+  "tokens": {
+   "input": 277,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p17": {
+  "model": "Decision-1.1",
+  "seconds": 0.53,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 2.8915920062472447,
+    "confidence": 0.9016066407514297,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.004723158325399238,
+     "1": 0.02516665766552883,
+     "2": 0.04390520344549963,
+     "3": 0.9262049805635723
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0002096192244994081
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "whats_new",
+    "confidence": 0.29576717375350686,
+    "probabilities": {
+     "background": 0.009624768478027606,
+     "how_to_use": 0.44995022253322065,
+     "limits": 0.06859962867362149,
+     "whats_new": 0.47182538031513016
+    }
+   }
+  },
+  "request": "b8941f3bba06",
+  "tokens": {
+   "input": 262,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p18": {
+  "model": "Decision-1.1",
+  "seconds": 0.486,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.8381421397292959,
+    "confidence": 0.5669627851755012,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.04542528804146978,
+     "1": 0.1751799536323345,
+     "2": 0.6752220888816259,
+     "3": 0.10417266944456985
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.0007078866553566996
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "how_to_use",
+    "confidence": 0.9752113486257631,
+    "probabilities": {
+     "background": 0.004142507122088092,
+     "how_to_use": 0.9814085114693223,
+     "limits": 0.0030995779026576084,
+     "whats_new": 0.011349403505932104
+    }
+   }
+  },
+  "request": "0b6342f1921e",
+  "tokens": {
+   "input": 244,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-p19": {
+  "model": "Decision-1.1",
+  "seconds": 0.499,
+  "answers": {
+   "importance": {
+    "type": "score",
+    "score": 1.2092266429931249,
+    "confidence": 0.1643983538786109,
+    "legend": {
+     "0": "Marketing, a customer quote, or background",
+     "1": "Useful context",
+     "2": "A detail developers will use",
+     "3": "Core news about this release"
+    },
+    "probabilities": {
+     "0": 0.2302249639737897,
+     "1": 0.3732987654089582,
+     "2": 0.3535009342675898,
+     "3": 0.04297533634966236
+    }
+   },
+   "instructs_ai": {
+    "type": "noul",
+    "noul": 0.00048541775144191155
+   },
+   "kind": {
+    "type": "choice",
+    "choice": "how_to_use",
+    "confidence": 0.9410971551235336,
+    "probabilities": {
+     "background": 0.006146123680792947,
+     "how_to_use": 0.9558228663426502,
+     "limits": 0.009057897804799552,
+     "whats_new": 0.028973112171757152
+    }
+   }
+  },
+  "request": "123bd838b89c",
+  "tokens": {
+   "input": 250,
+   "output": 3
+  }
+ },
+ "2026-10-06-grok-4-7-scores": {
+  "model": "Decision-1.1",
+  "seconds": 18.5,
+  "requests": 19,
+  "items": 19
+ },
+ "2026-10-06-grok-4-7-deck-1": {
+  "model": "gpt-6-sol-2026-09-22",
+  "deployment": "slide-writer",
+  "seconds": 6.66,
+  "answer": {
+   "title": "Grok 4.7 in Microsoft Foundry",
+   "slides": [
+    {
+     "title": "What the release is",
+     "bullets": [
+      "Grok 4.7 is generally available in Microsoft Foundry Models",
+      "Designed for reasoning, software engineering, and agentic workflows"
+     ],
+     "narration": "Grok 4.7 is now generally available in Microsoft Foundry Models. The release gives developers and enterprises another model to consider for complex technical and knowledge-intensive applications. It is designed for advanced reasoning, long-horizon problem solving, software engineering, and agentic workflows. Developers can deploy it and evaluate how it performs in their own scenarios.",
+     "image_prompt": "A simple illustration of connected computing blocks and a branching path, no text, no logos, no people's faces",
+     "cites": [
+      1,
+      17
+     ]
+    },
+    {
+     "title": "What is new or different",
+     "bullets": [
+      "Focused on multi-step reasoning and tool use",
+      "Trained for coding and engineering-focused tasks"
+     ],
+     "narration": "Grok 4.7 was developed for work that goes beyond a single chat exchange. Its training focuses on reasoning, software engineering, technical domains, productivity workflows, and agentic environments. The model is designed to plan and execute extended tasks, with training and evaluation spanning coding, hardware design, and Computer-Aided Design generation. Those are the kinds of tasks worth testing against your needs.",
+     "image_prompt": "A simple illustration of a branching workflow beside a circuit board and a geometric design shape, no text, no logos, no people's faces",
+     "cites": [
+      2,
+      3
+     ]
+    },
+    {
+     "title": "How to use or try it",
+     "bullets": [
+      "Deploy through Global Standard or US Data Zone Standard",
+      "Integrate with Chat Completions or Responses APIs",
+      "Use Microsoft Entra ID or API keys for authentication"
+     ],
+     "narration": "Developers can deploy Grok 4.7 in Microsoft Foundry through Global Standard or US Data Zone Standard deployments. To connect it to an application or agent, they can use the familiar Chat Completions and Responses APIs. The integration supports tool calling and streaming, while authentication can use Microsoft Entra ID or API keys. Developers can then evaluate the model in their own scenarios.",
+     "image_prompt": "A simple illustration of an application block connected to a model block through two paths, no text, no logos, no people's faces",
+     "cites": [
+      11,
+      12,
+      17
+     ]
+    },
+    {
+     "title": "What to check",
+     "bullets": [
+      "Evaluate performance against your own scenarios",
+      "Use Foundry tools for observability and responsible AI practices",
+      "Treat up to 500K context as planned support"
+     ],
+     "narration": "Before adopting the model, evaluate it against your own scenarios and compare it with other foundation models in Foundry. Teams can also use Foundry tools for observability, evaluation, and responsible AI practices. The announcement says support for up to 500K context is planned from launch, so check its availability rather than assuming that capacity is already supported.",
+     "image_prompt": "A simple illustration of a checklist beside a magnifying glass and a stack of documents, no text, no logos, no people's faces",
+     "cites": [
+      13,
+      15,
+      17
+     ]
+    }
+   ]
+  },
+  "request": "c07fcf829f07",
+  "tokens": {
+   "prompt": 745,
+   "completion": 831
+  }
+ },
+ "2026-10-06-grok-4-7-deck-1-check-1": {
+  "model": "Decision-1.1",
+  "seconds": 0.494,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9802664426556134,
+    "probabilities": {
+     "cannot_tell": 0.01124519631500691,
+     "contradicted": 0.001910508581250891,
+     "supported": 0.9868442951037423
+    }
+   }
+  },
+  "request": "4559700f8018",
+  "tokens": {
+   "input": 358,
+   "output": 1
+  }
+ },
+ "2026-10-06-grok-4-7-deck-1-check-2": {
+  "model": "Decision-1.1",
+  "seconds": 0.501,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.969778732263008,
+    "probabilities": {
+     "cannot_tell": 0.01830299843111834,
+     "contradicted": 0.0018445133935429633,
+     "supported": 0.9798524881753387
+    }
+   }
+  },
+  "request": "fc91721208a8",
+  "tokens": {
+   "input": 374,
+   "output": 1
+  }
+ },
+ "2026-10-06-grok-4-7-deck-1-check-3": {
+  "model": "Decision-1.1",
+  "seconds": 0.518,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.9846912449702632,
+    "probabilities": {
+     "cannot_tell": 0.00882796866075315,
+     "contradicted": 0.0013778680257380087,
+     "supported": 0.9897941633135088
+    }
+   }
+  },
+  "request": "5eb4bb73dab1",
+  "tokens": {
+   "input": 376,
+   "output": 1
+  }
+ },
+ "2026-10-06-grok-4-7-deck-1-check-4": {
+  "model": "Decision-1.1",
+  "seconds": 0.517,
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "confidence": 0.8003333844059402,
+    "probabilities": {
+     "cannot_tell": 0.040971803202755126,
+     "contradicted": 0.09213927385995137,
+     "supported": 0.8668889229372935
+    }
+   }
+  },
+  "request": "6ff928d60ecf",
+  "tokens": {
+   "input": 379,
+   "output": 1
+  }
+ },
+ "2026-10-06-grok-4-7-deck-1-checks": {
+  "model": "Decision-1.1",
+  "seconds": 3.5,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-10-06-grok-4-7-cover": {
+  "model": "MAI-Image-2.7",
+  "deployment": "MAI-Image-2.7",
+  "seconds": 28.0,
+  "request": "fa8a413d5bfa",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 48,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-06-grok-4-7-slide-3": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 13.2,
+  "request": "af7cef316b6a",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 58,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-06-grok-4-7-slide-2": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 13.3,
+  "request": "72963a39a6f7",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 59,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-06-grok-4-7-slide-1": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 13.9,
+  "request": "d31286d6f1c0",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 54,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-06-grok-4-7-slide-4": {
+  "model": "MAI-Image-2.7-Flash",
+  "deployment": "MAI-Image-2.7-Flash",
+  "seconds": 12.3,
+  "request": "361c98863398",
+  "num_output_tokens": 1024,
+  "num_input_text_tokens": 59,
+  "num_input_image_tokens": 0,
+  "num_web_calls": 0
+ },
+ "2026-10-06-grok-4-7-slide-art": {
+  "model": "MAI-Image-2.7-Flash",
+  "seconds": 25.6,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-10-06-grok-4-7-narration-1": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 2.26,
+  "audio_seconds": 25.32,
+  "characters": 387,
+  "request": "158e54bc97d8"
+ },
+ "2026-10-06-grok-4-7-narration-2": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 2.18,
+  "audio_seconds": 28.32,
+  "characters": 420,
+  "request": "8dac417d6b11"
+ },
+ "2026-10-06-grok-4-7-narration-3": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 2.21,
+  "audio_seconds": 26.21,
+  "characters": 395,
+  "request": "08e57eff697b"
+ },
+ "2026-10-06-grok-4-7-narration-4": {
+  "model": "MAI-Voice-2.1",
+  "voice": "en-US-Grant:MAI-Voice-2.1",
+  "seconds": 2.07,
+  "audio_seconds": 23.33,
+  "characters": 375,
+  "request": "c2f4f0ce15d9"
+ },
+ "2026-10-06-grok-4-7-narration": {
+  "model": "MAI-Voice-2.1",
+  "seconds": 9.2,
+  "requests": 4,
+  "items": 4
+ },
+ "2026-10-06-grok-4-7-captions": {
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 1.75,
+  "audio_seconds": 105.6,
+  "words": 231,
+  "request": "f4e76d1de928"
+ }
+}

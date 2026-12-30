@@ -1,0 +1,645 @@
+{
+ "durationMilliseconds": 54300,
+ "combinedPhrases": [
+  {
+   "text": "Second card, MAI Transcribe 2.5. The question here is what we can ask it to return. Word-level timestamps, according to the card, give precise timing for every word. That's how our captions can follow along. It also supports keyword biasing up to 10,000 words for domain-specific terms. Our model names are exactly that, so we hand it a phrase list.\nAnd the card describes a clean style that removes disfluencies for readable captions, notes, and published transcripts.\nNow the price line. It says 10 cents per hour of audio.\nPrices can change, so we check the pricing page before budgeting.\nThe input limits are practical too. WAV, MP3, or FLAC, up to 300 megabytes or 2 hours."
+  }
+ ],
+ "phrases": [
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 160,
+   "durationMilliseconds": 29052,
+   "text": "Second card, MAI Transcribe 2.5. The question here is what we can ask it to return. Word-level timestamps, according to the card, give precise timing for every word. That's how our captions can follow along. It also supports keyword biasing up to 10,000 words for domain-specific terms. Our model names are exactly that, so we hand it a phrase list.",
+   "words": [
+    {
+     "text": "Second",
+     "offsetMilliseconds": 160,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "card,",
+     "offsetMilliseconds": 480,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "MAI",
+     "offsetMilliseconds": 1320,
+     "durationMilliseconds": 2380
+    },
+    {
+     "text": "Transcribe",
+     "offsetMilliseconds": 4080,
+     "durationMilliseconds": 860
+    },
+    {
+     "text": "2.5.",
+     "offsetMilliseconds": 5280,
+     "durationMilliseconds": 1500
+    },
+    {
+     "text": "The",
+     "offsetMilliseconds": 8000,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "question",
+     "offsetMilliseconds": 8120,
+     "durationMilliseconds": 459
+    },
+    {
+     "text": "here",
+     "offsetMilliseconds": 8580,
+     "durationMilliseconds": 540
+    },
+    {
+     "text": "is",
+     "offsetMilliseconds": 9120,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "what",
+     "offsetMilliseconds": 9280,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 9480,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 9600,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "ask",
+     "offsetMilliseconds": 9820,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 10120,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 10280,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "return.",
+     "offsetMilliseconds": 10380,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "Word-level",
+     "offsetMilliseconds": 11660,
+     "durationMilliseconds": 599
+    },
+    {
+     "text": "timestamps,",
+     "offsetMilliseconds": 12260,
+     "durationMilliseconds": 860
+    },
+    {
+     "text": "according",
+     "offsetMilliseconds": 13120,
+     "durationMilliseconds": 379
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 13500,
+     "durationMilliseconds": 60
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 13560,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "card,",
+     "offsetMilliseconds": 13680,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "give",
+     "offsetMilliseconds": 14400,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "precise",
+     "offsetMilliseconds": 14660,
+     "durationMilliseconds": 560
+    },
+    {
+     "text": "timing",
+     "offsetMilliseconds": 15220,
+     "durationMilliseconds": 459
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 15680,
+     "durationMilliseconds": 220
+    },
+    {
+     "text": "every",
+     "offsetMilliseconds": 15900,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "word.",
+     "offsetMilliseconds": 16220,
+     "durationMilliseconds": 400
+    },
+    {
+     "text": "That's",
+     "offsetMilliseconds": 17360,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "how",
+     "offsetMilliseconds": 17600,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "our",
+     "offsetMilliseconds": 17760,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "captions",
+     "offsetMilliseconds": 17920,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 18440,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "follow",
+     "offsetMilliseconds": 18600,
+     "durationMilliseconds": 320
+    },
+    {
+     "text": "along.",
+     "offsetMilliseconds": 18920,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "It",
+     "offsetMilliseconds": 19800,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "also",
+     "offsetMilliseconds": 19920,
+     "durationMilliseconds": 279
+    },
+    {
+     "text": "supports",
+     "offsetMilliseconds": 20200,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "keyword",
+     "offsetMilliseconds": 20700,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "biasing",
+     "offsetMilliseconds": 21180,
+     "durationMilliseconds": 600
+    },
+    {
+     "text": "up",
+     "offsetMilliseconds": 21780,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 21940,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "10,000",
+     "offsetMilliseconds": 22160,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "words",
+     "offsetMilliseconds": 22800,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 23420,
+     "durationMilliseconds": 239
+    },
+    {
+     "text": "domain-specific",
+     "offsetMilliseconds": 23660,
+     "durationMilliseconds": 1080
+    },
+    {
+     "text": "terms.",
+     "offsetMilliseconds": 24740,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "Our",
+     "offsetMilliseconds": 25680,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "model",
+     "offsetMilliseconds": 25840,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "names",
+     "offsetMilliseconds": 26140,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "are",
+     "offsetMilliseconds": 26440,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "exactly",
+     "offsetMilliseconds": 26560,
+     "durationMilliseconds": 479
+    },
+    {
+     "text": "that,",
+     "offsetMilliseconds": 27040,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "so",
+     "offsetMilliseconds": 27872,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 28052,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "hand",
+     "offsetMilliseconds": 28152,
+     "durationMilliseconds": 219
+    },
+    {
+     "text": "it",
+     "offsetMilliseconds": 28372,
+     "durationMilliseconds": 60
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 28432,
+     "durationMilliseconds": 39
+    },
+    {
+     "text": "phrase",
+     "offsetMilliseconds": 28472,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "list.",
+     "offsetMilliseconds": 28832,
+     "durationMilliseconds": 380
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 30552,
+   "durationMilliseconds": 6700,
+   "text": "And the card describes a clean style that removes disfluencies for readable captions, notes, and published transcripts.",
+   "words": [
+    {
+     "text": "And",
+     "offsetMilliseconds": 30552,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 30652,
+     "durationMilliseconds": 100
+    },
+    {
+     "text": "card",
+     "offsetMilliseconds": 30752,
+     "durationMilliseconds": 359
+    },
+    {
+     "text": "describes",
+     "offsetMilliseconds": 31112,
+     "durationMilliseconds": 460
+    },
+    {
+     "text": "a",
+     "offsetMilliseconds": 31572,
+     "durationMilliseconds": 59
+    },
+    {
+     "text": "clean",
+     "offsetMilliseconds": 31632,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "style",
+     "offsetMilliseconds": 32132,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "that",
+     "offsetMilliseconds": 32652,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "removes",
+     "offsetMilliseconds": 32792,
+     "durationMilliseconds": 439
+    },
+    {
+     "text": "disfluencies",
+     "offsetMilliseconds": 33232,
+     "durationMilliseconds": 920
+    },
+    {
+     "text": "for",
+     "offsetMilliseconds": 34152,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "readable",
+     "offsetMilliseconds": 34292,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "captions,",
+     "offsetMilliseconds": 34712,
+     "durationMilliseconds": 640
+    },
+    {
+     "text": "notes,",
+     "offsetMilliseconds": 35472,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "and",
+     "offsetMilliseconds": 35872,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "published",
+     "offsetMilliseconds": 35992,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "transcripts.",
+     "offsetMilliseconds": 36532,
+     "durationMilliseconds": 719
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 37972,
+   "durationMilliseconds": 4479,
+   "text": "Now the price line. It says 10 cents per hour of audio.",
+   "words": [
+    {
+     "text": "Now",
+     "offsetMilliseconds": 37972,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 38132,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "price",
+     "offsetMilliseconds": 38212,
+     "durationMilliseconds": 339
+    },
+    {
+     "text": "line.",
+     "offsetMilliseconds": 38552,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "It",
+     "offsetMilliseconds": 39452,
+     "durationMilliseconds": 160
+    },
+    {
+     "text": "says",
+     "offsetMilliseconds": 39612,
+     "durationMilliseconds": 679
+    },
+    {
+     "text": "10",
+     "offsetMilliseconds": 40292,
+     "durationMilliseconds": 280
+    },
+    {
+     "text": "cents",
+     "offsetMilliseconds": 40572,
+     "durationMilliseconds": 519
+    },
+    {
+     "text": "per",
+     "offsetMilliseconds": 41092,
+     "durationMilliseconds": 240
+    },
+    {
+     "text": "hour",
+     "offsetMilliseconds": 41332,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "of",
+     "offsetMilliseconds": 41832,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "audio.",
+     "offsetMilliseconds": 41972,
+     "durationMilliseconds": 479
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 1,
+   "offsetMilliseconds": 42972,
+   "durationMilliseconds": 3420,
+   "text": "Prices can change, so we check the pricing page before budgeting.",
+   "words": [
+    {
+     "text": "Prices",
+     "offsetMilliseconds": 42972,
+     "durationMilliseconds": 399
+    },
+    {
+     "text": "can",
+     "offsetMilliseconds": 43372,
+     "durationMilliseconds": 159
+    },
+    {
+     "text": "change,",
+     "offsetMilliseconds": 43531,
+     "durationMilliseconds": 520
+    },
+    {
+     "text": "so",
+     "offsetMilliseconds": 44232,
+     "durationMilliseconds": 120
+    },
+    {
+     "text": "we",
+     "offsetMilliseconds": 44352,
+     "durationMilliseconds": 119
+    },
+    {
+     "text": "check",
+     "offsetMilliseconds": 44472,
+     "durationMilliseconds": 259
+    },
+    {
+     "text": "the",
+     "offsetMilliseconds": 44732,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "pricing",
+     "offsetMilliseconds": 44812,
+     "durationMilliseconds": 420
+    },
+    {
+     "text": "page",
+     "offsetMilliseconds": 45232,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "before",
+     "offsetMilliseconds": 45572,
+     "durationMilliseconds": 299
+    },
+    {
+     "text": "budgeting.",
+     "offsetMilliseconds": 45872,
+     "durationMilliseconds": 520
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  },
+  {
+   "speaker": 0,
+   "offsetMilliseconds": 47132,
+   "durationMilliseconds": 7059,
+   "text": "The input limits are practical too. WAV, MP3, or FLAC, up to 300 megabytes or 2 hours.",
+   "words": [
+    {
+     "text": "The",
+     "offsetMilliseconds": 47132,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "input",
+     "offsetMilliseconds": 47272,
+     "durationMilliseconds": 319
+    },
+    {
+     "text": "limits",
+     "offsetMilliseconds": 47592,
+     "durationMilliseconds": 300
+    },
+    {
+     "text": "are",
+     "offsetMilliseconds": 47892,
+     "durationMilliseconds": 79
+    },
+    {
+     "text": "practical",
+     "offsetMilliseconds": 47972,
+     "durationMilliseconds": 539
+    },
+    {
+     "text": "too.",
+     "offsetMilliseconds": 48512,
+     "durationMilliseconds": 340
+    },
+    {
+     "text": "WAV,",
+     "offsetMilliseconds": 49292,
+     "durationMilliseconds": 920
+    },
+    {
+     "text": "MP3,",
+     "offsetMilliseconds": 50212,
+     "durationMilliseconds": 780
+    },
+    {
+     "text": "or",
+     "offsetMilliseconds": 51132,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "FLAC,",
+     "offsetMilliseconds": 51312,
+     "durationMilliseconds": 440
+    },
+    {
+     "text": "up",
+     "offsetMilliseconds": 52072,
+     "durationMilliseconds": 200
+    },
+    {
+     "text": "to",
+     "offsetMilliseconds": 52272,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "300",
+     "offsetMilliseconds": 52452,
+     "durationMilliseconds": 480
+    },
+    {
+     "text": "megabytes",
+     "offsetMilliseconds": 52932,
+     "durationMilliseconds": 500
+    },
+    {
+     "text": "or",
+     "offsetMilliseconds": 53432,
+     "durationMilliseconds": 179
+    },
+    {
+     "text": "2",
+     "offsetMilliseconds": 53612,
+     "durationMilliseconds": 140
+    },
+    {
+     "text": "hours.",
+     "offsetMilliseconds": 53752,
+     "durationMilliseconds": 439
+    }
+   ],
+   "locale": "en",
+   "confidence": 0
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+# Speaker notes for a 5-minute walkthrough of 02 · Give it a voice.
+# Build the deck:  .venv/bin/python .github/skills/notebook-walkthrough/scripts/build_deck.py workshops/mai-multimodal-product-launch/assets/walkthroughs/02-give-it-a-voice.yaml
+# Run the notebook in replay mode first, so the deck shows saved outputs, including the audio players.
+notebook: ../../02-give-it-a-voice.ipynb
+title: "02 · Give it a voice"
+minutes: 5
+skip: ["## 2.2", "## 2.3", "## 2.12", "## 2.13"]
+
+title_notes: |
+  In this notebook we give the TrailMaster X4 launch a voice, with MAI Voice 2.1 and its faster Flash version.
+  Every clip you'll hear was saved from a real run, so we can press play without waiting on a model.
+
+closing_notes: |
+  Thanks for listening. Scan the code to get the workshop. Every notebook runs in replay mode, so you can
+  follow along without Azure. Next, in notebook three, we transcribe these clips and check every word.
+
+slides:
+  - cells: ["## 2.1"]
+    notes: |
+      Marketing has seen the posters from notebook one. Now they want to hear the launch.
+      That's six jobs: a radio spot, store announcements, two other languages, a fast hotline,
+      a setup guide read aloud, and example support calls. One voice model, and we'll see where Flash fits better.
+
+  - cells: ["## 2.4", {cell: "02-005", show: output}]
+    notes: |
+      Setup is two cells. One loads settings from the .env file and signs you in without a key.
+      The other holds a helper, speak, which saves each clip and times the first sound. Here are the two models we compare.
+
+  - cells: ["## 2.5"]
+    notes: |
+      First job: a fifteen-second radio spot, and fifteen means fifteen. Notice the script says the tent comes
+      with a rainfly, not that it's waterproof. Before we play it, guess: will it fit?
+
+  - cells: [{cell: "02-009", reveal: output, max_lines: 4}, {cell: "02-010", fragment: true}]
+    notes: |
+      Press play and listen for "X4" and "two hundred fifty dollars". It sounds like an ad, with energy.
+      But look at the timer: 17.2 seconds, and the notebook says too long. That's the lesson.
+      Don't ask the voice to rush; a rushed ad sounds cheap. Cut words, then measure again.
+
+  - cells: ["## 2.6"]
+    notes: |
+      A brand voice should sound the same everywhere, but not in the same mood. Same voice, same line, three speaking styles.
+
+  - cells: [{cell: "02-012", show: output}, {cell: "02-013", fragment: true}]
+    notes: |
+      Same line, three styles. Play all three. It's clearly Harper each time: calm narrator, upbeat excited, helpful call center.
+      Which would you put on the store speakers? One limit: each voice has its own list of styles, so check the docs first.
+
+  - cells: ["## 2.7"]
+    notes: |
+      Next, the same spot for Mexico and France, each with a native voice. We wrote these translations ourselves,
+      so a native speaker has to check them before anything airs.
+
+  - cells: [{cell: "02-015", show: output}]
+    notes: |
+      Play the Spanish and the French. They sound local. But all three are over fifteen seconds:
+      Spanish runs 20.3, French 18.5.
+
+  - cells: ["02-016"]
+    notes: |
+      The same message often needs more words in another language, so budget time per market.
+      And there's no MAI voice for Japanese yet, so check the list before you promise one.
+
+  - cells: ["## 2.8"]
+    notes: |
+      On a phone line, people notice the silence before the answer starts. So we time the first sound for both models,
+      on the same short answer. One warm-up call each, not counted, then three rounds.
+
+  - cells: [{cell: "02-018", reveal: output, max_lines: 3}]
+    notes: |
+      Flash starts talking after about 1.4 seconds. The standard model takes about 2.1. Now play both:
+      on a phone, can you hear a quality difference?
+
+  - cells: ["02-019"]
+    notes: |
+      Be honest about the limit: three rounds from one place is a quick check, not a benchmark.
+      Network and time of day move these numbers. Measure where your customers are, and look at the spread.
+
+  - cells: ["## 2.9"]
+    notes: |
+      Long audio is a different job. People listen with their hands full of tent poles, so clear, steady pacing
+      matters more than energy. We read the six setup steps straight from the manual.
+
+  - cells: [{cell: "02-021", reveal: output, max_lines: 3}, {cell: "02-022", fragment: true}]
+    notes: |
+      218 words came out as almost 87 seconds of audio. The player has the first thirty; listen to a step or two.
+      Notice it reads "if applicable" for the rainfly, though the X4 always has one. The voice doesn't fix the source text.
+
+  - cells: ["## 2.10"]
+    notes: |
+      One SSML document can hold two voices: Grant as the customer, Harper as the agent. The answers come word for word
+      from the manual.
+
+  - cells: [{cell: "02-024", reveal: output, max_lines: 3}, {cell: "02-025", fragment: true}]
+    notes: |
+      Play it. Two clear speakers, and the facts match: three-season, two-year limited warranty.
+      Real calls have pauses and noise, so clips like this are good for training, but too easy as a test set.
+
+  - cells: ["## 2.11", {cell: "02-027", show: output}]
+    notes: |
+      Here's everything side by side. The standard model's first sound runs from about 1.7 to 2.9 seconds;
+      Flash runs from 1.2 to 1.6. Audio length is what decides whether a spot fits.
+
+  - cells: ["02-028"]
+    notes: |
+      The rule of thumb: if someone is waiting, pick Flash. If it's heard again and again, or it's the final take,
+      pick MAI Voice 2.1. Not sure? Draft and time scripts on Flash, then record the final version on the full model.
+
+  - cells: ["## 2.14"]
+    notes: |
+      No Azure resources to clean up; you pay per character spoken. Keep the output folder, because notebook three uses these clips.

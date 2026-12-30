@@ -1,0 +1,31 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 0.97,
+  "clip": "Multilingual Speech Transcript - Spanish.mp3",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    },
+    "locales": [
+      "es-ES"
+    ]
+  },
+  "reply": {
+    "durationMilliseconds": 30380,
+    "combinedPhrases": [
+      {
+        "text": "Hola, me llamo Gustavo y estoy grabando este mensaje para probar la transcripción multilingüe de voz. Hoy es martes 4 de agosto de 2026. El clima es agradable y planeo reunirme con un amigo a las 3 y 30 de la tarde. Hablaremos sobre inteligencia artificial, reconocimiento de voz y Microsoft Foundry. Nuestro número de referencia es 5827. ¿Puede el sistema reconocer correctamente nombres, números, preguntas y términos técnicos?"
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 30380,
+        "text": "Hola, me llamo Gustavo y estoy grabando este mensaje para probar la transcripción multilingüe de voz. Hoy es martes 4 de agosto de 2026. El clima es agradable y planeo reunirme con un amigo a las 3 y 30 de la tarde. Hablaremos sobre inteligencia artificial, reconocimiento de voz y Microsoft Foundry. Nuestro número de referencia es 5827. ¿Puede el sistema reconocer correctamente nombres, números, preguntas y términos técnicos?",
+        "locale": "es",
+        "confidence": 0
+      }
+    ]
+  }
+}

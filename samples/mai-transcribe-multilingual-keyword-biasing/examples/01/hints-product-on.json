@@ -1,0 +1,40 @@
+{
+  "model": "MAI-Transcribe-2.5",
+  "seconds": 0.79,
+  "clip": "product names - support call.mp3",
+  "definition": {
+    "enhancedMode": {
+      "enabled": true,
+      "model": "MAI-Transcribe-2.5"
+    },
+    "locales": [
+      "en-US"
+    ],
+    "phraseList": {
+      "phrases": [
+        "Zava",
+        "TrailMaster",
+        "GlideKnit",
+        "AeroFlex",
+        "ZV-4471"
+      ]
+    }
+  },
+  "reply": {
+    "durationMilliseconds": 12550,
+    "combinedPhrases": [
+      {
+        "text": "Hi, this is Priya from Zava Support. Your TrailMaster Pro boots ship today with the GlideKnit insoles. If the AeroFlex laces feel tight, reply to ticket ZV-4471 and we'll swap them."
+      }
+    ],
+    "phrases": [
+      {
+        "offsetMilliseconds": 0,
+        "durationMilliseconds": 12550,
+        "text": "Hi, this is Priya from Zava Support. Your TrailMaster Pro boots ship today with the GlideKnit insoles. If the AeroFlex laces feel tight, reply to ticket ZV-4471 and we'll swap them.",
+        "locale": "en",
+        "confidence": 0
+      }
+    ]
+  }
+}

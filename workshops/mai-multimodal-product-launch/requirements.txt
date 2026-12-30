@@ -6,3 +6,4 @@ azure-identity>=1.19.0
 requests>=2.32.0
 Pillow>=11.0.0
 azure-cognitiveservices-speech>=1.53.0
+websockets>=13.0

@@ -1,0 +1,110 @@
+{
+  "01-baseline": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 2.55,
+    "total": 2.72,
+    "audio_seconds": 4.25,
+    "text": "The research team found a safe route through the storm before nightfall.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\">The research team found a safe route through the storm before nightfall.</voice></speak>"
+  },
+  "02-hopeful-0-7": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.62,
+    "total": 1.78,
+    "audio_seconds": 4.2,
+    "text": "The research team found a safe route through the storm before nightfall.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\"><mstts:express-as style=\"hopeful\" styledegree=\"0.7\">The research team found a safe route through the storm before nightfall.</mstts:express-as></voice></speak>"
+  },
+  "02-hopeful-1-4": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.61,
+    "total": 1.77,
+    "audio_seconds": 4.27,
+    "text": "The research team found a safe route through the storm before nightfall.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\"><mstts:express-as style=\"hopeful\" styledegree=\"1.4\">The research team found a safe route through the storm before nightfall.</mstts:express-as></voice></speak>"
+  },
+  "02-fearful-1-0": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.55,
+    "total": 1.76,
+    "audio_seconds": 5.23,
+    "text": "The research team found a safe route through the storm before nightfall.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\"><mstts:express-as style=\"fearful\" styledegree=\"1.0\">The research team found a safe route through the storm before nightfall.</mstts:express-as></voice></speak>"
+  },
+  "02-relieved-1-0": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 2.46,
+    "total": 2.63,
+    "audio_seconds": 4.2,
+    "text": "The research team found a safe route through the storm before nightfall.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\"><mstts:express-as style=\"relieved\" styledegree=\"1.0\">The research team found a safe route through the storm before nightfall.</mstts:express-as></voice></speak>"
+  },
+  "02-whispering-1-0": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.54,
+    "total": 1.69,
+    "audio_seconds": 4.17,
+    "text": "The research team found a safe route through the storm before nightfall.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\"><mstts:express-as style=\"whispering\" styledegree=\"1.0\">The research team found a safe route through the storm before nightfall.</mstts:express-as></voice></speak>"
+  },
+  "03-scene-01-whispering": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 2.17,
+    "total": 2.29,
+    "audio_seconds": 3.34,
+    "text": "Keep the lantern low. The bridge is just ahead.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\"><mstts:express-as style=\"whispering\" styledegree=\"0.9\">Keep the lantern low. The bridge is just ahead.</mstts:express-as></voice></speak>"
+  },
+  "03-scene-02-fearful": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 2.27,
+    "total": 2.38,
+    "audio_seconds": 2.66,
+    "text": "Wait. Did you hear that behind us?",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\"><mstts:express-as style=\"fearful\" styledegree=\"1.1\">Wait. Did you hear that behind us?</mstts:express-as></voice></speak>"
+  },
+  "03-scene-03-relieved": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1",
+    "model": "MAI-Voice-2.1",
+    "first_audio": 1.72,
+    "total": 1.89,
+    "audio_seconds": 4.36,
+    "text": "It was only the wind. We made it across.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1\"><mstts:express-as style=\"relieved\" styledegree=\"1.2\">It was only the wind. We made it across.</mstts:express-as></voice></speak>"
+  },
+  "04-flash-scene-01-whispering": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1-Flash",
+    "model": "MAI-Voice-2.1-Flash",
+    "first_audio": 1.41,
+    "total": 1.61,
+    "audio_seconds": 3.85,
+    "text": "Keep the lantern low. The bridge is just ahead.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1-Flash\"><mstts:express-as style=\"whispering\" styledegree=\"0.9\">Keep the lantern low. The bridge is just ahead.</mstts:express-as></voice></speak>"
+  },
+  "04-flash-scene-02-fearful": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1-Flash",
+    "model": "MAI-Voice-2.1-Flash",
+    "first_audio": 2.87,
+    "total": 2.98,
+    "audio_seconds": 3.64,
+    "text": "Wait. Did you hear that behind us?",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1-Flash\"><mstts:express-as style=\"fearful\" styledegree=\"1.1\">Wait. Did you hear that behind us?</mstts:express-as></voice></speak>"
+  },
+  "04-flash-scene-03-relieved": {
+    "voice": "en-US-Ethan:MAI-Voice-2.1-Flash",
+    "model": "MAI-Voice-2.1-Flash",
+    "first_audio": 1.75,
+    "total": 1.9,
+    "audio_seconds": 4.11,
+    "text": "It was only the wind. We made it across.",
+    "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"http://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Ethan:MAI-Voice-2.1-Flash\"><mstts:express-as style=\"relieved\" styledegree=\"1.2\">It was only the wind. We made it across.</mstts:express-as></voice></speak>"
+  }
+}
